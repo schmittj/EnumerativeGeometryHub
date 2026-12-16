@@ -22,7 +22,9 @@ LIMITS = {"lede": 45, "takeaway": 30, "result": 80, "method": 60, "context": 60,
           "title": 8, "line": 25, "note": 20}
 HYPE = re.compile(r"(?i)\b(breakthrough|groundbreaking|remarkable|novel|landmark|first[- ]ever|revolutionar\w*|"
                   r"important|significant(ly)?|exciting|impressive|elegant)\b")
-AUTHORSHIP = {"undisclosed", "ai-assisted", "ai-generated"}
+AUTHORSHIP = {"undisclosed", "ai-edited", "ai-assisted", "ai-generated"}
+# Hexagon's authorshipMode describes the origin of the text (see its OpenAPI schema).
+HEXAGON_MODE = {"no-human-author-claimed": "ai-generated", "mixed": "ai-assisted"}
 KINDS = {"theorem", "computation", "conjecture", "survey", "exposition", "formalization", "software"}
 RELATIONS = {"parallel", "extends", "answers", "uses", "revises", "overlaps", "counterexample"}
 _url_cache: dict[str, bool] = {}
@@ -35,6 +37,8 @@ def fulltext(c: dict) -> str:
         return ""
     url = f"https://arxiv.org/html/{c['arxiv_id']}"
     if url not in _text_cache:
+        import time
+        time.sleep(15)  # arXiv crawl-delay
         try:
             req = urllib.request.Request(url, headers={"User-Agent": "EnumerativeGeometryHub/0.1 (quote check)"})
             with urllib.request.urlopen(req, timeout=60) as r:
@@ -49,10 +53,31 @@ def words(s: str) -> int:
     return len(re.sub(r"\$[^$]*\$", "X", s or "").split())
 
 
+def _public_https(url: str) -> bool:
+    import ipaddress
+    import socket
+    import urllib.parse
+    u = urllib.parse.urlparse(url)
+    if u.scheme != "https" or not u.hostname:
+        return False
+    try:
+        for info in socket.getaddrinfo(u.hostname, 443):
+            ip = ipaddress.ip_address(info[4][0])
+            if ip.is_private or ip.is_loopback or ip.is_link_local or ip.is_reserved or ip.is_multicast:
+                return False
+    except Exception:  # noqa: BLE001
+        return False
+    return True
+
+
 def url_ok(url: str) -> bool:
+    """HTTPS to a public host only (agent-chosen URLs are untrusted), status < 400."""
     if url in _url_cache:
         return _url_cache[url]
     ok = False
+    if not _public_https(url):
+        _url_cache[url] = False
+        return False
     for method in ("HEAD", "GET"):
         try:
             req = urllib.request.Request(url, method=method, headers={"User-Agent": "Mozilla/5.0 (link check)"})
@@ -69,6 +94,38 @@ def _norm(s: str) -> str:
     return re.sub(r"[^a-z0-9]+", " ", (s or "").lower()).strip()
 
 
+def provenance(it: dict, c: dict, check_urls: bool) -> tuple[str, str, bool, list[str]]:
+    """Authorship label and its evidence. Structured sources decide deterministically; otherwise the
+    agent's label survives only with a verbatim quote (>= 6 words) found in the metadata or the arXiv
+    full text. An unsupported label is suppressed (-> 'undisclosed') and reported."""
+    w = []
+    if c["source"].startswith("openai/math"):
+        return "ai-generated", "Manuscript in the openai/math repository (written by an OpenAI model).", True, w
+    hx = c.get("hexagon") or {}
+    mode = hx.get("authorshipMode")
+    if mode in HEXAGON_MODE:
+        tools = ", ".join(hx.get("tools") or [])
+        ev = f"Hexagon: authorship mode “{mode}”" + (f"; tools: {tools}" if tools else "")
+        return HEXAGON_MODE[mode], ev, True, w
+    a = it.get("authorship", "undisclosed")
+    if a not in AUTHORSHIP:
+        w.append(f"bad authorship {a!r}")
+        a = "undisclosed"
+    if a == "ai-generated":
+        a = "ai-assisted"  # only structured sources may say 'generated'; downgrade, keep the quote check
+        w.append("ai-generated claimed without structured source: treated as ai-assisted")
+    if a == "undisclosed":
+        return a, "", True, w
+    ev = normalize_ws(it.get("evidence", "")).strip("“”\"' ")
+    q = _norm(ev)
+    if len(q.split()) >= 6 and (q in _norm(json.dumps({k: c.get(k) for k in ("comments", "abstract", "title")},
+                                                         ensure_ascii=False))
+                                 or (check_urls and q in fulltext(c))):
+        return a, ev, True, w
+    w.append(f"ERROR authorship label suppressed, evidence not verified: {ev[:80]!r}")
+    return "undisclosed", "", False, w
+
+
 def validate(issue: dict, cands: dict, stories: dict, check_urls: bool = True) -> tuple[dict, list[str]]:
     by_id = {c["id"]: c for c in cands["candidates"] + cands.get("replacements", [])}
     w: list[str] = []
@@ -82,7 +139,9 @@ def validate(issue: dict, cands: dict, stories: dict, check_urls: bool = True) -
             w.append(f"{where}.{field}: hype word '{m.group(0)}'")
         return text
 
-    out = {"date": issue.get("date"), "lede": limit("lede", issue.get("lede", ""), "lede"), "groups": [],
+    if issue.get("date") != cands["date"]:
+        w.append(f"ERROR issue date {issue.get('date')!r} != {cands['date']!r}; corrected")
+    out = {"date": cands["date"], "lede": limit("lede", issue.get("lede", ""), "lede"), "groups": [],
            "adjacent": [], "revisions": []}
     used = set()
     for gi, g in enumerate(issue.get("groups", [])):
@@ -109,34 +168,24 @@ def validate(issue: dict, cands: dict, stories: dict, check_urls: bool = True) -
             ni = {k: c.get(k) for k in ("id", "source", "url", "title", "authors", "date", "categories",
                                           "comments", "journal_ref")}
             ni["takeaway"] = limit("takeaway", it.get("takeaway", ""), cid)
+            if not ni["takeaway"]:
+                w.append(f"ERROR {cid}: empty takeaway, item dropped")
+                used.discard(cid)
+                continue
             for f in ("result", "method", "context"):
                 if it.get(f):
                     ni[f] = limit(f, it[f], cid)
             kind = it.get("kind", "theorem")
             ni["kind"] = kind if kind in KINDS else "theorem"
-            a = it.get("authorship", "undisclosed")
-            if a not in AUTHORSHIP:
-                w.append(f"{cid}: bad authorship {a!r}")
-                a = "undisclosed"
+            a, ev, checked, w_ = provenance(it, c, check_urls)
+            w += [f"{cid}: {x}" for x in w_]
             ni["authorship"] = a
-            ev = normalize_ws(it.get("evidence", ""))
             if a != "undisclosed":
-                hay = _norm(json.dumps(c, ensure_ascii=False))
-                if c["source"].startswith("openai/math"):
-                    ev = ev or "Published in the openai/math repository of AI-written manuscripts."
-                    ni["evidence_checked"] = True
-                elif ev and _norm(ev.split(":")[-1]) in hay:
-                    ni["evidence_checked"] = True
-                elif ev and check_urls and _norm(ev) in fulltext(c):
-                    ni["evidence_checked"] = True
-                else:
-                    ni["evidence_checked"] = False
-                    w.append(f"{cid}: authorship evidence not found in metadata: {ev[:80]!r}")
                 ni["evidence"] = ev
-            if it.get("human_understanding"):
-                ni["human_understanding"] = normalize_ws(it["human_understanding"])
             if c.get("hexagon"):
                 ni["hexagon"] = c["hexagon"]
+                if c["hexagon"].get("humanUnderstanding"):
+                    ni["human_understanding"] = c["hexagon"]["humanUnderstanding"]
             ni["conditional_on"] = [normalize_ws(x) for x in it.get("conditional_on") or [] if x]
             ni["source_basis"] = it.get("source_basis", "abstract")
             rels = []

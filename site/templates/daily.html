@@ -4,17 +4,17 @@
 <div class="dayhead">
   <h1>{{ issue.date_long }}</h1>
   <div class="daynav small">
+    <a href="#" id="ai-only" title="Show only items with AI involvement (as declared by the source)">AI only</a>
     {% if prev_date %}<a href="{{ root }}daily/{{ prev_date }}/">← {{ prev_short }}</a>{% endif %}
     {% if next_date %}<a href="{{ root }}daily/{{ next_date }}/">{{ next_short }} →</a>{% endif %}
   </div>
 </div>
-<p class="lede">{{ issue.lede|inline }}</p>
 
 {% for g in issue.groups %}
 <section class="group">
-  <h2><a href="{{ root }}stories/{{ g.story }}/" title="All items in this story">{{ g.title|inline }}</a>{% if g.is_new_story %} <span class="new">new story</span>{% endif %}</h2>
+  <h2><a href="{{ root }}stories/{{ g.story }}/" title="This story over time">{{ g.title|inline }}</a></h2>
   {% if g.connection %}<p class="conn">{{ g.connection|inline }}</p>{% endif %}
-  {% for it in g['items'] %}{{ m.item(it, site, issue.date, story_titles) }}{% endfor %}
+  {% for it in g['items'] %}{{ m.item(it) }}{% endfor %}
 </section>
 {% else %}
 <p class="muted">Nothing in scope today.</p>
@@ -24,7 +24,7 @@
 <details class="fold">
   <summary>Also of interest <span class="count">{{ issue.adjacent|length }}</span></summary>
   <ul class="lines">
-  {% for a in issue.adjacent %}<li><a href="{{ a.url }}">{{ a.title|inline }}</a> <span class="muted">({{ m.authors(a.authors, 2) }})</span>. {{ a.line|inline }}</li>{% endfor %}
+  {% for a in issue.adjacent %}<li><a href="{{ a.url }}">{{ a.title|inline }}</a> <span class="muted">({{ m.authors(a.authors, 2) }})</span>{% if a.line %}. {{ a.line|inline }}{% endif %}</li>{% endfor %}
   </ul>
 </details>
 {% endif %}

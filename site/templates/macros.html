@@ -3,42 +3,44 @@
 {%- endmacro %}
 
 {% macro ident(it) -%}
-{%- if it.source == 'arXiv' %}arXiv:{{ it.id[6:] }}{% elif it.source == 'Hexagon' %}Hexagon {{ it.id[8:] }}{% else %}{{ it.source }}{% endif -%}
+{%- if it.source == 'arXiv' %}arXiv:{{ it.id[6:] }}{% elif it.source == 'Hexagon' %}Hexagon {{ it.id[8:] }}{% elif it.source.startswith('openai/math') %}openai/math{% else %}{{ it.source }}{% endif -%}
 {%- endmacro %}
 
 {% macro pills(it) -%}
+{%- set hu = (' · human understanding (self-reported on Hexagon): ' ~ it.human_understanding) if it.human_understanding else '' -%}
 {%- if it.authorship == 'ai-generated' -%}
-<span class="pill ai" title="AI-generated{% if it.evidence %}: “{{ it.evidence }}”{% endif %}{% if it.human_understanding %} · human understanding (self-reported): {{ it.human_understanding }}{% endif %}{% if it.evidence_checked == false %} · (evidence not verified automatically){% endif %}">AI</span>
+<span class="pill ai" title="AI-generated text. {{ it.evidence }}{{ hu }}">AI</span>
 {%- elif it.authorship == 'ai-assisted' -%}
-<span class="pill aia" title="AI-assisted{% if it.evidence %}: “{{ it.evidence }}”{% endif %}{% if it.human_understanding %} · human understanding (self-reported): {{ it.human_understanding }}{% endif %}">AI-assisted</span>
+<span class="pill aia" title="AI-assisted. “{{ it.evidence }}”{{ hu }}">AI-assisted</span>
+{%- elif it.authorship == 'ai-edited' -%}
+<span class="pill aie" title="AI used for writing/editing only. “{{ it.evidence }}”">AI-edited</span>
 {%- endif -%}
 {%- if it.conditional_on -%}
 <span class="pill cond" title="Conditional on: {{ it.conditional_on|join('; ') }}">conditional</span>
 {%- endif -%}
-{%- if it.kind and it.kind != 'theorem' -%}
+{%- if it.kind in ['conjecture', 'survey', 'exposition', 'formalization', 'software'] -%}
 <span class="pill kind" title="{{ it.kind|capitalize }}">{{ it.kind }}</span>
+{%- endif -%}
+{%- if it.source_basis == 'abstract' -%}
+<span class="pill faint" title="Summary based on the abstract only">abs</span>
 {%- endif -%}
 {%- endmacro %}
 
-{% macro item(it, site, date, story_titles) %}
-<article class="item" id="{{ it.id|replace(':', '-')|replace('/', '-') }}">
-  <h3><a href="{{ it.url }}">{{ it.title|inline }}</a> {{ pills(it) }}</h3>
-  <div class="meta">{{ authors(it.authors) }} · <a href="{{ it.url }}">{{ ident(it) }}</a></div>
+{% macro item(it) %}
+<article class="item" id="{{ it.id|replace(':', '-')|replace('/', '-') }}" data-ai="{{ 0 if it.authorship == 'undisclosed' else 1 }}">
+  <h3><a href="{{ it.url }}">{{ it.title|inline }}</a></h3>
+  <div class="meta">{{ authors(it.authors) }} · <a href="{{ it.url }}">{{ ident(it) }}</a>{% if it.source == 'arXiv' %} · <a href="https://arxiv.org/pdf/{{ it.id[6:] }}">pdf</a>{% endif %}{% for l in it.extra_links or [] %} · <a href="{{ l.url }}">{{ l.label }}</a>{% endfor %} {{ pills(it) }}</div>
   <p class="take">{{ it.takeaway|inline }}</p>
-  {% if it.result or it.method or it.context or it.relations or it.extra_links %}
   <details class="more">
     <summary>more</summary>
+    {% if it.result or it.method or it.context %}
     <dl>
       {% if it.result %}<dt>Result</dt><dd>{{ it.result|inline }}</dd>{% endif %}
       {% if it.method %}<dt>Method</dt><dd>{{ it.method|inline }}</dd>{% endif %}
       {% if it.context %}<dt>Context</dt><dd>{{ it.context|inline }}</dd>{% endif %}
-      {% if it.relations %}<dt>Related</dt><dd><ul class="rel">
-        {% for r in it.relations %}<li><span class="reltype">{{ r.type }}</span> <a href="{{ r.href }}">{{ r.label }}</a>{% if r.note %}: {{ r.note|inline }}{% endif %}</li>{% endfor %}
-      </ul></dd>{% endif %}
-      {% if it.extra_links %}<dt>Links</dt><dd>{% for l in it.extra_links %}<a href="{{ l.url }}">{{ l.label }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</dd>{% endif %}
     </dl>
-    <div class="actions small"><a href="{{ it.correct_link }}">Correct this</a> · <a href="{{ it.context_link }}">Add context</a>{% if it.source_basis == 'abstract' %} · <span class="muted" title="This summary is based on the abstract only">from abstract</span>{% endif %}</div>
+    {% endif %}
+    <div class="actions small"><a href="{{ it.correct_link }}">Correct this</a> · <a href="{{ it.context_link }}">Add context</a></div>
   </details>
-  {% endif %}
 </article>
 {% endmacro %}

@@ -18,7 +18,7 @@ import subprocess
 import time
 from pathlib import Path
 
-from .common import ROOT, read_json, write_json
+from .common import ROOT, load_stories, read_json, write_json
 from .validate import validate
 
 ENGINES = {
@@ -38,28 +38,29 @@ def command(engine: str, job: Path) -> list[str]:
             "--sandbox", "workspace-write", "-C", str(job), "--skip-git-repo-check", "-"]
 
 
-def update_stories(stories: dict, issue: dict) -> None:
+def update_stories(stories_meta: dict, issue: dict) -> None:
+    """Register new stories (metadata only; items are derived from the daily issues)."""
     for g in issue["groups"]:
-        s = stories.setdefault(g["story"], {"title": g.get("new_story", {}).get("title", g["title"]),
-                                            "summary": g.get("new_story", {}).get("summary", ""),
-                                            "created": issue["date"], "items": []})
-        s["updated"] = issue["date"]
-        for it in g["items"]:
-            if it["id"] not in {x["id"] for x in s["items"]}:
-                s["items"].append({"date": issue["date"], "id": it["id"], "title": it["title"],
-                                   "takeaway": it["takeaway"], "authorship": it["authorship"]})
+        if g["story"] not in stories_meta:
+            ns = g.get("new_story") or {}
+            stories_meta[g["story"]] = {"title": ns.get("title") or g["title"], "summary": ns.get("summary", ""),
+                                        "created": issue["date"]}
 
 
-def stories_for_agent(stories: dict, keep: int = 8) -> dict:
-    return {k: {"title": v["title"], "summary": v["summary"], "updated": v.get("updated"),
-                "recent_items": v["items"][-keep:]} for k, v in stories.items()}
+def stories_for_agent(tree: Path, before: str, keep: int = 8) -> dict:
+    out = {}
+    for k, v in load_stories(tree).items():
+        its = [i for i in v["items"] if i["date"] < before]
+        out[k] = {"title": v["title"], "summary": v["summary"], "updated": its[-1]["date"] if its else v["created"],
+                  "recent_items": [{x: i[x] for x in ("date", "id", "title", "takeaway")} for i in its[-keep:]]}
+    return out
 
 
 def run(date: str, engine: str, tree: Path, check_urls: bool = True, from_job: Path | None = None) -> dict:
     cands = read_json(ROOT / "data" / "candidates" / f"{date}.json")
     if cands is None:
         raise SystemExit(f"no candidates for {date}; run hub.collect first")
-    stories = read_json(tree / "stories.json", {})
+    stories = load_stories(tree)
     if from_job:
         return store(date, engine, tree, cands, stories, from_job, -1, 0, check_urls)
     job = ROOT / ".work" / "jobs" / f"{engine}-{date}-{time.strftime('%Y%m%d-%H%M%S')}"
@@ -67,7 +68,7 @@ def run(date: str, engine: str, tree: Path, check_urls: bool = True, from_job: P
     (job / "previous").mkdir()
     write_json(job / "candidates.json", cands)
     shutil.copy(ROOT / "config" / "scope.yaml", job / "scope.yaml")
-    write_json(job / "stories.json", stories_for_agent(stories))
+    write_json(job / "stories.json", stories_for_agent(tree, date))
     prev = sorted(p for p in (tree / "daily").glob("*.json") if p.stem < date)[-3:]
     for p in prev:
         d = read_json(p)
@@ -91,6 +92,8 @@ def run(date: str, engine: str, tree: Path, check_urls: bool = True, from_job: P
 
 def store(date, engine, tree, cands, stories, job, code, secs, check_urls) -> dict:
     log = job / "agent.log"
+    if code != 0 and secs:  # a real run (not --from-job) that did not exit cleanly, incl. timeout (-1)
+        raise SystemExit(f"{engine} {date}: agent exit code {code} (timeout = -1); not storing. Log: {log}")
     raw = read_json(job / "out" / "issue.json")
     if raw is None:
         raise SystemExit(f"{engine} {date}: no out/issue.json (exit {code}); log: {log}")
@@ -99,8 +102,10 @@ def store(date, engine, tree, cands, stories, job, code, secs, check_urls) -> di
                      "warnings": warnings, "candidates": len(cands["candidates"]),
                      "collector_errors": cands.get("errors", []), "job": str(job.relative_to(ROOT))}
     write_json(tree / "daily" / f"{date}.json", issue)
-    update_stories(stories, issue)
-    write_json(tree / "stories.json", stories)
+    meta = {k: v for k, v in read_json(tree / "stories.json", {}).items()}
+    meta = {k: {x: v.get(x) for x in ("title", "summary", "created")} for k, v in meta.items()}
+    update_stories(meta, issue)
+    write_json(tree / "stories.json", meta)
     n = sum(len(g["items"]) for g in issue["groups"])
     print(f"{engine} {date}: {n} core items in {len(issue['groups'])} groups, {len(issue['adjacent'])} adjacent, "
           f"{len(warnings)} warnings, {secs}s")

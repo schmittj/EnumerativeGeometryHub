@@ -17,7 +17,7 @@ from pathlib import Path
 import jinja2
 import markdown
 
-from .common import ROOT, load_scope, read_json
+from .common import ROOT, load_scope, load_stories, read_json
 
 SITE = ROOT / "site"
 
@@ -43,7 +43,19 @@ def inline(text) -> "markupsafe.Markup":
 
 
 def md(text: str) -> str:
-    return markdown.markdown(text or "", extensions=["extra", "sane_lists"])
+    """Markdown -> sanitized HTML. TeX segments are protected from Markdown (e.g. $A^*(X)$) and
+    the result is cleaned with an allowlist (agent text is untrusted)."""
+    import nh3
+    keep: list[str] = []
+
+    def stash(m):
+        keep.append(m.group(0))
+        return f"\x00{len(keep) - 1}\x00"
+    t = re.sub(r"\$\$.+?\$\$|\$[^$\n]+?\$", stash, text or "", flags=re.S)
+    h = markdown.markdown(t, extensions=["sane_lists"])
+    h = re.sub(r"\x00(\d+)\x00", lambda m: html.escape(keep[int(m.group(1))], quote=False), h)
+    return nh3.clean(h, tags={"p", "a", "em", "strong", "ul", "ol", "li", "code", "blockquote", "br"},
+                     attributes={"a": {"href"}}, url_schemes={"https", "http"})
 
 
 def issue_link(base: str, template: str, **fields) -> str:
@@ -63,7 +75,7 @@ def build(tree: Path, out: Path, variant: str | None = None, root_prefix: str = 
     out.mkdir(parents=True)
     shutil.copytree(SITE / "static", out / "static")
 
-    stories = read_json(tree / "stories.json", {})
+    stories = load_stories(tree)
     days = sorted((tree / "daily").glob("*.json"))
     issues = [read_json(p) for p in days]
     weeklies = sorted((read_json(p) for p in (tree / "weekly").glob("*.json")), key=lambda w: w["week"])
@@ -78,7 +90,7 @@ def build(tree: Path, out: Path, variant: str | None = None, root_prefix: str = 
         root = "../" * depth if depth else "./"
         parts = []
         if variant:
-            parts.append(f'<div class="variant">Prototype: {html.escape(variant)}</div>')
+            parts.append(f'<div class="variant">{html.escape(variant)}</div>')
         if latest_week:
             parts.append(f'<a href="{root}weekly/{latest_week["week"]}/"><b>Weekly</b> · '
                          f'{html.escape(latest_week["title"])} →</a>')
@@ -114,7 +126,7 @@ def build(tree: Path, out: Path, variant: str | None = None, root_prefix: str = 
         p = prep_issue(iss)
         meta = iss.get("meta", {})
         footer = f"Curated automatically by {meta.get('model', 'an AI agent')}."
-        ctx = dict(issue=p, nav="today", page_title=short_date(iss["date"]), story_titles={},
+        ctx = dict(issue=p, nav="today", page_title=short_date(iss["date"]), description=iss["lede"],
                    prev_date=issues[i - 1]["date"] if i else None,
                    prev_short=short_date(issues[i - 1]["date"]) if i else None,
                    next_date=issues[i + 1]["date"] if i + 1 < len(issues) else None,
@@ -138,10 +150,10 @@ def build(tree: Path, out: Path, variant: str | None = None, root_prefix: str = 
                 "n": sum(len(g["items"]) for g in d["groups"])} for d in reversed(issues)])
     sl = []
     for slug, s in stories.items():
-        items = [dict(x, url=known.get(x["id"], {}).get("url", "#")) for x in s["items"]]
-        sl.append({"slug": slug, **s, "items": items})
-        page(f"stories/{slug}/index.html", "story.html", 2, nav="stories", page_title=s["title"],
-             story={**s, "items": items})
+        if not s["items"]:
+            continue
+        sl.append({"slug": slug, **s})
+        page(f"stories/{slug}/index.html", "story.html", 2, nav="stories", page_title=s["title"], story=s)
     sl.sort(key=lambda s: (s.get("updated", ""), len(s["items"])), reverse=True)
     page("stories/index.html", "stories.html", 1, nav="stories", page_title="Stories", stories=sl)
     weeks = []

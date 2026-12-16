@@ -11,7 +11,7 @@ nav a{margin-left:.9rem;color:var(--muted)}nav a[aria-current]{color:var(--fg);f
 .banner{margin-top:.8rem;font-family:system-ui,sans-serif;font-size:.88rem}
 .banner a{display:block;background:var(--accent-bg);border-radius:6px;padding:.45rem .7rem;color:var(--fg)}
 .banner b{color:var(--accent)}
-h1{font-size:1.55rem;margin:1.2rem 0 .2rem;font-weight:600}
+h1{font-size:1.45rem;margin:.9rem 0 .2rem;font-weight:600}
 .dayhead{display:flex;justify-content:space-between;align-items:baseline;gap:1rem}
 .daynav a{margin-left:.6rem}
 .lede{font-size:1.05rem;margin:.3rem 0 1.4rem}
@@ -26,7 +26,11 @@ h2 a{color:inherit}
 .meta{font-family:system-ui,sans-serif;font-size:.8rem;color:var(--muted);margin:.1rem 0 .25rem}
 .meta a{color:var(--muted)}
 .take{margin:.15rem 0}
-.pill{font-family:system-ui,sans-serif;font-size:.66rem;font-weight:600;padding:.05rem .35rem;border-radius:4px;vertical-align:.12rem;cursor:help;white-space:nowrap;margin-left:.15rem}
+.pill{font-family:system-ui,sans-serif;font-size:.66rem;font-weight:600;padding:0 .3rem;border-radius:4px;cursor:help;white-space:nowrap;margin-left:.3rem}
+.pill.aie{color:var(--muted);border:1px dashed var(--line)}
+.pill.faint{color:var(--muted);font-weight:400}
+.item.hidden{display:none}
+#ai-only.on{color:var(--fg);font-weight:600}
 .pill.ai{background:var(--ai-bg);color:var(--ai)}
 .pill.aia{border:1px solid var(--ai);color:var(--ai)}
 .pill.cond{background:var(--cond-bg);color:var(--cond)}
@@ -52,5 +56,5 @@ ol.timeline{padding-left:1.2rem}ol.timeline li{margin:.6rem 0}
 .wsec{margin-top:1.4rem}
 footer{margin-top:3rem;padding-top:.8rem;padding-bottom:2rem;border-top:1px solid var(--line);font-family:system-ui,sans-serif;font-size:.8rem;color:var(--muted)}
 footer a{color:var(--muted)}
-.variant{font-family:system-ui,sans-serif;font-size:.78rem;background:#fff4c2;color:#5a4a00;padding:.35rem .7rem;border-radius:6px;margin-top:.6rem}
-@media (max-width:520px){html{font-size:16px}nav a{margin-left:.55rem}dl{grid-template-columns:1fr}dt{padding-top:.4rem}}
+.variant{font-family:system-ui,sans-serif;font-size:.75rem;color:var(--muted);margin:.3rem 0}
+@media (max-width:520px){html{font-size:16px}.top{flex-wrap:wrap;row-gap:.25rem}nav a{margin-left:0;margin-right:.75rem}.dayhead{flex-wrap:wrap}dl{grid-template-columns:1fr}dt{padding-top:.4rem}}
