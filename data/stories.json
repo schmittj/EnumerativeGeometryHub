@@ -1,0 +1,182 @@
+{
+ "msw-invariants-compact-cy3": {
+  "title": "MSW invariants of compact CY3s",
+  "summary": "Computing rank-0 Donaldson–Thomas (D4-D2-D0) invariants of compact Calabi–Yau threefolds via wall-crossing from PT/GV invariants, and testing their predicted (mock) modularity.",
+  "created": "2026-12-03"
+ },
+ "gv-invariants-local-curves": {
+  "title": "Gopakumar–Vafa invariants of local curves",
+  "summary": "Sheaf-theoretic (Maulik–Toda) Gopakumar–Vafa invariants of total spaces of rank-two bundles over curves, compared with Bryan–Pandharipande's local Gromov–Witten theory.",
+  "created": "2026-12-03"
+ },
+ "one-dimensional-sheaves-surfaces": {
+  "title": "Cohomology of one-dimensional sheaf moduli",
+  "summary": "Betti numbers, perverse filtrations and χ-independence for moduli of one-dimensional sheaves on del Pezzo and other surfaces, and their relation to refined BPS/GV invariants of local surfaces.",
+  "created": "2026-12-03"
+ },
+ "semisimple-quantum-cohomology": {
+  "title": "Semisimple quantum cohomology and Dubrovin's conjecture",
+  "summary": "Which varieties and orbifolds have generically semisimple quantum cohomology, and how this matches full exceptional collections in derived categories.",
+  "created": "2026-12-03"
+ },
+ "grassmannian-mirrors": {
+  "title": "Mirrors for Grassmannians and flag varieties",
+  "summary": "Laurent polynomial, Plücker coordinate and cluster mirrors of Grassmannians and flag varieties, and how they recover quantum cohomology and its D-module.",
+  "created": "2026-12-03"
+ },
+ "schottky-problem-jacobians": {
+  "title": "Schottky problem and characterizations of Jacobians",
+  "summary": "Which principally polarized abelian varieties are Jacobians: the $\\Gamma_{00}$ conjecture, trisecant and Gauss-map characterizations, and the geometry of theta divisors used to detect curves.",
+  "created": "2026-12-04"
+ },
+ "f-conjecture": {
+  "title": "F-conjecture and nef cones of $\\overline{M}_{g,n}$",
+  "summary": "Whether F-nef divisors on $\\overline{M}_{g,n}$ are nef: symmetric and genus-zero reductions, boundary effectivity certificates, and the resulting description of the ample cone of $\\overline{M}_g$.",
+  "created": "2026-12-04"
+ },
+ "b-conjecture-jack-positivity": {
+  "title": "Goulden–Jackson $b$-conjecture and Jack positivity",
+  "summary": "Positivity and integrality of Jack connection coefficients, $b$-deformed Hurwitz numbers and maps on non-orientable surfaces, and their geometric realizations, e.g. via equivariant cohomology of Hilbert schemes of points.",
+  "created": "2026-12-04"
+ },
+ "attractor-dt-quivers": {
+  "title": "Attractor DT invariants of toric CY3 quivers",
+  "summary": "Computing refined attractor (BPS) invariants of quivers with potential from brane tilings of local surfaces and toric CY3s, and testing the Mozgovoy–Pioline vanishing predictions.",
+  "created": "2026-12-04"
+ },
+ "rationality-of-mg": {
+  "title": "Birational type of $M_g$",
+  "summary": "Rationality, stable rationality and unirationality of the moduli space $M_g$ of curves in low genus, typically via Mukai models and invariant theory.",
+  "created": "2026-12-07"
+ },
+ "special-loci-ag-mg": {
+  "title": "Special and Hodge loci in $\\mathcal A_g$, $M_g$",
+  "summary": "Distribution of special subvarieties, Hodge loci and Jacobians with extra endomorphisms or Hodge classes inside $\\mathcal A_g$ and the Torelli locus: density, finiteness and Zilber–Pink-type statements.",
+  "created": "2026-12-07"
+ },
+ "supersingular-loci-siegel": {
+  "title": "Supersingular loci of Siegel modular varieties",
+  "summary": "Dimensions, irreducible components and cycle classes of supersingular and other Newton/Ekedahl–Oort loci in $\\mathcal A_g$ in characteristic $p$, with parahoric level, via Deligne–Lusztig and affine Deligne–Lusztig varieties.",
+  "created": "2026-12-07"
+ },
+ "brill-noether-general-curves": {
+  "title": "Brill–Noether theory and syzygies of curves",
+  "summary": "Petri, Brill–Noether and Green-type statements for general and special curves, proved via degenerations, limit linear series, tropical methods or K3 surfaces.",
+  "created": "2026-12-07"
+ },
+ "conifold-gap": {
+  "title": "Conifold gap for higher-genus free energies",
+  "summary": "Proving that higher-genus Gromov–Witten / topological-recursion free energies near a conifold point have only the universal leading pole, for the quintic, local surfaces and toric mirror curves.",
+  "created": "2026-12-08"
+ },
+ "mg-hyperbolicity-slopes": {
+  "title": "Slopes and hyperbolicity of $\\overline{\\mathcal M}_g$",
+  "summary": "Effective cone and slope of $\\overline{\\mathcal M}_g$ and $\\overline{\\mathcal A}_g$ as $g$ grows, and quantitative non-uniruledness: covering genus and uniruled subvarieties of moduli spaces.",
+  "created": "2026-12-08"
+ },
+ "compactified-jacobians-planar": {
+  "title": "Cohomology of compactified Jacobians",
+  "summary": "Perverse filtrations, multiplicative decompositions and cohomology rings of compactified Jacobians of planar curve singularities and their families, and motivic/Quot-scheme counts for plane branches.",
+  "created": "2026-12-08"
+ },
+ "k3-rational-curve-monodromy": {
+  "title": "Monodromy of rational curves on K3 surfaces",
+  "summary": "Galois/monodromy groups of the finitely many rational curves in a primitive linear system on a general polarized K3 surface, genus by genus, and of related enumerative problems on del Pezzo surfaces.",
+  "created": "2026-12-08"
+ },
+ "permutation-equivariant-qk": {
+  "title": "Permutation-equivariant quantum K-theory",
+  "summary": "Givental's permutation-equivariant quantum K-theory: $S_n$-equivariant Euler characteristics of tautological classes on $\\overline M_{g,n}$ and stable maps, their string/dilaton equations, reconstruction and explicit potentials.",
+  "created": "2026-12-08"
+ },
+ "cy5-circle-exchange": {
+  "title": "Stable pairs and circle actions on CY5s",
+  "summary": "Comparing K-theoretic stable-pair invariants of threefolds arising as fixed loci of different circles in a Calabi–Yau fivefold (Nekrasov–Okounkov membranes), and local-curve factors in universal curve counting on CY3s.",
+  "created": "2026-12-09"
+ },
+ "tautological-chow-mgn": {
+  "title": "When is $A^*(\\mathcal M_{g,n})$ tautological?",
+  "summary": "Determining the finitely many $(g,n)$ for which the rational Chow ring of $\\mathcal M_{g,n}$ equals the tautological ring, via stratifications by gonality and canonical models, versus constructions of non-tautological cycles.",
+  "created": "2026-12-10"
+ },
+ "quantum-cohomology-schubert-varieties": {
+  "title": "Quantum cohomology of Schubert varieties",
+  "summary": "Presentations, Chevalley formulas and mirrors (Peterson-type and Lie-theoretic superpotentials) for the quantum cohomology of smooth Schubert varieties in flag varieties.",
+  "created": "2026-12-10"
+ },
+ "beyond-git-compactifications-mg": {
+  "title": "Beyond-GIT modular compactifications of $M_{g,n}$",
+  "summary": "Constructing and classifying compactifications of $M_{g,n}$ by curves with $A_r$ and other singularities as good moduli spaces, via Θ- and S-completeness, and intrinsic approaches to the Hassett–Keel program.",
+  "created": "2026-12-10"
+ },
+ "monopole-localization-surfaces": {
+  "title": "Monopole localization for sheaf invariants of surfaces",
+  "summary": "Using moduli of nonabelian monopoles (sheaves with sections) and their $\\mathbb C^*$ localization to reduce Donaldson, Segre/Verlinde and Vafa–Witten type instanton invariants of algebraic surfaces to Seiberg–Witten invariants and Hilbert-scheme integrals.",
+  "created": "2026-12-11"
+ },
+ "nonvarying-strata-differentials": {
+  "title": "Siegel–Veech constants and Picard groups of strata",
+  "summary": "Which strata of differentials are nonvarying (constant Siegel–Veech constants on Teichmüller curves), and how this matches tautological classes, Picard groups, quasimodular Hurwitz counts and Gorenstein singularities attached to differentials.",
+  "created": "2026-12-11"
+ },
+ "quasimodularity-hilbert-scheme-integrals": {
+  "title": "Quasimodularity of Hilbert-scheme integrals",
+  "summary": "Okounkov's multiple $q$-zeta conjecture and Qin's quasimodularity conjecture for generating series of tautological (and tangent) integrals over Hilbert schemes of points on surfaces, via Nakajima operators, $q$-traces and equivariant localization.",
+  "created": "2026-12-11"
+ },
+ "quot-schemes-curves-cohomology": {
+  "title": "Cohomology of Quot schemes on curves",
+  "summary": "Bases, relations among Atiyah–Bott classes, perverse filtrations and Virasoro constraints for Quot schemes of zero-dimensional and higher-rank quotients on smooth curves, via Hecke modifications, Yangians and cohomological Hall algebras.",
+  "created": "2026-12-11"
+ },
+ "mapping-class-group-rigidity": {
+  "title": "Rigidity of mapping class groups via moduli",
+  "summary": "Property (T), Ivanov's conjecture, Putman–Wieland and finiteness of surface-group characters, attacked through holomorphic forms and test curves on $\\mathcal M_{g,n}$ and its compactification.",
+  "created": "2026-12-14"
+ },
+ "vertex-algebra-coinvariant-bundles": {
+  "title": "Vector bundles of VOA coinvariants",
+  "summary": "When sheaves of coinvariants from vertex operator algebras on $\\overline{\\mathcal M}_{g,n}$ are vector bundles, beyond rational VOAs: strong identity conditions, admissible levels, coherence and rank formulas.",
+  "created": "2026-12-14"
+ },
+ "borot-eynard-knots-tr": {
+  "title": "Topological recursion for knot invariants",
+  "summary": "Borot–Eynard's prediction that topological recursion on the A-polynomial curve recovers colored Jones asymptotics, and proofs for specific knot families.",
+  "created": "2026-12-14"
+ },
+ "virasoro-constraints": {
+  "title": "Virasoro constraints for Gromov–Witten theory",
+  "summary": "Proofs of the Eguchi–Hori–Xiong Virasoro conjecture beyond the semisimple case: genus-one reductions, complete intersections, and claimed all-genus proofs for arbitrary smooth projective varieties.",
+  "created": "2026-12-15"
+ },
+ "banana-manifolds": {
+  "title": "Curve counting on banana-fibred threefolds",
+  "summary": "GW/DT/PT invariants of threefolds whose singular fibres are banana configurations (banana manifold, banana nano-manifolds, the complex $S^6$), and their Siegel and Jacobi modularity in fibre and base degrees.",
+  "created": "2026-12-15"
+ },
+ "tautological-chow-rg-ag": {
+  "title": "Chow rings of $\\mathcal R_g$ and $\\mathcal A_g$",
+  "summary": "Whether rational Chow rings of moduli of Prym curves $\\mathcal R_g$ and of $\\mathcal A_g$ in low genus are tautological or finitely generated, via Prym maps, gonality stratifications and explicit models, versus non-tautological bielliptic classes.",
+  "created": "2026-12-15"
+ },
+ "tevelev-degrees": {
+  "title": "Tevelev degrees and fixed-domain counts",
+  "summary": "Counting maps from a fixed pointed curve to a target with prescribed images of markings (Tevelev degrees), via Hurwitz spaces, tropical correspondence and higher-genus or fixed-$j$ variants, and their relations to classical curve counts.",
+  "created": "2026-12-15"
+ },
+ "totally-geodesic-mgn": {
+  "title": "Totally geodesic subvarieties of $\\mathcal M_{g,n}$",
+  "summary": "Teichmüller and Weil–Petersson totally geodesic subvarieties of $\\mathcal M_{g,n}$ and the invariant subvarieties of strata behind them: exotic examples (flex, gothic, Desboves loci), characterizations, finiteness and covering constructions.",
+  "created": "2026-12-16"
+ },
+ "masur-veech-volumes": {
+  "title": "Masur–Veech volumes via intersection theory",
+  "summary": "Computing Masur–Veech volumes of strata of abelian and quadratic differentials through Chiodo classes, DR cycles and integrable hierarchies, and proving their large-genus asymptotics.",
+  "created": "2026-12-16"
+ },
+ "tautological-rings-strata": {
+  "title": "Tautological rings of strata of differentials",
+  "summary": "Whether Chow and cohomology rings of compactified strata of differentials (multi-scale compactification) are spanned by tautological classes, genus by genus, and which relations generate them.",
+  "created": "2026-12-16"
+ }
+}

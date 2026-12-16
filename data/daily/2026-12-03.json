@@ -1,0 +1,723 @@
+{
+ "date": "2026-12-03",
+ "lede": "Modularity tests for MSW invariants of compact CY3s from two groups; degree-two GV invariants of local curves of genus $\\ge 2$; CvGKT divisibility conjecture proved.",
+ "groups": [
+  {
+   "title": "MSW invariants of compact CY3s",
+   "items": [
+    {
+     "id": "arxiv:2612.02600",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.02600",
+     "title": "Pushing the boundaries: new MSW invariants for compact Calabi-Yau threefolds",
+     "authors": [
+      "Sergei Alexandrov",
+      "Soheyla Feyzbakhsh",
+      "Albrecht Klemm",
+      "Boris Pioline",
+      "Thorsten Schimannek",
+      "CYCLOPS collaboration"
+     ],
+     "date": "2026-12-03",
+     "categories": [
+      "hep-th",
+      "math.AG"
+     ],
+     "comments": "24 pages; 6 companion drafts, supporting data and code available from the Git repository this https URL",
+     "journal_ref": "",
+     "story": "msw-invariants-compact-cy3",
+     "takeaway": "Rank-0 DT (D4-D2-D0) series for four one-parameter CY3s, studied via wall-crossing and PT/GV invariants, are consistent with S-duality's modular and mock modular predictions.",
+     "result": "The paper announces (i) the unit-D4 series for the double cover of the del Pezzo threefold $B_5$ (AESZ #51), GV data through genus 60 fixing all 19 polar terms, (ii) direct integration to genus 42 for $X_{3,2,2}$ via proposed pseudo-hybrid singular coefficients, geometric data and unit-D4 modularity, (iii) all 36 polar terms for two D4 units on the quintic, fixing a depth-one mock modular form, and (iv) a depth-two mock modular test for three units on the decantic $X_{10}$.",
+     "method": "Wall-crossing in tilt stability, using proven Bogomolov–Gieseker-type inequalities, relates rank-0 DT invariants to PT invariants. MNOP relates the latter to GV invariants from direct integration of the holomorphic anomaly equations with new boundary data. Claude Code and Codex were used to generalize the wall-crossing theorem and to code the recursion.",
+     "context": "Extends [Alexandrov–Feyzbakhsh–Klemm–Pioline–Schimannek](https://arxiv.org/abs/2301.08066). The paper is a condensed announcement; drafts (not yet for publication), data and code are in the [CYCLOPS repository](https://github.com/cyclops-collab/cyclops-public).",
+     "kind": "computation",
+     "authorship": "ai-assisted",
+     "evidence": "with a number of significant extensions made possible by combining human expertise with publicly available AI models",
+     "conditional_on": [
+      "S-duality (mock) modularity of MSW generating series",
+      "proposed singular coefficients at the pseudo-hybrid point of $X_{3,2,2}$",
+      "higher-genus mirror symmetry and direct integration with conifold gaps, Castelnuovo vanishings and, for AESZ #51, regularity at infinity",
+      "the MNOP correspondence between GV and PT series where not proved"
+     ],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "parallel",
+       "target": "arxiv:2612.04265",
+       "note": "Same GV-to-MSW method on another non-hypergeometric one-parameter CY3"
+      },
+      {
+       "type": "extends",
+       "target": "https://arxiv.org/abs/2301.08066",
+       "note": "Earlier wall-crossing determination of polar terms by the same authors"
+      }
+     ],
+     "extra_links": [
+      {
+       "label": "Repository",
+       "url": "https://github.com/cyclops-collab/cyclops-public"
+      }
+     ],
+     "fact_check": "fixed"
+    },
+    {
+     "id": "arxiv:2612.04265",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.04265",
+     "title": "MSW invariants for a determinantal Calabi-Yau threefold",
+     "authors": [
+      "Joseph McGovern",
+      "Emanuel Scheidegger"
+     ],
+     "date": "2026-12-03",
+     "categories": [
+      "hep-th"
+     ],
+     "comments": "36 pages, ancillary Mathematica notebook contains GV invariants",
+     "journal_ref": "",
+     "story": "msw-invariants-compact-cy3",
+     "takeaway": "Two polar MSW invariants of a determinantal double-cover CY3 (mirror operator AESZ 211) fix a modular form; independently recomputed coefficients agree.",
+     "result": "For $\\widetilde Y_S$, a smooth double cover of a determinantal threefold in $\\mathbb{WP}^4_{11222}$ ($\\kappa=2$, $c_2\\cdot H=20$, $h^{2,1}=23$), polar terms $-2$ and $80$ determine $h_{1,\\mu}$ in a two-dimensional space of modular forms. Three further coefficients computed by wall-crossing match. GV invariants are obtained through genus 18 from boundary data and through genus 19 using modularity.",
+     "method": "Direct integration of the holomorphic anomaly equations uses boundary data at $\\varphi=\\infty$ from a proposed noncommutative resolution of a nodal double cover of a singular Fano threefold. MNOP converts GV invariants to PT invariants. Then Feyzbakhsh's wall-crossing formula gives MSW invariants.",
+     "context": "Applies the GV/DT approach of [Alexandrov–Feyzbakhsh–Klemm–Pioline–Schimannek](https://arxiv.org/abs/2301.08066) to a non-hypergeometric model from the Hori–Knapp GLSM.",
+     "kind": "computation",
+     "authorship": "undisclosed",
+     "conditional_on": [
+      "S-duality modularity of MSW generating series",
+      "higher-genus mirror symmetry, Castelnuovo vanishing for $\\widetilde Y_S$, the conifold gaps and regularity at the apparent singularity and at $\\varphi=\\infty$",
+      "the proposed noncommutative phase at $\\varphi=\\infty$, its constant terms with $\\chi(\\widehat X)=-44$ and ten nodes, and the torsion-refined GV expansion with Castelnuovo vanishing",
+      "the MNOP correspondence for $\\widetilde Y_S$"
+     ],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "parallel",
+       "target": "arxiv:2612.02600",
+       "note": "Same method; CYCLOPS treats AESZ #51 and three further models"
+      }
+     ],
+     "fact_check": "fixed"
+    }
+   ],
+   "connection": "Both fix candidate unit-D4 modular series for one-parameter CY3s with non-hypergeometric mirror operators (AESZ #51, AESZ 211) via the GV/PT correspondence and wall-crossing to rank-0 DT invariants."
+  },
+  {
+   "title": "One-dimensional sheaves and GV invariants",
+   "items": [
+    {
+     "id": "arxiv:2612.03537",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.03537",
+     "title": "Degree-two Gopakumar--Vafa invariants of local curves in arbitrary genus",
+     "authors": [
+      "Yexu Xing"
+     ],
+     "date": "2026-12-03",
+     "categories": [
+      "math.AG"
+     ],
+     "comments": "",
+     "journal_ref": "",
+     "story": "gv-invariants-local-curves",
+     "takeaway": "Full degree-two Maulik–Toda GV polynomial of $\\mathrm{Tot}_C(N)$, $\\det N=\\omega_C$, general $N$, base genus $g\\ge2$; agrees with Bryan–Pandharipande's GW prediction.",
+     "result": "For general $L\\in\\mathrm{Pic}^\\ell(C)$, $\\ell\\ge\\lceil(3g-3)/2\\rceil$, and a general extension $N$ of $L$ by $KL^{-1}$: $F_N(x)=x^{2g-1}\\mathcal A_g(x)-\\tfrac{x^g}{2}\\bigl(x^{g-1}+(4-x)^{g-1}\\bigr)$, $\\mathcal A_g=(4+2\\sqrt x)^{g-1}+(4-2\\sqrt x)^{g-1}$, for all Euler characteristics. Special extensions can change the sign of the genus-$g$ coefficient.",
+     "method": "Kinjo–Masuda critical chart on $L$-twisted Higgs moduli. Spectral-curve contributions are Euler-integrated over weighted Abel fibres. Cohomology of twisted $\\mathrm{PGL}_2$ moduli sits in even uncentred perverse degrees, so two presentations of $N$ with consecutive quotient degrees give opposite-sign parity identities that determine $F_N$.",
+     "context": "Extends [Davison–Koseki](https://arxiv.org/abs/2408.11698), who computed genus two and the extremal coefficients; GW side from [Bryan–Pandharipande](https://arxiv.org/abs/math/0411037).",
+     "kind": "theorem",
+     "authorship": "ai-assisted",
+     "evidence": "The author used OpenAI Codex to help develop and check proofs, consult the literature",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "extends",
+       "target": "https://arxiv.org/abs/2408.11698",
+       "note": "Davison–Koseki: genus two and extremal coefficients"
+      }
+     ],
+     "fact_check": "fixed"
+    },
+    {
+     "id": "arxiv:2612.04048",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.04048",
+     "title": "Two proofs of the Choi-van Garrel-Katz-Takahashi conjecture",
+     "authors": [
+      "Lutian Zhao"
+     ],
+     "date": "2026-12-03",
+     "categories": [
+      "math.AG"
+     ],
+     "comments": "",
+     "journal_ref": "",
+     "story": "one-dimensional-sheaves-surfaces",
+     "takeaway": "For every nonzero effective $\\beta$ on a smooth complex del Pezzo surface, $[w]_q$ divides the Poincaré polynomial of $M_{\\beta,1}$. Proofs via Bridgeland wall-crossing and relative Fourier–Mukai.",
+     "result": "For the moduli $M_{\\beta,a}$ of $(-K_S)$-Gieseker semistable pure one-dimensional sheaves of class $\\beta$ and Euler characteristic $a$, $q$ records half the cohomological degree. With $w=-K_S\\cdot\\beta$, $P_\\beta(q)=[w]_q\\,Q_\\beta(q)$ with $Q_\\beta\\in\\mathbb Z_{\\ge0}[q]$, palindromic of degree $2p_a(\\beta)$ when $M_{\\beta,1}\\neq\\emptyset$. The same holds for $M_{\\beta,a}$ whenever $\\gcd(w,a)=1$.",
+     "method": "First proof: Bridgeland wall-crossing from an empty chamber with induction on the discriminant. Second: blowing up an anticanonical pencil gives a rational elliptic surface where relative Fourier–Mukai yields rank-$w$ sheaves; cyclic rotation in the Yoshioka–Mozgovoy blowup formula forces zeros at nontrivial $w$-th roots of unity, preserved by wall-crossing.",
+     "context": "[Choi–van Garrel–Katz–Takahashi](https://arxiv.org/abs/1804.00679) conjectured divisibility and palindromicity for line classes, conic classes and classes that are nef and big. [Guo–Wu](https://arxiv.org/abs/2501.05622) stated divisibility for all nonzero effective classes, proved it on $\\mathbb P^2$ and deduced it for general $S$ from Bousseau's conjectural refined sheaves/GW correspondence. Both proofs here are sheaf-theoretic.",
+     "kind": "theorem",
+     "authorship": "ai-assisted",
+     "evidence": "It was also used to discuss mathematical arguments and suggest points for further verification.",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "answers",
+       "target": "https://arxiv.org/abs/1804.00679",
+       "note": "Proves the CvGKT divisibility conjecture for all effective classes"
+      },
+      {
+       "type": "extends",
+       "target": "https://arxiv.org/abs/2501.05622",
+       "note": "Removes dependence on Bousseau's refined correspondence beyond P^2"
+      }
+     ],
+     "fact_check": "fixed"
+    }
+   ]
+  },
+  {
+   "title": "Quantum cohomology and mirror symmetry",
+   "items": [
+    {
+     "id": "arxiv:2612.02662",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.02662",
+     "title": "Semisimple orbifold quantum cohomology and blow-ups at smooth points",
+     "authors": [
+      "Alex Junior Gomez Saltachin"
+     ],
+     "date": "2026-12-03",
+     "categories": [
+      "math.AG"
+     ],
+     "comments": "26 pages, 1 table",
+     "journal_ref": "",
+     "story": "semisimple-quantum-cohomology",
+     "takeaway": "Generic semisimplicity of $(p,p)$ big orbifold quantum cohomology of normal projective surfaces with quotient singularities survives blow-ups at smooth points, via degeneration to the normal cone.",
+     "result": "If the $(p,p)$-part of big genus-0 orbifold quantum cohomology of the canonical stack of a normal projective complex surface with quotient singularities is generically semisimple, so is that of its blow-up at finitely many smooth points. No anticanonical positivity is assumed. Hence generic semisimplicity for smooth-point blow-ups of projective toric surfaces with quotient singularities, among them three cascades of log del Pezzo surfaces with $\\tfrac13(1,1)$ points, including quasismooth $X_{10}\\subset\\mathbb P(1,2,3,5)$.",
+     "method": "For $\\beta\\ne0$, the Abramovich–Fantechi degeneration formula shows that genus-0 orbifold GW invariants with inherited primary insertions, twisted or not, are unchanged in classes $\\pi^!\\beta$ and vanish in $\\pi^!\\beta+de$, $d>0$. Bayer's degeneration of the quantum product then splits off one idempotent for the exceptional curve.",
+     "context": "Orbifold version of [Bayer's blow-up theorem](https://arxiv.org/abs/math/0403260), a test of the modified Dubrovin conjecture. For rational surfaces with quotient singularities, full exceptional collections on the minimal resolutions and Ishii–Ueda's decomposition give full exceptional collections on the canonical stacks.",
+     "kind": "theorem",
+     "authorship": "ai-assisted",
+     "evidence": "to assist with the development and checking of the arguments, the literature search, language",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "extends",
+       "target": "https://arxiv.org/abs/math/0403260",
+       "note": "Bayer: blow-ups of smooth varieties at points"
+      }
+     ],
+     "fact_check": "fixed"
+    },
+    {
+     "id": "arxiv:2612.02828",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.02828",
+     "title": "Hidden critical points of the Eguchi--Hori--Xiong mirror",
+     "authors": [
+      "Linda Chen",
+      "Elana Kalashnikov"
+     ],
+     "date": "2026-12-03",
+     "categories": [
+      "math.AG"
+     ],
+     "comments": "25 pages, comments welcome!",
+     "journal_ref": "",
+     "story": "grassmannian-mirrors",
+     "takeaway": "$QH^*(\\mathrm{Gr}(n,r))[q^{-1}]$ recovered from the Eguchi–Hori–Xiong Laurent polynomial by adding parameters, taking the scheme-theoretic closure of the relative critical locus, then specializing.",
+     "result": "An extension $W_{rec}$ of the EHX mirror to $T_{rec}\\times\\mathbb C^r$ gives $QH^*(\\mathrm{Gr}(n,r))_{(q)}\\cong\\mathbb C[\\mathrm{Gr}(n,r)^\\circ][q]/T(I_{rec}\\cap\\mathbb C[\\mathrm{Gr}(n,r)^\\circ\\times\\mathbb C^r])$, where $T$ specializes the parameters to $(0,\\ldots,0,q)$. The closure of the relative critical locus is the image of a section over the Vandermonde locus. Alternatively, regular combinations of cluster-local derivatives, using only explicit cyclic-shift mutations, give the same ring.",
+     "method": "Elementary: Schur polynomial identities and three-term Plücker relations, without input from the Lie-theoretic or Plücker coordinate mirror theorems.",
+     "context": "[Marsh–Rietsch's Plücker coordinate mirror](https://arxiv.org/abs/1307.1085) recovers the missing critical points but relies on the Lie-theoretic mirror.",
+     "kind": "theorem",
+     "authorship": "ai-assisted",
+     "evidence": "AI (ChatGPT 6.1) was used for computations and analysis of examples to gain insight",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "overlaps",
+       "target": "https://arxiv.org/abs/1307.1085",
+       "note": "Independent route to the missing EHX critical points"
+      }
+     ],
+     "fact_check": "fixed"
+    },
+    {
+     "id": "arxiv:2611.37147",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2611.37147",
+     "title": "Correspondence between Gravitational Virtual Structure Constants and Gravitational Gromov-Witten Invariants of Projective Calabi-Yau Hypersurfaces",
+     "authors": [
+      "Masao Jinzenji"
+     ],
+     "date": "2026-12-03",
+     "categories": [
+      "math.AG",
+      "hep-th",
+      "math-ph"
+     ],
+     "comments": "20pages, 3tables, acknowledgement added",
+     "journal_ref": "",
+     "takeaway": "Gravitational virtual structure constants of CY hypersurfaces in $\\mathbb P^{k-1}$ give two-point genus-0 descendant invariants after the mirror map, reproving Givental's mirror theorem.",
+     "result": "For $1\\le m\\le j\\le k-2$, the iterated integrals $J^{k,k}_{j,m}$ of generating series of virtual structure constants (residue integrals from quasimap moduli) satisfy an identity after inverting the mirror map. In $J^{k,k}_{j,m}(x(t))$, the coefficient of $t^{m-n}e^{dt}$ is $\\frac{1}{k(m-n)!}\\langle\\tau_{n-1}(\\mathcal O_{h^{k-2-j+m-n}})\\mathcal O_{h^{j-m}}\\rangle_{0,d}$ for $1\\le n\\le m$, $d\\ge1$. The case $m=j$ gives Givental's $J$-function statement. Also defines formal 'ghost' invariants $\\langle\\mathcal O_{h^{k-2}}\\mathcal O_{h^{-1}}\\rangle_{0,d}$.",
+     "method": "Induction on $m$ uses a residue identity and the earlier mirror theorem for virtual structure constants, together with the divisor axiom, Hori's equation and genus-0 topological recursion. The $J$-function comparison also uses Jinzenji–Matsuzaka's period formula.",
+     "kind": "theorem",
+     "authorship": "undisclosed",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "fact_check": "fixed"
+    }
+   ]
+  }
+ ],
+ "adjacent": [
+  {
+   "id": "arxiv:2612.04211",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.04211",
+   "title": "The Exact M5-brane Superconformal Index",
+   "authors": [
+    "Mathew Bullimore",
+    "Rishi Mouland"
+   ],
+   "line": "Physics proposal; conjectures DT and stable-pairs counts on $\\mathbb C^3$ for giant-graviton expansion terms."
+  },
+  {
+   "id": "arxiv:2612.04197",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.04197",
+   "title": "Hyperkähler Fourfolds with $b_2=23$ Are of $K3^{[2]}$ Type",
+   "authors": [
+    "Jie Fu",
+    "Shihao Wang",
+    "Zhiwei Zheng"
+   ],
+   "line": "The AI-generated Hexagon 2612.00172 claims the classification for all $b_2\\ge5$."
+  },
+  {
+   "id": "hexagon:2612.00172",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.00172v2",
+   "title": "Classification of compact hyper-K\\\"ahler fourfolds",
+   "authors": [
+    "Buer Baji"
+   ],
+   "line": "Claims deformation types $K3^{[2]}$ or generalized Kummer whenever $b_2\\ge5$."
+  },
+  {
+   "id": "hexagon:2612.00162",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.00162v3",
+   "title": "Stable bundles on simply connected Kähler surfaces have a quadratic discriminant gap",
+   "authors": [
+    "Floris Alderliefste"
+   ],
+   "line": "Le Potier function versus Bogomolov–Gieseker parabola on surfaces with finite $\\pi_1$."
+  },
+  {
+   "id": "arxiv:2612.02775",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.02775",
+   "title": "Boundary t-structures on derived categories of abelian surfaces. I",
+   "authors": [
+    "Alexander Polishchuk"
+   ],
+   "line": "Includes the Thurston compactification of stability space for Picard rank one."
+  },
+  {
+   "id": "arxiv:2612.03158",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.03158",
+   "title": "The geometric $P=W$ conjecture for rank two character varieties",
+   "authors": [
+    "Pengfei Huang",
+    "Tao Su"
+   ],
+   "line": ""
+  },
+  {
+   "id": "arxiv:2612.03952",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.03952",
+   "title": "Four formulas for CSM classes of open quiver loci in arbitrary orientation",
+   "authors": [
+    "Moriah Elkin"
+   ],
+   "line": ""
+  },
+  {
+   "id": "hexagon:2612.00179",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.00179v1",
+   "title": "FOURIER ZEROS AND THE SCHOTTKY PROBLEM II: FROM THETA DIVISORS TO FOURIER TRANSFORMS OF VORONOI",
+   "authors": [
+    "Ryo Nishimura"
+   ],
+   "line": "[withdrawn] Withdrawn 3 December; theta-divisor Gauss traces and tropical degenerations of ppavs."
+  }
+ ],
+ "revisions": [],
+ "triage": [
+  {
+   "id": "arxiv:2612.02519",
+   "tier": "out",
+   "why": "AG codes"
+  },
+  {
+   "id": "arxiv:2612.02522",
+   "tier": "out",
+   "why": "Smooth function rings, flatness"
+  },
+  {
+   "id": "arxiv:2612.02651",
+   "tier": "out",
+   "why": "Maximal curves over finite fields"
+  },
+  {
+   "id": "arxiv:2612.02652",
+   "tier": "out",
+   "why": "Torsion of abelian varieties, arithmetic"
+  },
+  {
+   "id": "arxiv:2612.02662",
+   "tier": "core",
+   "why": "Orbifold quantum cohomology semisimplicity"
+  },
+  {
+   "id": "arxiv:2612.02707",
+   "tier": "out",
+   "why": "Gauge theory partition functions on 4-manifolds"
+  },
+  {
+   "id": "arxiv:2612.02775",
+   "tier": "adjacent",
+   "why": "Stability conditions without counts"
+  },
+  {
+   "id": "arxiv:2612.02789",
+   "tier": "out",
+   "why": "Group algebras"
+  },
+  {
+   "id": "arxiv:2612.02828",
+   "tier": "core",
+   "why": "Mirror recovery of Grassmannian quantum cohomology"
+  },
+  {
+   "id": "arxiv:2612.02858",
+   "tier": "out",
+   "why": "Singularities"
+  },
+  {
+   "id": "arxiv:2612.03012",
+   "tier": "out",
+   "why": "Commutative algebra"
+  },
+  {
+   "id": "arxiv:2612.03016",
+   "tier": "out",
+   "why": "Singularity algebras"
+  },
+  {
+   "id": "arxiv:2612.03126",
+   "tier": "out",
+   "why": "Foliated deformation theory"
+  },
+  {
+   "id": "arxiv:2612.03158",
+   "tier": "adjacent",
+   "why": "Character varieties, P=W"
+  },
+  {
+   "id": "arxiv:2612.03214",
+   "tier": "out",
+   "why": "Group actions on CY manifolds"
+  },
+  {
+   "id": "arxiv:2612.03248",
+   "tier": "out",
+   "why": "Infinite-dimensional bundles"
+  },
+  {
+   "id": "arxiv:2612.03310",
+   "tier": "out",
+   "why": "Positive characteristic birational geometry"
+  },
+  {
+   "id": "arxiv:2612.03350",
+   "tier": "out",
+   "why": "Complex families, Kähler fibres"
+  },
+  {
+   "id": "arxiv:2612.03537",
+   "tier": "core",
+   "why": "GV invariants of local curves"
+  },
+  {
+   "id": "arxiv:2612.03591",
+   "tier": "out",
+   "why": "Additive combinatorics"
+  },
+  {
+   "id": "arxiv:2612.03764",
+   "tier": "out",
+   "why": "Deformation rigidity of algebraic laws"
+  },
+  {
+   "id": "arxiv:2612.03776",
+   "tier": "out",
+   "why": "Real algebra"
+  },
+  {
+   "id": "arxiv:2612.03876",
+   "tier": "out",
+   "why": "Integral Tate conjecture, arithmetic"
+  },
+  {
+   "id": "arxiv:2612.03942",
+   "tier": "out",
+   "why": "Categorical logic"
+  },
+  {
+   "id": "arxiv:2612.03952",
+   "tier": "adjacent",
+   "why": "Equivariant CSM classes, quiver loci"
+  },
+  {
+   "id": "arxiv:2612.04048",
+   "tier": "core",
+   "why": "One-dimensional sheaves, GV-related Betti numbers"
+  },
+  {
+   "id": "arxiv:2612.04197",
+   "tier": "adjacent",
+   "why": "Hyperkähler classification, not enumerative"
+  },
+  {
+   "id": "arxiv:2612.04284",
+   "tier": "out",
+   "why": "Quadratic forms"
+  },
+  {
+   "id": "arxiv:2612.04301",
+   "tier": "out",
+   "why": "Function fields, C_r property"
+  },
+  {
+   "id": "arxiv:2612.04335",
+   "tier": "out",
+   "why": "Differential geometry inequality"
+  },
+  {
+   "id": "arxiv:2612.02600",
+   "tier": "core",
+   "why": "MSW/DT invariants of compact CY3s"
+  },
+  {
+   "id": "arxiv:2612.02679",
+   "tier": "out",
+   "why": "Machine learning identifiability"
+  },
+  {
+   "id": "arxiv:2612.04050",
+   "tier": "out",
+   "why": "Game theory"
+  },
+  {
+   "id": "arxiv:2611.37147",
+   "tier": "core",
+   "why": "Genus-0 GW invariants, mirror theorem"
+  },
+  {
+   "id": "arxiv:2612.04211",
+   "tier": "adjacent",
+   "why": "Physics; conjectural DT counts"
+  },
+  {
+   "id": "arxiv:2612.04265",
+   "tier": "core",
+   "why": "MSW invariants of compact CY3"
+  },
+  {
+   "id": "hexagon:2612.00246",
+   "tier": "out",
+   "why": "Rigidity theory embeddings"
+  },
+  {
+   "id": "hexagon:2612.00249",
+   "tier": "out",
+   "why": "Number fields"
+  },
+  {
+   "id": "hexagon:2612.00226",
+   "tier": "out",
+   "why": "Tensor asymptotic rank"
+  },
+  {
+   "id": "hexagon:2612.00220",
+   "tier": "out",
+   "why": "Complex polynomial inequalities"
+  },
+  {
+   "id": "hexagon:2612.00206",
+   "tier": "out",
+   "why": "Complex polynomial inequalities"
+  },
+  {
+   "id": "hexagon:2612.00199",
+   "tier": "out",
+   "why": "Motivic homotopy theory"
+  },
+  {
+   "id": "hexagon:2612.00198",
+   "tier": "out",
+   "why": "Affine Weyl group combinatorics"
+  },
+  {
+   "id": "hexagon:2612.00188",
+   "tier": "out",
+   "why": "Nash equilibria count"
+  },
+  {
+   "id": "hexagon:2612.00182",
+   "tier": "out",
+   "why": "Arithmetic of abelian varieties"
+  },
+  {
+   "id": "hexagon:2612.00181",
+   "tier": "out",
+   "why": "Graph realization spaces"
+  },
+  {
+   "id": "hexagon:2612.00179",
+   "tier": "adjacent",
+   "why": "Withdrawn; theta divisors and A_g"
+  },
+  {
+   "id": "hexagon:2612.00172",
+   "tier": "adjacent",
+   "why": "Hyperkähler classification, not enumerative"
+  },
+  {
+   "id": "hexagon:2612.00165",
+   "tier": "out",
+   "why": "Complex six-spheres, topology"
+  },
+  {
+   "id": "hexagon:2612.00163",
+   "tier": "out",
+   "why": "Complex six-spheres, topology"
+  },
+  {
+   "id": "hexagon:2612.00159",
+   "tier": "out",
+   "why": "Complex threefolds"
+  },
+  {
+   "id": "hexagon:2612.00162",
+   "tier": "adjacent",
+   "why": "Moduli of sheaves, no counts"
+  },
+  {
+   "id": "hexagon:2612.00160",
+   "tier": "out",
+   "why": "Étale cohomological dimension"
+  },
+  {
+   "id": "hexagon:2612.00161",
+   "tier": "out",
+   "why": "Complex threefold automorphisms"
+  },
+  {
+   "id": "arxiv:2608.29723",
+   "tier": "out",
+   "why": "General relativity; false author match"
+  },
+  {
+   "id": "arxiv:2610.16973",
+   "tier": "out",
+   "why": "Black hole physics; false author match"
+  }
+ ],
+ "new_stories": {
+  "msw-invariants-compact-cy3": {
+   "title": "MSW invariants of compact CY3s",
+   "summary": "Computing rank-0 Donaldson–Thomas (D4-D2-D0) invariants of compact Calabi–Yau threefolds via wall-crossing from PT/GV invariants, and testing their predicted (mock) modularity."
+  },
+  "gv-invariants-local-curves": {
+   "title": "Gopakumar–Vafa invariants of local curves",
+   "summary": "Sheaf-theoretic (Maulik–Toda) Gopakumar–Vafa invariants of total spaces of rank-two bundles over curves, compared with Bryan–Pandharipande's local Gromov–Witten theory."
+  },
+  "one-dimensional-sheaves-surfaces": {
+   "title": "Cohomology of one-dimensional sheaf moduli",
+   "summary": "Betti numbers, perverse filtrations and χ-independence for moduli of one-dimensional sheaves on del Pezzo and other surfaces, and their relation to refined BPS/GV invariants of local surfaces."
+  },
+  "semisimple-quantum-cohomology": {
+   "title": "Semisimple quantum cohomology and Dubrovin's conjecture",
+   "summary": "Which varieties and orbifolds have generically semisimple quantum cohomology, and how this matches full exceptional collections in derived categories."
+  },
+  "grassmannian-mirrors": {
+   "title": "Mirrors for Grassmannians and flag varieties",
+   "summary": "Laurent polynomial, Plücker coordinate and cluster mirrors of Grassmannians and flag varieties, and how they recover quantum cohomology and its D-module."
+  }
+ },
+ "meta": {
+  "model": "Claude Opus 5.5",
+  "engine": "claude",
+  "seconds": 241,
+  "exit": 0,
+  "warnings": [],
+  "candidates": 54,
+  "collector_errors": [],
+  "job": ".work/jobs/claude-2026-12-03-20261216-180530",
+  "factcheck": {
+   "model": "GPT-6.3 Astra",
+   "seconds": 179,
+   "job": ".work/jobs/check-codex-2026-12-03-20261216-180934",
+   "log": [
+    "group 0.connection: 'Both fix unit-D4 modular series for one-parameter CY3s with non-hypergeometric mirror operators (AESZ #51, AESZ 211) via' -> 'Both fix candidate unit-D4 modular series for one-parameter CY3s with non-hypergeometric mirror operators (AESZ #51, AES'",
+    "group 1.connection: '' -> ''",
+    "group 2.connection: '' -> ''",
+    "arxiv:2612.02600.takeaway: 'Polar terms of rank-0 DT (D4-D2-D0) series for four one-parameter CY3s, via wall-crossing to PT/GV invariants, match S-d' -> 'Rank-0 DT (D4-D2-D0) series for four one-parameter CY3s, studied via wall-crossing and PT/GV invariants, are consistent '",
+    "arxiv:2612.02600.result: 'Announced: (i) unit-D4 series for the double cover of the del Pezzo threefold $B_5$ (AESZ #51), GV invariants to genus 6' -> 'The paper announces (i) the unit-D4 series for the double cover of the del Pezzo threefold $B_5$ (AESZ #51), GV data thr'",
+    "arxiv:2612.02600.conditional_on: ['S-duality (mock) modularity of MSW generating series', 'proposed singular coefficients at the pseudo-hybrid point of $X_{3,2,2}$'] -> ['S-duality (mock) modularity of MSW generating series', 'proposed singular coefficients at the pseudo-hybrid point of $X_{3,2,2}$', 'higher-genus mirror symmetry and direct integration with conifold gaps, Castelnuovo vanishings and, for AESZ #51, regularity at infinity', 'the MNOP correspondence between GV and PT series where not proved']",
+    "arxiv:2612.02600.method: 'Wall-crossing in tilt stability, using proven Bogomolov–Gieseker-type inequalities, expresses rank-0 DT invariants throu' -> 'Wall-crossing in tilt stability, using proven Bogomolov–Gieseker-type inequalities, relates rank-0 DT invariants to PT i'",
+    "arxiv:2612.02600: problem: Unit charge gives modular forms (§§1, 3–4). Modularity predicts one polar coefficient for $X_{3,2,2}$ (§4.3) and constrains none of the decantic’s eleven (§6.3).",
+    "arxiv:2612.02600: problem: The pseudo-hybrid poles and standard conditions suffice through genus 36. Genus 42 also uses geometric vanishing and a modular prediction (§§4.3–4.4).",
+    "arxiv:2612.02600: problem: Direct integration uses mirror symmetry and boundary conditions (§§2.1, 3.2). The GV/PT step uses MNOP (2.6), with proof cited only for the quintic and other complete intersections (§2.2).",
+    "arxiv:2612.04265.result: 'For $\\widetilde Y_S$, a smooth double cover of a determinantal threefold in $\\mathbb{WP}^4_{11222}$ ($\\kappa=2$, $c_2\\cd' -> 'For $\\widetilde Y_S$, a smooth double cover of a determinantal threefold in $\\mathbb{WP}^4_{11222}$ ($\\kappa=2$, $c_2\\cd'",
+    "arxiv:2612.04265.method: 'Direct integration of the holomorphic anomaly equations; boundary data at $\\varphi=\\infty$ come from identifying that po' -> 'Direct integration of the holomorphic anomaly equations uses boundary data at $\\varphi=\\infty$ from a proposed noncommut'",
+    "arxiv:2612.04265.conditional_on: ['S-duality modularity of MSW generating series', 'regularity of the topological string free energy at $\\\\varphi=\\\\infty$'] -> ['S-duality modularity of MSW generating series', 'higher-genus mirror symmetry, Castelnuovo vanishing for $\\\\widetilde Y_S$, the conifold gaps and regularity at the apparent singularity and at $\\\\varphi=\\\\infty$', 'the proposed noncommutative phase at $\\\\varphi=\\\\infty$, its constant terms with $\\\\chi(\\\\widehat X)=-44$ and ten nodes, and the torsion-refined GV expansion with Castelnuovo vanishing', 'the MNOP correspondence for $\\\\widetilde Y_S$']",
+    "arxiv:2612.04265: problem: Conditions C1–C6 reach genus 18 (§3.3). Modularity supplies the missing datum for genus 19 (§4.4.6, eqs. 4.31–4.33).",
+    "arxiv:2612.04265: problem: The double-cover interpretation is inferred (§2.2). Beyond regularity, §§3.1–3.2 impose gap, vanishing and noncommutative boundary conditions, including the assumed Euler characteristic (3.20–3.22).",
+    "arxiv:2612.04265: problem: Feyzbakhsh’s recursion takes PT invariants as input (4.15). The separate MNOP relation (4.17) supplies them from GV invariants.",
+    "arxiv:2612.03537.method: 'Kinjo–Masuda critical chart on $L$-twisted Higgs moduli; spectral-curve contributions are Euler-integrated over weighted' -> 'Kinjo–Masuda critical chart on $L$-twisted Higgs moduli. Spectral-curve contributions are Euler-integrated over weighted'",
+    "arxiv:2612.03537: problem: Evenness holds in uncentred perverse degrees. Centring shifts by $\\ell+g-1$, reversing parity for consecutive quotient degrees (Lemma 3, eq. 6.1).",
+    "arxiv:2612.04048.takeaway: 'For every nonzero effective $\\beta$ on a del Pezzo surface, $[w]_q$ divides the Poincaré polynomial of $M_{\\beta,1}$; pr' -> 'For every nonzero effective $\\beta$ on a smooth complex del Pezzo surface, $[w]_q$ divides the Poincaré polynomial of $M'",
+    "arxiv:2612.04048.result: 'With $w=-K_S\\cdot\\beta$: $P_\\beta(q)=[w]_q\\,Q_\\beta(q)$ with $Q_\\beta\\in\\mathbb Z_{\\ge0}[q]$, palindromic of degree $2p_' -> 'For the moduli $M_{\\beta,a}$ of $(-K_S)$-Gieseker semistable pure one-dimensional sheaves of class $\\beta$ and Euler cha'",
+    "arxiv:2612.04048.context: 'Conjectured by [Choi–van Garrel–Katz–Takahashi](https://arxiv.org/abs/1804.00679). [Guo–Wu](https://arxiv.org/abs/2501.0' -> '[Choi–van Garrel–Katz–Takahashi](https://arxiv.org/abs/1804.00679) conjectured divisibility and palindromicity for line '",
+    "arxiv:2612.04048: problem: Thm 1.1 assumes a smooth complex del Pezzo. Section 1 and Prop. 1.2 use anticanonical polarization and grade by half the cohomological degree.",
+    "arxiv:2612.04048: problem: Section 1 limits the original conjecture to line, conic and nef and big classes. Guo–Wu state divisibility for all nonzero effective classes.",
+    "arxiv:2612.02662.takeaway: 'Generic semisimplicity of $(p,p)$ orbifold quantum cohomology of surfaces with quotient singularities survives blow-ups ' -> 'Generic semisimplicity of $(p,p)$ big orbifold quantum cohomology of normal projective surfaces with quotient singularit'",
+    "arxiv:2612.02662.result: 'If the $(p,p)$-part of genus-0 orbifold quantum cohomology of the canonical stack of a normal projective surface with qu' -> 'If the $(p,p)$-part of big genus-0 orbifold quantum cohomology of the canonical stack of a normal projective complex sur'",
+    "arxiv:2612.02662.method: 'The Abramovich–Fantechi degeneration formula shows that orbifold GW invariants with arbitrary twisted insertions are unc' -> 'For $\\beta\\ne0$, the Abramovich–Fantechi degeneration formula shows that genus-0 orbifold GW invariants with inherited p'",
+    "arxiv:2612.02662.context: 'Orbifold version of [Bayer's blow-up theorem](https://arxiv.org/abs/math/0403260), a test of Dubrovin's conjecture; thes' -> 'Orbifold version of [Bayer's blow-up theorem](https://arxiv.org/abs/math/0403260), a test of the modified Dubrovin conje'",
+    "arxiv:2612.02662: problem: Thm 1.1 concerns normal projective complex surfaces. Cor. 1.4 specifies big quantum cohomology, and Table 1 specifies quasismooth degree-ten hypersurfaces.",
+    "arxiv:2612.02662: problem: Thm 1.2 requires $\\beta\\ne0$ and inherited genus-0 insertions. Pure exceptional classes have separate contributions (Prop. 4.1(iii)).",
+    "arxiv:2612.02662: problem: Remarks 1.5 and 7.7 use rationality and a full exceptional collection on the minimal resolution in addition to Ishii–Ueda’s decomposition.",
+    "arxiv:2612.02828.takeaway: 'All of $QH^*(\\mathrm{Gr}(n,r))$ recovered from the Eguchi–Hori–Xiong Laurent polynomial by adding parameters and taking ' -> '$QH^*(\\mathrm{Gr}(n,r))[q^{-1}]$ recovered from the Eguchi–Hori–Xiong Laurent polynomial by adding parameters, taking th'",
+    "arxiv:2612.02828.result: 'An extension $W_{rec}$ of the EHX mirror to $T_{rec}\\times\\mathbb C^r$ gives $QH^*(\\mathrm{Gr}(n,r))_{(q)}\\cong\\mathbb C' -> 'An extension $W_{rec}$ of the EHX mirror to $T_{rec}\\times\\mathbb C^r$ gives $QH^*(\\mathrm{Gr}(n,r))_{(q)}\\cong\\mathbb C'",
+    "arxiv:2612.02828: problem: Thms 1.1–1.3 and 3.6 recover quantum cohomology with $q$ inverted, after specializing the parameters to $(0,\\ldots,0,q)$. Closure alone gives the section image (Thm 3.4).",
+    "arxiv:2611.37147.result: 'Iterated integrals $J^{k,k}_{j,m}$ of generating series of virtual structure constants (residue integrals from quasimap ' -> 'For $1\\le m\\le j\\le k-2$, the iterated integrals $J^{k,k}_{j,m}$ of generating series of virtual structure constants (re'",
+    "arxiv:2611.37147.method: 'Induction on $m$, using only the puncture, dilaton and divisor axioms, Hori's equation and genus-0 topological recursion' -> 'Induction on $m$ uses a residue identity and the earlier mirror theorem for virtual structure constants, together with t'",
+    "arxiv:2611.37147: problem: Thm 1.2 (1.18) weights descendants by $t^{m-n}/(k(m-n)!)$. The ordinary $J$-function stops at $j=k-2$ (3.31). Negative powers at $j=k-1$ are formal (§3.2).",
+    "arxiv:2611.37147: problem: GW axioms alone do not supply the induction. Section 2 uses Lemmas 2.1–2.2 and Thm 2.1. Cor. 3.2 also uses Thm 3.1."
+   ]
+  }
+ }
+}

@@ -2,7 +2,7 @@
 
 Daily, AI-curated news on enumerative geometry and moduli spaces (arXiv, Hexagon, openai/math and more), with a weekly in-depth newsletter and persistent story pages. Curated autonomously by AI agents; see [docs/SPEC.md](docs/SPEC.md) for the design.
 
-**Site:** https://schmittj.github.io/EnumerativeGeometryHub/ (not yet live)
+**Site:** https://schmittj.github.io/EnumerativeGeometryHub/ (preview phase, not yet announced)
 
 ## Contributing
 
@@ -20,7 +20,7 @@ Use the links on the site (*Correct this*, *Add context*, *Suggest a paper*) or 
 ## Running locally
 
 ```sh
-pip install jinja2 markdown pyyaml
+pip install jinja2 markdown pyyaml nh3
 python3 -m hub.collect --date 2026-12-16          # candidates for an arXiv announcement day
 python3 -m hub.curate --date 2026-12-16 --engine claude   # or --engine codex
 python3 -m hub.site && python3 -m http.server -d _site 8000

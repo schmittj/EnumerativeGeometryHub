@@ -1,0 +1,565 @@
+{
+ "date": "2026-12-09",
+ "lede": "Stable-pair indices of balanced local curves ($g\\ge1$) and $C\\times\\mathbb A^2$ agree in all degrees; fan-symmetric Gamma bases on toric Fanos; genus-3 hyperelliptic modular forms.",
+ "groups": [
+  {
+   "title": "Stable pairs on local curves",
+   "items": [
+    {
+     "id": "arxiv:2612.13019",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.13019",
+     "title": "Circle exchange for stable pairs on balanced local curves",
+     "authors": [
+      "Bernd Johannes Wuebben"
+     ],
+     "date": "2026-12-09",
+     "categories": [
+      "math.AG"
+     ],
+     "comments": "21 pages. Revised introduction on universal curve counting and updated references. Theorems and proofs unchanged",
+     "journal_ref": "",
+     "story": "cy5-circle-exchange",
+     "takeaway": "Modified K-theoretic stable-pair indices of $\\mathrm{Tot}_C(L\\oplus K_CL^{-1})$ and $C\\times\\mathbb A^2$ agree in every curve degree $m\\ge1$ over $\\mathrm{Pic}^{g-1}(C)$, $g\\ge1$, via slope factorization of the quantum toroidal $R$-matrix.",
+     "result": "For a smooth projective complex curve $C$ of genus $g\\ge1$ and $L$ varying in $B=\\mathrm{Pic}^{g-1}(C)$, both threefolds are fixed loci of two circles in a family of CY5s. The Euler-characteristic variable on one side becomes the torus character on the other (shifted by $m(g-1)$ on $C\\times\\mathbb A^2$). With $\\kappa$ the product of the local curve's fiber weights, multiplying by $\\kappa^{m(g-1)/2}$ gives coefficients in $K^0(B)[\\kappa^{\\pm1}]$. Also, $A_{\\lambda;c,s}(x,y)=A_{\\lambda;s,c}(y,x)$ holds for the normalized one-legged stable-pair vertex and every Young diagram $\\lambda$.",
+     "method": "Reverse plane partitions on a formal disk are read along the diagram boundary as interlacing partitions, giving operators for horizontal and downward steps on two Macdonald symmetric-function spaces. Neguţ's slope factorization of the quantum toroidal $\\mathfrak{gl}_1$ $R$-matrix supplies one change of basis intertwining both steps; the disk identity is globalized over symmetric products of $C$ and pushed to $B$.",
+     "context": "Earlier preprints by the author proved the case $\\kappa=1$ and coefficients through exchanged degree three. The author relates the result to a circle-independence conjecture of [Holmes–Schuler](https://arxiv.org/abs/2609.03152). With antidiagonal weights, these local curves give the positive-genus factors of a product formula in [Pardon's](https://arxiv.org/abs/2308.02948) curve-counting algebra.",
+     "kind": "theorem",
+     "authorship": "ai-assisted",
+     "evidence": "the author used LLMs for literature exploration, editorial and coding assistance, and as adversarial readers",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "overlaps",
+       "target": "https://arxiv.org/abs/2609.03152",
+       "note": "Instance of circle-independence conjecture for stable-pair series, per the author"
+      },
+      {
+       "type": "uses",
+       "target": "https://arxiv.org/abs/2308.02948",
+       "note": "Local factors in product formula over Pardon's integral algebra"
+      }
+     ],
+     "fact_check": "fixed"
+    }
+   ]
+  },
+  {
+   "title": "Quantum cohomology and exceptional collections",
+   "items": [
+    {
+     "id": "arxiv:2612.13018",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.13018",
+     "title": "Fan symmetries and exceptional collections on toric Fano varieties",
+     "authors": [
+      "Bernd Johannes Wuebben"
+     ],
+     "date": "2026-12-09",
+     "categories": [
+      "math.AG"
+     ],
+     "comments": "64 pages, 1 figure",
+     "journal_ref": "",
+     "story": "semisimple-quantum-cohomology",
+     "takeaway": "Smooth complex toric Fanos carry full exceptional collections permuted by fan automorphisms, matching the Gamma asymptotic basis at a fixed semisimple point, via invariant Morse deformations.",
+     "result": "For a finite group $G$ preserving the fan of a smooth projective complex toric Fano $X$, there is a $G$-fixed semisimple point $\\tau$ of convergent big quantum cohomology (large-radius branch) such that, at each admissible lifted phase, a full exceptional collection $(E_s)$ indexed by the set $S$ of primitive idempotents satisfies $f_{g^{-1}}^*E_s\\simeq E_{gs}$. Distinct objects with equal Euler eigenvalue are orthogonal in all degrees. With compatible signs, Gamma-framed $[E_s]$ are the asymptotic columns. Hence $\\mathbb Z[S]\\simeq K_0(X)$ as $G$-modules.",
+     "method": "An invariant Morse deformation of the toric Laurent polynomial gives the fixed semisimple point via the Coates–Corti–Iritani–Tseng mirror theorem; coincident critical values are separated keeping the thimbles. Two mirror equivalences on these thimbles (coherent–constructible correspondence; tests against ample-polytope disks) identify the fan action and individual classes. One comparison is cited from Fang–Hu–Sun–Zhou as a proof blueprint.",
+     "context": "Builds on [Fang–Zhou's Gamma II for toric Fanos](https://arxiv.org/abs/1903.05300). Answers, for fan-induced actions on smooth projective toric Fanos, an equivariance question the author attributes to [Castravet–Tevelev](https://arxiv.org/abs/2002.02889). Also gives Galois permutation bases of geometric $K_0(Y_{k^s})$ for every $k$-form $Y$ of a smooth projective split toric Fano over any field $k$.",
+     "kind": "theorem",
+     "authorship": "ai-assisted",
+     "evidence": "The author used LLMs during the development of this work for literature exploration, editorial and coding assistance and as an adversarial reader.",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "extends",
+       "target": "https://arxiv.org/abs/1903.05300",
+       "note": "Gamma II for toric Fanos, now compatible with fan symmetries"
+      },
+      {
+       "type": "answers",
+       "target": "https://arxiv.org/abs/2002.02889",
+       "note": "Equivariant full exceptional collections for fan-induced actions"
+      }
+     ],
+     "fact_check": "fixed"
+    }
+   ]
+  },
+  {
+   "title": "Modular forms in genus three",
+   "items": [
+    {
+     "id": "arxiv:2612.13191",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.13191",
+     "title": "Rings of hyperelliptic and Siegel modular forms of genus three",
+     "authors": [
+      "Fabien Cléry",
+      "Gerard van der Geer"
+     ],
+     "date": "2026-12-09",
+     "categories": [
+      "math.AG",
+      "math.NT"
+     ],
+     "comments": "32 pages with ancillary files",
+     "journal_ref": "",
+     "takeaway": "Scalar modular forms on $\\overline{\\mathcal H}_3$ (char 0) form a Cohen–Macaulay domain of dimension 6 with 26 generators, described by binary octic invariants filtered along $\\delta_1$.",
+     "result": "$R=\\bigoplus_k H^0(\\overline{\\mathcal H}_3,\\mathbb L^k)$, $\\mathbb L=\\det\\mathbb E$, is the ring of octic invariants of degree $\\equiv0\\bmod3$ with nonnegative order along $\\delta_1$. $R$ is a Cohen–Macaulay normal domain with canonical module $R^{\\ge-2}(-6)$, free of rank 2880 over a h.s.o.p. of weights $12,12,12,20,28,30$. Cohen–Macaulayness and Hilbert series hold in characteristics $\\ne2,3,5,7$. Generation after replacements in weights $16,24,28$ is conjectured for all $p\\ge11$. The complex case gives $\\chi_{18}$ plus 18 generators for degree-3 Siegel modular forms and generators for Teichmüller modular forms.",
+     "method": "Purely algebraic. Expansion along $\\delta_1$ (elliptic tail at a Weierstrass point) filters $R$. The graded pieces are Cohen–Macaulay with dualities, reducing the Hilbert series to finitely many dimensions of octic invariants fixed by matching bounds. The six invariants used to build the parameters restrict on $\\delta_1$ to polynomials in genus-2 and genus-1 forms.",
+     "context": "Recovers results of Tsuyumine and [Lercier–Ritzenthaler's](https://arxiv.org/abs/1907.07431) minimal generation theorem for degree-3 Siegel modular forms without relying on Tsuyumine's results.",
+     "kind": "theorem",
+     "authorship": "ai-assisted",
+     "evidence": "was halfway carried out when we started using AI to finish it",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "overlaps",
+       "target": "https://arxiv.org/abs/1907.07431",
+       "note": "Same generators for degree-3 Siegel modular forms, recovered differently"
+      }
+     ],
+     "fact_check": "fixed"
+    }
+   ]
+  }
+ ],
+ "adjacent": [
+  {
+   "id": "arxiv:2612.13185",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.13185",
+   "title": "The Künneth formula for preprojective stacks and integral slope factorization for the twisted Hall product",
+   "authors": [
+    "Yehao Zhou",
+    "Tianqing Zhu"
+   ],
+   "line": "Integral slope factorization of preprojective K-theoretic Hall algebras matching Neguţ's shuffle slopes; Lean formalization."
+  },
+  {
+   "id": "arxiv:2612.12634",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.12634",
+   "title": "Nagata's conjecture and multipoint Seshadri constants via Newton--Okounkov bodies",
+   "authors": [
+    "Atsushi Ito"
+   ],
+   "line": "Newton–Okounkov exposition of OpenAI's Seshadri-constant papers; deduces Nagata's conjecture in every characteristic."
+  },
+  {
+   "id": "arxiv:2612.13041",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.13041",
+   "title": "Equations for the Universal Abelian Surface",
+   "authors": [
+    "Benjamin Hollering",
+    "Felix Lotter",
+    "Dmitrii Pavlov",
+    "Bernd Sturmfels"
+   ],
+   "line": "303 minimal generators for $(3,3)$-polarized abelian surfaces in Heisenberg normal form; Macaulay2 group law."
+  },
+  {
+   "id": "arxiv:2612.12309",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.12309",
+   "title": "The ADHM construction as an equivalence of derived categories",
+   "authors": [
+    "Søren Gammelgaard"
+   ],
+   "line": "Freely framable sheaves on $\\mathbb P^2$ vs. ADHM quiver modules, realized by HRS tilting."
+  },
+  {
+   "id": "arxiv:2612.12123",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.12123",
+   "title": "K3 surfaces of BHK type with purely nonsymplectic automorphisms",
+   "authors": [
+    "Kyle Markham",
+    "Joseph E. Marrow",
+    "Nathan Priddis"
+   ],
+   "line": "Brandhorst's K3s determined by purely non-symplectic automorphisms are exactly the BHK-type ones."
+  },
+  {
+   "id": "arxiv:2612.13084",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.13084",
+   "title": "On the SYZ Mirror of a Compact Calabi-Yau Threefold",
+   "authors": [
+    "Mohamed Elmi"
+   ],
+   "line": "Special Lagrangian $T^3$ fibrations on open parts of the mirror of four quadrics in $\\mathbb P^7$."
+  },
+  {
+   "id": "arxiv:2612.12165",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.12165",
+   "title": "Whitehouse representations and canonical forms",
+   "authors": [
+    "Colin Crowley",
+    "Nicholas Proudfoot"
+   ],
+   "line": "Generalizes the $S_n$ Whitehouse module to hyperplane arrangements; restriction basis from canonical forms of chambers."
+  },
+  {
+   "id": "hexagon:2612.00798",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.00798v1",
+   "title": "792 Minimally Infinitesimally Rigid Real Embeddings of G_1664 in R^3 and a Formally Verified Omega(2.70987^|V|) Spatial Lower Bound",
+   "authors": [
+    "Ivan Besevic"
+   ],
+   "line": "At least 792 real embeddings of a graph with complex count 1664; Lean-certified."
+  }
+ ],
+ "revisions": [],
+ "triage": [
+  {
+   "id": "arxiv:2612.11775",
+   "tier": "out",
+   "why": "Integral Hodge conjecture, no moduli/enumerative content"
+  },
+  {
+   "id": "arxiv:2612.11829",
+   "tier": "out",
+   "why": "Differential forms on nilpotent cone"
+  },
+  {
+   "id": "arxiv:2612.12027",
+   "tier": "out",
+   "why": "Classical incidence of linear spaces"
+  },
+  {
+   "id": "arxiv:2612.12123",
+   "tier": "adjacent",
+   "why": "K3 mirror symmetry, no counts"
+  },
+  {
+   "id": "arxiv:2612.12165",
+   "tier": "adjacent",
+   "why": "Arrangement combinatorics related to M_{0,n}"
+  },
+  {
+   "id": "arxiv:2612.12205",
+   "tier": "out",
+   "why": "Holomorphic foliations"
+  },
+  {
+   "id": "arxiv:2612.12261",
+   "tier": "out",
+   "why": "Kac–Moody root system combinatorics"
+  },
+  {
+   "id": "arxiv:2612.12265",
+   "tier": "out",
+   "why": "Equivariant motivic homotopy"
+  },
+  {
+   "id": "arxiv:2612.12301",
+   "tier": "out",
+   "why": "Arithmetic counting of rational points"
+  },
+  {
+   "id": "arxiv:2612.12309",
+   "tier": "adjacent",
+   "why": "Framed sheaves on P^2, derived categories"
+  },
+  {
+   "id": "arxiv:2612.12348",
+   "tier": "out",
+   "why": "Hyperbolicity of hypersurfaces"
+  },
+  {
+   "id": "arxiv:2612.12428",
+   "tier": "out",
+   "why": "Kähler–Einstein metrics"
+  },
+  {
+   "id": "arxiv:2612.12479",
+   "tier": "out",
+   "why": "Étale fundamental groups"
+  },
+  {
+   "id": "arxiv:2612.12634",
+   "tier": "adjacent",
+   "why": "Nagata's conjecture, Seshadri constants"
+  },
+  {
+   "id": "arxiv:2612.12644",
+   "tier": "out",
+   "why": "Random hypergraph spectra; keyword false hit"
+  },
+  {
+   "id": "arxiv:2612.12647",
+   "tier": "out",
+   "why": "Pluripotential theory"
+  },
+  {
+   "id": "arxiv:2612.12782",
+   "tier": "out",
+   "why": "Arithmetic of quadric intersections"
+  },
+  {
+   "id": "arxiv:2612.13018",
+   "tier": "core",
+   "why": "Quantum cohomology, Gamma conjecture, exceptional collections"
+  },
+  {
+   "id": "arxiv:2612.13019",
+   "tier": "core",
+   "why": "K-theoretic stable pairs on local curves"
+  },
+  {
+   "id": "arxiv:2612.13041",
+   "tier": "adjacent",
+   "why": "Universal abelian surface equations"
+  },
+  {
+   "id": "arxiv:2612.13084",
+   "tier": "adjacent",
+   "why": "SYZ mirror construction without counts"
+  },
+  {
+   "id": "arxiv:2612.13163",
+   "tier": "out",
+   "why": "Neural network geometry"
+  },
+  {
+   "id": "arxiv:2612.13185",
+   "tier": "adjacent",
+   "why": "K-theoretic Hall algebras of preprojective stacks"
+  },
+  {
+   "id": "arxiv:2612.13191",
+   "tier": "core",
+   "why": "Modular forms on moduli of genus-3 curves"
+  },
+  {
+   "id": "arxiv:2612.13195",
+   "tier": "out",
+   "why": "Ulrich bundles"
+  },
+  {
+   "id": "arxiv:2612.13315",
+   "tier": "out",
+   "why": "Permutation pattern enumeration"
+  },
+  {
+   "id": "arxiv:2612.13382",
+   "tier": "out",
+   "why": "Fundamental group schemes"
+  },
+  {
+   "id": "arxiv:2612.13430",
+   "tier": "out",
+   "why": "Weyl group orbit spaces, lattice coloring"
+  },
+  {
+   "id": "arxiv:2612.13481",
+   "tier": "out",
+   "why": "Integrating factors of vector fields"
+  },
+  {
+   "id": "arxiv:2612.13485",
+   "tier": "out",
+   "why": "Tame stacks and singularities"
+  },
+  {
+   "id": "arxiv:2612.13488",
+   "tier": "out",
+   "why": "Kobayashi hyperbolicity"
+  },
+  {
+   "id": "arxiv:2612.13494",
+   "tier": "out",
+   "why": "Kähler–Ricci flow"
+  },
+  {
+   "id": "arxiv:2612.13506",
+   "tier": "out",
+   "why": "Foliation singularities"
+  },
+  {
+   "id": "arxiv:2612.13509",
+   "tier": "out",
+   "why": "Affine cancellation problem"
+  },
+  {
+   "id": "arxiv:2612.13529",
+   "tier": "out",
+   "why": "Harmonic analysis"
+  },
+  {
+   "id": "arxiv:2612.13530",
+   "tier": "out",
+   "why": "Chromatic homotopy theory"
+  },
+  {
+   "id": "arxiv:2612.13538",
+   "tier": "out",
+   "why": "Cylinders on del Pezzo surfaces"
+  },
+  {
+   "id": "arxiv:2612.13540",
+   "tier": "out",
+   "why": "Griffiths groups, no moduli content"
+  },
+  {
+   "id": "arxiv:2612.13558",
+   "tier": "out",
+   "why": "Legendrian varieties, projective geometry"
+  },
+  {
+   "id": "arxiv:2612.13561",
+   "tier": "out",
+   "why": "Legendrian varieties; Severi keyword false hit"
+  },
+  {
+   "id": "arxiv:2612.13662",
+   "tier": "out",
+   "why": "K-stability"
+  },
+  {
+   "id": "arxiv:2612.12686",
+   "tier": "out",
+   "why": "Graph neural networks"
+  },
+  {
+   "id": "arxiv:2612.11948",
+   "tier": "out",
+   "why": "N=4 SYM BPS operators, not geometric counts"
+  },
+  {
+   "id": "arxiv:2612.12480",
+   "tier": "out",
+   "why": "String phenomenology"
+  },
+  {
+   "id": "hexagon:2612.00854",
+   "tier": "out",
+   "why": "Descent theory"
+  },
+  {
+   "id": "hexagon:2612.00845",
+   "tier": "out",
+   "why": "Riemann hypothesis approaches"
+  },
+  {
+   "id": "hexagon:2612.00825",
+   "tier": "out",
+   "why": "Rational distance sets"
+  },
+  {
+   "id": "hexagon:2612.00818",
+   "tier": "out",
+   "why": "Cluster algebras, not quantum K-theory of varieties"
+  },
+  {
+   "id": "hexagon:2612.00814",
+   "tier": "out",
+   "why": "Tensor rank"
+  },
+  {
+   "id": "hexagon:2612.00809",
+   "tier": "out",
+   "why": "Jacobian conjecture"
+  },
+  {
+   "id": "hexagon:2612.00798",
+   "tier": "adjacent",
+   "why": "Real embedding counts of rigid graphs"
+  },
+  {
+   "id": "hexagon:2612.00794",
+   "tier": "out",
+   "why": "Galois representations of elliptic curves"
+  },
+  {
+   "id": "hexagon:2612.00786",
+   "tier": "out",
+   "why": "Beal's conjecture"
+  },
+  {
+   "id": "hexagon:2612.00772",
+   "tier": "out",
+   "why": "Integral Hodge conjecture for Fermat fourfolds"
+  },
+  {
+   "id": "hexagon:2612.00764",
+   "tier": "out",
+   "why": "Fake quadrics, ball quotients"
+  },
+  {
+   "id": "hexagon:2612.00757",
+   "tier": "out",
+   "why": "Hyperplane arrangement singularities"
+  },
+  {
+   "id": "hexagon:2612.00754",
+   "tier": "out",
+   "why": "Torsion of abelian varieties"
+  },
+  {
+   "id": "hexagon:2612.00750",
+   "tier": "out",
+   "why": "Multinomial coefficient combinatorics"
+  },
+  {
+   "id": "hexagon:2612.00746",
+   "tier": "out",
+   "why": "Rigid analytic geometry"
+  },
+  {
+   "id": "hexagon:2612.00741",
+   "tier": "out",
+   "why": "Witt vectors, étale cohomology"
+  }
+ ],
+ "new_stories": {
+  "cy5-circle-exchange": {
+   "title": "Stable pairs and circle actions on CY5s",
+   "summary": "Comparing K-theoretic stable-pair invariants of threefolds arising as fixed loci of different circles in a Calabi–Yau fivefold (Nekrasov–Okounkov membranes), and local-curve factors in universal curve counting on CY3s."
+  }
+ },
+ "meta": {
+  "model": "Claude Opus 5.5",
+  "engine": "claude",
+  "seconds": 206,
+  "exit": 0,
+  "warnings": [],
+  "candidates": 60,
+  "collector_errors": [],
+  "job": ".work/jobs/claude-2026-12-09-20261216-183956",
+  "factcheck": {
+   "model": "GPT-6.3 Astra",
+   "seconds": 150,
+   "job": ".work/jobs/check-codex-2026-12-09-20261216-184324",
+   "log": [
+    "group 0.connection: '' -> ''",
+    "group 1.connection: '' -> ''",
+    "group 2.connection: '' -> ''",
+    "arxiv:2612.13019.takeaway: 'Modified K-theoretic stable-pair indices of $\\mathrm{Tot}_C(L\\oplus K_CL^{-1})$ and $C\\times\\mathbb A^2$ agree in every ' -> 'Modified K-theoretic stable-pair indices of $\\mathrm{Tot}_C(L\\oplus K_CL^{-1})$ and $C\\times\\mathbb A^2$ agree in every '",
+    "arxiv:2612.13019.result: 'For a smooth projective curve $C$ of genus $g\\ge1$ and $L$ varying in $B=\\mathrm{Pic}^{g-1}(C)$, both threefolds are fix' -> 'For a smooth projective complex curve $C$ of genus $g\\ge1$ and $L$ varying in $B=\\mathrm{Pic}^{g-1}(C)$, both threefolds'",
+    "arxiv:2612.13019.context: 'Earlier preprints by the author proved the case $\\kappa=1$ and coefficients through exchanged degree three. The author r' -> 'Earlier preprints by the author proved the case $\\kappa=1$ and coefficients through exchanged degree three. The author r'",
+    "arxiv:2612.13019: problem: Thm. 1.1 concerns positive curve degrees $m\\ge1$ over a complex curve. Section 1 defines $\\kappa$ as the product of the two fiber weights.",
+    "arxiv:2612.13019: problem: The product also includes genus zero. The curves in Thm. 1.1 give its positive-genus factors (§1, Universal curve counting).",
+    "arxiv:2612.13018.takeaway: 'Smooth toric Fanos carry full exceptional collections permuted by fan automorphisms, matching the Gamma asymptotic basis' -> 'Smooth complex toric Fanos carry full exceptional collections permuted by fan automorphisms, matching the Gamma asymptot'",
+    "arxiv:2612.13018.result: 'For a finite group $G$ preserving the fan of a smooth projective toric Fano $X$, there is a $G$-fixed semisimple point $' -> 'For a finite group $G$ preserving the fan of a smooth projective complex toric Fano $X$, there is a $G$-fixed semisimple'",
+    "arxiv:2612.13018.context: 'Builds on [Fang–Zhou's Gamma II for toric Fanos](https://arxiv.org/abs/1903.05300); answers, for fan-induced actions, an' -> 'Builds on [Fang–Zhou's Gamma II for toric Fanos](https://arxiv.org/abs/1903.05300). Answers, for fan-induced actions on '",
+    "arxiv:2612.13018: problem: Thms. 1.1 and 11.4 concern complex varieties. Orthogonality requires distinct objects, and the asymptotic columns use compatible signs for normalized idempotents.",
+    "arxiv:2612.13018: problem: Cor. 4.1 gives a Galois permutation basis for $K_0(Y_{k^s})$ after extension to a separable closure. The statement about $K_0$ over the ground field was too broad.",
+    "arxiv:2612.13191.result: '$R=\\bigoplus_k H^0(\\overline{\\mathcal H}_3,\\mathbb L^k)$, $\\mathbb L=\\det\\mathbb E$, is the ring of octic invariants of ' -> '$R=\\bigoplus_k H^0(\\overline{\\mathcal H}_3,\\mathbb L^k)$, $\\mathbb L=\\det\\mathbb E$, is the ring of octic invariants of '",
+    "arxiv:2612.13191.method: 'Purely algebraic. Expansion along $\\delta_1$ (elliptic tail at a Weierstrass point) filters $R$; the graded pieces are C' -> 'Purely algebraic. Expansion along $\\delta_1$ (elliptic tail at a Weierstrass point) filters $R$. The graded pieces are C'",
+    "arxiv:2612.13191.context: 'Recovers Tsuyumine's results and [Lercier–Ritzenthaler's](https://arxiv.org/abs/1907.07431) generators for degree-3 Sieg' -> 'Recovers results of Tsuyumine and [Lercier–Ritzenthaler's](https://arxiv.org/abs/1907.07431) minimal generation theorem '",
+    "arxiv:2612.13191: problem: Conj. 8.7 concerns a modified set of 26 forms. Three replacements address failures of the original generators at $11,443,1741$ (Prop. 8.6).",
+    "arxiv:2612.13191: problem: Prop. 7.4 gives the restriction formulas for six invariants. The restriction of $r_{12}$ depends on the marked Weierstrass point (Remark 7.6).",
+    "arxiv:2612.13191: problem: Sections 7–8 use Tsuyumine’s root formulas as definitions. Cor. 10.4 independently recovers Lercier–Ritzenthaler’s minimal generation theorem, without relying on Tsuyumine’s results."
+   ]
+  }
+ }
+}

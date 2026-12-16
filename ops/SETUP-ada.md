@@ -77,7 +77,7 @@ EG_HUB_SANDBOX=1
 EG_REQUIRE_CGROUP=1
 EG_AGENT_TEMPLATE=/u/schmittj/.local/share/eg-hub/agent-template
 EG_AGENT_TOOLS=/u/schmittj/.local/share/eg-hub/tools
-XDG_RUNTIME_DIR=/run/user/110155
+XDG_RUNTIME_DIR=/run/user/<your uid, see: id -u>
 */15 2-7 * * 1-5  cd /userdata/schmittj/eghub && python3 -m hub.run daily  >> .work/cron.log 2>&1
 0 7 * * 6         cd /userdata/schmittj/eghub && python3 -m hub.run weekly >> .work/cron.log 2>&1
 ```

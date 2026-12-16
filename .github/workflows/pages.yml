@@ -18,7 +18,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install jinja2 markdown pyyaml
+      - run: pip install jinja2 markdown pyyaml nh3
       - run: python3 -m hub.site --out _site
       - uses: actions/upload-pages-artifact@v3
         with:

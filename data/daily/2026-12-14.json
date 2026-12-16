@@ -1,0 +1,1316 @@
+{
+ "date": "2026-12-14",
+ "lede": "Property (T) for mapping class groups in genus $\\ge5$, stable rationality of $\\mathcal M_g$ through genus ten, and Zilber–Pink for non-complete curves in $\\mathcal A_g$.",
+ "groups": [
+  {
+   "title": "Mapping class groups via $\\mathcal M_{g,n}$",
+   "items": [
+    {
+     "id": "hexagon:2612.01223",
+     "source": "Hexagon",
+     "url": "https://hexagonmath.org/abs/2612.01223v1",
+     "title": "A Complete Classification of Kazhdan's Property (T) and Virtual First Betti Numbers for Mapping Class Groups",
+     "authors": [
+      "Wenchang Yang"
+     ],
+     "date": "2026-12-11",
+     "categories": [
+      "math.GT",
+      "math.AG",
+      "math.GR"
+     ],
+     "comments": "",
+     "journal_ref": null,
+     "story": "mapping-class-group-rigidity",
+     "takeaway": "Ivanov's conjecture holds for all $g\\ge5$, while genus 3 and 4 have finite-index subgroups with positive first Betti number.",
+     "result": "Theorem A: $\\mathrm{Mod}(\\Sigma_{g,n})$ has property (T) for $g\\ge5$, $n\\ge0$. Theorem B: a normal subgroup $N$ of $\\mathrm{Mod}(\\Sigma_4)$ of index $3^9|\\mathrm{Sp}_8(\\mathbb F_3)|$ has $\\dim H^1(N;\\mathbb Q)\\ge162$. Theorem C: some finite-index normal subgroup of $\\mathrm{Mod}(\\Sigma_3)$ has $\\dim H^1\\ge12$. Corollary D: for $g\\ge1$, $n\\ge0$, property (T) and $\\mathrm{vb}_1=0$ each hold iff $g\\ge5$; $\\mathrm{PW}_{g,n}$ holds for $g\\ge5$.",
+     "method": "A failure of (T) yields a nonzero closed finite-energy holomorphic 1-form on $\\mathcal M_{g,n}$ with unitary coefficients. Test curves and configuration families with a moving four-pointed rational component reduce vanishing to Keel’s Atiyah-class obstruction in genus $g-3$ (unmarked) or $g-2$ (marked). Counterexamples use a Heisenberg-type representation and theta gradients on Kondō's ball quotient.",
+     "context": "Fu earlier disproved $\\mathrm{PW}_{3,0}$ ([arXiv:2611.06357](https://arxiv.org/abs/2611.06357)). An earlier preprint by [Andersen](https://arxiv.org/abs/0706.2184) studied property (T) for mapping class groups via quantum representations.",
+     "kind": "theorem",
+     "authorship": "ai-assisted",
+     "evidence": "Hexagon: authorship mode “mixed”",
+     "human_understanding": "some",
+     "conditional_on": [],
+     "source_basis": "abstract",
+     "relations": [
+      {
+       "type": "parallel",
+       "target": "hexagon:2612.01392",
+       "note": "Independent vanishing of 1-forms on $\\mathcal M_{g,n}$; Ivanov for $g\\ge5$"
+      },
+      {
+       "type": "uses",
+       "target": "https://arxiv.org/abs/2611.06357",
+       "note": "Cites Fu's disproof of $\\mathrm{PW}_{3,0}$ for the genus-three picture"
+      }
+     ],
+     "extra_links": [
+      {
+       "label": "Hexagon abstract",
+       "url": "https://hexagonmath.org/abs/2612.01223"
+      }
+     ],
+     "fact_check": "fixed"
+    },
+    {
+     "id": "hexagon:2612.01392",
+     "source": "Hexagon",
+     "url": "https://hexagonmath.org/abs/2612.01392v1",
+     "title": "Finiteness and integrality for fixed surface characters and mapping class group representations",
+     "authors": [
+      "Yixuan Fu"
+     ],
+     "date": "2026-12-12",
+     "categories": [
+      "math.AG"
+     ],
+     "comments": "These works are very raw versions and mostly AI generated. The author has understood the key arguments of the vanishing and how it implies finiteness (but not quite the nonarchimedean method to integrality), and will polish it. Wenchang Yang had also yield similar vanishing result. To be precise, he proved the vanishing for Hilbert unitary local systems, I prove here the vanishing for finite local systems allowing interior ramification. In fact I had also yield a unitary version to prove the cohomological rigidity of unitary local systems, but did not know its relationship with Kazhdan property (T). I and Yang are considering collaborating to get a more refined version.",
+     "journal_ref": null,
+     "story": "mapping-class-group-rigidity",
+     "takeaway": "Surface-group characters with finite mapping-class orbit are integral from genus four on; Ivanov's conjecture follows for $g\\ge5$.",
+     "result": "Theorem 1.1: for $g\\ge4$, $n\\ge0$, $r\\ge1$ and finite-index $\\Gamma\\le\\mathrm{Mod}_{g,n}$, the fixed scheme $X_r(\\Pi_{g,n})^\\Gamma$ is finite over $\\mathbb Z$. Theorem 1.2: for $g\\ge5$, every finite-index $\\Lambda\\le\\mathrm{Mod}_{g,n}$ has $X_r(\\Lambda)$ finite over $\\mathbb Z$; rank one gives finite abelianization. Theorem 1.3: admissible multivalued 1-forms on $\\mathcal M_{g,n+1}$ vanish along fibres for $g\\ge4$, and vanish on $\\mathcal M_{g,n}$ for $g\\ge5$.",
+     "method": "Non-archimedean harmonic maps reduce finiteness and integrality to vanishing of multivalued 1-forms. At a separating node, first-order change of plumbing coordinates detects a cotangent class; at an elliptic tail, the second-order change detects the Schwarzian derivative.",
+     "context": "Answers Landesman–Litt's Question 10.1.3 and, for $g\\ge5$, their Question 10.1.1; gives the conclusions of Litt's Conjecture 6.1.7 from genus four on. The genus thresholds do not depend on the rank.",
+     "kind": "theorem",
+     "authorship": "ai-generated",
+     "evidence": "Hexagon: authorship mode “no-human-author-claimed”",
+     "human_understanding": "some",
+     "conditional_on": [],
+     "source_basis": "abstract",
+     "relations": [
+      {
+       "type": "parallel",
+       "target": "hexagon:2612.01223",
+       "note": "Both obtain Ivanov's conjecture for $g\\ge5$ from boundary test families"
+      }
+     ],
+     "extra_links": [
+      {
+       "label": "Hexagon abstract",
+       "url": "https://hexagonmath.org/abs/2612.01392"
+      }
+     ],
+     "fact_check": "ok"
+    }
+   ],
+   "connection": "Both prove Ivanov's conjecture for $g\\ge5$ through vanishing of 1-forms on $\\mathcal M_{g,n}$ tested at boundary degenerations. Fu mentions Yang's similar vanishing in his submission comments."
+  },
+  {
+   "title": "Special subvarieties of $\\mathcal A_g$",
+   "items": [
+    {
+     "id": "hexagon:2612.01646",
+     "source": "Hexagon",
+     "url": "https://hexagonmath.org/abs/2612.01646v1",
+     "title": "The Zilber–Pink conjecture for non-complete curves in $\\mathcal{A}_g$",
+     "authors": [
+      "Manvir Jaswal"
+     ],
+     "date": "2026-12-13",
+     "categories": [
+      "math.NT"
+     ],
+     "comments": "",
+     "journal_ref": null,
+     "story": "special-loci-ag-mg",
+     "takeaway": "Unlikely intersections on Hodge-generic curves over $\\overline{\\mathbb Q}$ in $\\mathcal A_g$ ($g\\ge3$) reaching the boundary are finite, with $L$-function input only at real-multiplication points.",
+     "result": "Theorem A: for $g\\ge3$ and a non-complete Hodge-generic curve $C\\subset\\mathcal A_g$ over $\\overline{\\mathbb Q}$, only finitely many points of $C$ lie on proper special subvarieties. Theorem B (no $L$-functions): all but finitely many such points have $A_s$ simple with $\\mathrm{End}(A_s)\\otimes\\mathbb Q$ real quadratic ($g$ even) or totally real cubic ($g=3$); finiteness holds outright if some end has torus rank $\\ge2$, or $g$ is odd and $\\ge5$. Theorem C treats these points under $H(\\theta)$.",
+     "method": "Counting by Mumford–Tate discriminant bounds a point's degree by a power of the logarithm of its height; Galois orbits of torsion markings near an end of $C$ give a faster-growing lower bound. Only the remaining real quadratic and totally real cubic cases use a zero-free half-plane.",
+     "context": "The author notes that Alpöge announced Zilber–Pink for mixed Shimura varieties as Lean statements without proofs, and that OpenAI's effective preprint contains Theorem A.",
+     "kind": "theorem",
+     "authorship": "ai-generated",
+     "evidence": "Hexagon: authorship mode “no-human-author-claimed”; tools: Anthropic Claude Fable 5.2, Anthropic Claude Code, OpenAI GPT-6.3 Astra, OpenAI Codex",
+     "human_understanding": "none",
+     "conditional_on": [
+      "Theorem C assumes $H(\\theta)$ for some $\\theta<1$, meaning $L(s,\\chi)\\ne0$ for $\\mathrm{Re}\\,s>\\theta$ for every primitive even Dirichlet character $\\chi$ of exact order two or three. For Theorem A, §9.1 cites a Lean theorem of Alpöge with Claude and an OpenAI preprint for $H(1/2)$."
+     ],
+     "source_basis": "abstract",
+     "relations": [
+      {
+       "type": "overlaps",
+       "target": "github:openai/math/Effective-Zilber-Pink-for-mixed-Shimura-varieties-December-11-2026",
+       "note": "Author says OpenAI's effective theorem contains Theorem A"
+      },
+      {
+       "type": "uses",
+       "target": "github:openai/math/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026",
+       "note": "Cited as one source of $H(1/2)$"
+      }
+     ],
+     "extra_links": [
+      {
+       "label": "Hexagon abstract",
+       "url": "https://hexagonmath.org/abs/2612.01646"
+      }
+     ],
+     "fact_check": "fixed"
+    },
+    {
+     "id": "github:openai/math/Effective-Zilber-Pink-for-mixed-Shimura-varieties-December-11-2026",
+     "source": "openai/math (GitHub)",
+     "url": "https://github.com/openai/math/tree/main/preprints/Effective-Zilber-Pink-for-mixed-Shimura-varieties-December-11-2026",
+     "title": "Effective Zilber–Pink for mixed Shimura varieties",
+     "authors": [
+      "OpenAI (internal model)"
+     ],
+     "date": "2026-12-12",
+     "categories": null,
+     "comments": "Result family 383. Diophantine problems: Proves the <i>abc</i> conjecture over every number field and an effective form of Vojta’s truncated height conjecture. For coprime positive integers with <i>a</i> + <i>b</i> = <i>c</i>, the least constant <i>K</i><sub>ε</sub> in <i>c</i> ≤ <i>K</i><sub>ε</sub> rad(<i>abc</i>)<sup>1+ε</sup> is computable for rational ε &gt; 0. The papers also prove Lang’s geometric conjecture and strong Bombieri–Lang over finitely generated fields of characteristic zero. On smooth projective curves of genus at least two, the number of rational points is bounded in terms of the genus and the number field alone. ",
+     "journal_ref": null,
+     "story": "special-loci-ag-mg",
+     "takeaway": "A recursive bound on the total degree of all optimal subvarieties, uniform in the input's degree, plus a listing procedure over number fields.",
+     "result": "Theorem 1.1 gives a recursive $F_S$ for a fixed complex mixed Shimura variety $S$ with a locally closed projective embedding, bounding $\\sum_{Z\\in O(Y)}\\deg Z\\le F_S(d)$ for every irreducible locally closed complex $Y\\subseteq S$ of degree $\\le d$. For connected $S$ at congruence level with canonical model embedded over $\\overline{\\mathbb Q}$, Theorem 1.2 lists all complex optima, defects and special closures for locally closed, possibly reducible $X$ given over a number field.",
+     "method": "On a positive-dimensional component in the canonical model, each degree-$d$ input’s closure in $S$ becomes a fibre over a power of a curve defined over $\\overline{\\mathbb Q}$. Iterated fibre products, Segre sections and Bézout transfer the bound to complex $Y$. Periods on a level cover give the arithmetic bound and, with the cover maps, enable listing.",
+     "context": "Optimality follows Habegger–Pila; finiteness of $O(Y)$ for closed irreducible $Y$ is their conjecture in the mixed Shimura case. The paper states it makes no priority claims relative to Alpöge's announcement.",
+     "kind": "theorem",
+     "authorship": "ai-generated",
+     "evidence": "Manuscript in the openai/math repository (written by an OpenAI model).",
+     "conditional_on": [],
+     "source_basis": "abstract",
+     "relations": [
+      {
+       "type": "overlaps",
+       "target": "hexagon:2612.01646",
+       "note": "Contains Jaswal's Theorem A, per Jaswal"
+      }
+     ],
+     "extra_links": [
+      {
+       "label": "openai/math repository",
+       "url": "https://github.com/openai/math"
+      }
+     ],
+     "fact_check": "fixed"
+    },
+    {
+     "id": "hexagon:2612.01220",
+     "source": "Hexagon",
+     "url": "https://hexagonmath.org/abs/2612.01220v1",
+     "title": "Effective Quantitative Oort–Torelli, Hyperelliptic, and Prym Unlikely Intersections",
+     "authors": [
+      "Dave Goel"
+     ],
+     "date": "2026-12-11",
+     "categories": [
+      "math.NT",
+      "math.AG"
+     ],
+     "comments": "Zenodo DOI: https://doi.org/10.5281/zenodo.25082539 (First version: December 10, 2026; v0.51; effective quantitative Oort-Torelli, hyperelliptic, and Prym unlikely intersections). Repository & LaTeX source: https://github.com/david44hello/paper_oort-torelli-hyperelliptic-prym-effective/tree/v0.51 v0.51: 26 pages, 3 figures; companion to hexagon:2612.01192 (091-A) and hexagon:2612.01194 (091-B); symplectic Lie lattice, compact-factor centroid stripping, level-3 rigidity descent, and explicit non-asymptotic projective degree bounds (pure-hand v1; Lean formalization queued).",
+     "journal_ref": null,
+     "story": "special-loci-ag-mg",
+     "takeaway": "Assuming Alpöge's announced theorems, maximal special and optimal subvarieties in the Torelli locus are bounded in number by an explicit function of $g$.",
+     "result": "Under Theorem 2.1, Theorem 1.1 bounds the number of optimal subvarieties in the closed Torelli locus $T_g$ by $N_{Tor}(g)$ for $g\\ge4$, including all maximal special subvarieties and hence all isolated CM points. It bounds CM field discriminants of simple factors at isolated CM points and discriminants of witnessed endomorphism suborders. Theorem 1.3 gives analogues for the closed hyperelliptic locus $H_g$ ($g\\ge3$) and closed Prym locus $P_g$ ($g\\ge6$).",
+     "method": "Instantiates the announced formalism on $\\mathfrak{sp}_{2g}(\\mathbb Z)$ via compact-factor centroid stripping, arithmetic rigidity descent to level 3, and non-asymptotic Hodge-integral and Negativity-Lemma degree bounds.",
+     "context": "Targets the Coleman–Oort question for $T_g$; Shimura, de Jong–Noot and Moonen–Oort produced special subvarieties in $T_g$ for $4\\le g\\le7$. [Alpöge's announcement](https://x.com/__alpoge__/status/2130080183470411888).",
+     "kind": "theorem",
+     "authorship": "ai-assisted",
+     "evidence": "Hexagon: authorship mode “mixed”",
+     "human_understanding": "some",
+     "conditional_on": [
+      "Pure Shimura Zilber–Pink and height theorems (Theorem 2.1) announced by Alpöge and an anonymous collaborator on 7 December 2026; Lean 4 statements public, proofs unreleased"
+     ],
+     "source_basis": "abstract",
+     "relations": [
+      {
+       "type": "parallel",
+       "target": "hexagon:2612.01646",
+       "note": "Unlikely intersections in $\\mathcal A_g$, conditional versus largely unconditional"
+      }
+     ],
+     "extra_links": [
+      {
+       "label": "Hexagon abstract",
+       "url": "https://hexagonmath.org/abs/2612.01220"
+      }
+     ],
+     "fact_check": "fixed"
+    }
+   ],
+   "connection": "Jaswal notes that OpenAI's effective Zilber–Pink contains his Theorem A, which he proves by other means. Goel builds on the pure Shimura theorems announced by Alpöge and an anonymous collaborator."
+  },
+  {
+   "title": "Birational geometry of $\\mathcal M_g$",
+   "items": [
+    {
+     "id": "arxiv:2612.18104",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.18104",
+     "title": "The moduli of curves is stably rational for $g\\leq 10$",
+     "authors": [
+      "Ángel David Ríos Ortiz"
+     ],
+     "date": "2026-12-14",
+     "categories": [
+      "math.AG"
+     ],
+     "comments": "10 pages; Comments are very much welcome",
+     "journal_ref": "",
+     "story": "rationality-of-mg",
+     "takeaway": "Kollár–Schreyer's stable-rationality range $g\\le6$ extends to $g\\le10$, via Mukai models and reconstruction of canonical curves from self-associated points.",
+     "result": "Theorem A: the coarse space $\\mathcal M_g$ over $\\mathbb C$ is stably rational for $0\\le g\\le10$; explicitly $\\mathcal M_7\\times\\mathbb P^{116}$, $\\mathcal M_8\\times\\mathbb P^{56}$, $\\mathcal M_9\\times\\mathbb P^{46}$ and $\\mathcal M_{10}\\times\\mathbb P^{99}$ are rational. Theorem B assumes $n\\ge2$. The space $\\mathcal{SA}_n$ of unordered self-associated configurations of $2n+2$ points in $\\mathbb P^n$ satisfies $\\mathcal{SA}_n\\times\\mathbb A^{r(r+1)}\\sim\\mathrm{Mat}_r^{\\oplus2}/\\mathrm{PO}_r$ with $r=n+1$, so it is stably rational when $16\\nmid r$.",
+     "method": "Genus 7 and 9 use Mukai models, with Reichstein–Scavia’s stable rationality of $B\\mathrm{Spin}_{10}$ in genus 7 and specialness of the frame group built from $\\mathrm{Sp}_6$ and $\\mathrm{GL}_5$ in genus 9. Genus 8 and 10 use reconstruction from self-associated configurations, proved in a companion paper. Theorem B rests on Saltman and Beneish.",
+     "context": "Theorem B partially answers an Eisenbud–Popescu question in the stable setting. The companion paper is [arXiv:2612.13979](https://arxiv.org/abs/2612.13979).",
+     "kind": "theorem",
+     "authorship": "ai-assisted",
+     "evidence": "ChatGPT (OpenAI) was used for language editing, organization, bibliographic assistance, and mathematical discussion.",
+     "conditional_on": [],
+     "source_basis": "abstract",
+     "relations": [
+      {
+       "type": "overlaps",
+       "target": "hexagon:2612.00492",
+       "note": "That preprint claims rationality, stronger, for $g=9$"
+      },
+      {
+       "type": "uses",
+       "target": "https://arxiv.org/abs/2612.13979",
+       "note": "Companion reconstruction theorems for genus 8 and 10"
+      }
+     ],
+     "fact_check": "fixed"
+    }
+   ]
+  },
+  {
+   "title": "Coinvariants on $\\overline{\\mathcal M}_{1,n}$",
+   "items": [
+    {
+     "id": "arxiv:2612.18123",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.18123",
+     "title": "Strong identities and vector bundles of genus-one coinvariants for admissible affine vertex algebras",
+     "authors": [
+      "Viktor Alekseev",
+      "Jianqi Liu"
+     ],
+     "date": "2026-12-14",
+     "categories": [
+      "math.RT",
+      "math.AG",
+      "math.QA"
+     ],
+     "comments": "",
+     "journal_ref": "",
+     "story": "vertex-algebra-coinvariant-bundles",
+     "takeaway": "Ordinary modules of admissible-level affine VOAs give coinvariant bundles on $\\overline{\\mathscr M}_{1,n}$ for $n\\ge1$. The authors report a failure of coherence on $\\overline{\\mathscr M}_{2,1}$.",
+     "result": "Theorem A: for admissible level $k$, $n\\ge1$ and ordinary $L_k(\\mathfrak g)$-modules, $\\mathbb V_{1,n}$ is a vector bundle on $\\overline{\\mathscr M}_{1,n}$. Theorem B: $L_k(\\mathfrak g)$ satisfies the Damiolini–Gibney–Krashen strong identity condition, for all types and admissible levels. Corollary C: the rank of $\\mathbb V_{1,1}(L_k;L_k)$ equals the number of blocks of the Zhu algebra. Remark 5.10 states without proof that vacuum coinvariants for $L_{-1/2}(\\mathfrak{sl}_2)$ fail to be coherent on $\\overline{\\mathscr M}_{2,1}$.",
+     "method": "A criterion reduces the strong identity condition to finite projectivity of the right $A$-modules $\\Phi^L(A)_d$ and perfectness of their pairings with $\\Phi^R(A)_{-d}$, verified using Harish-Chandra bimodules and the Kac–Wakimoto character formula. Coherence in genus one uses propagation of vacua and the associated variety lying in the nilpotent cone.",
+     "context": "Genus-one sequel to the authors' genus-zero paper [arXiv:2609.09154](https://arxiv.org/abs/2609.09154), which treats coinvariant bundles for admissible affine VOAs on $\\overline{\\mathcal M}_{0,n}$.",
+     "kind": "theorem",
+     "authorship": "ai-assisted",
+     "evidence": "We used Claude (Anthropic) to search the literature, in particular for the classical results on Harish-Chandra bimodules",
+     "conditional_on": [],
+     "source_basis": "abstract",
+     "relations": [
+      {
+       "type": "extends",
+       "target": "https://arxiv.org/abs/2609.09154",
+       "note": "Genus-zero predecessor by the same authors"
+      }
+     ],
+     "fact_check": "fixed"
+    }
+   ]
+  },
+  {
+   "title": "Topological recursion and knots",
+   "items": [
+    {
+     "id": "hexagon:2612.01810",
+     "source": "Hexagon",
+     "url": "https://hexagonmath.org/abs/2612.01810v1",
+     "title": "The Borot-Eynard Conjecture for Twist and Odd Double Twist Knots",
+     "authors": [
+      "Vincent Bouchard",
+      "Nitin Kumar Chidambaram",
+      "Alexander Hock",
+      "Sergey Shadrin"
+     ],
+     "date": "2026-12-13",
+     "categories": [
+      "math-ph",
+      "math.AG",
+      "math.GT",
+      "math.MP"
+     ],
+     "comments": "139 pages",
+     "journal_ref": null,
+     "story": "borot-eynard-knots-tr",
+     "takeaway": "Topological recursion on a quotient of the A-polynomial curve yields formal solutions of the colored Jones recurrence for two infinite knot families.",
+     "result": "Under (H1)–(H3) of §2.1, including simple zeros of $d\\log x$ and $dc$ and $\\iota^*x=x^{-1}$, $\\iota^*y=y^{-1}$, Theorem A identifies half the pushforward of non-perturbative TR correlators at the lift of a quotient theta characteristic with nonzero theta constant with the quotient correlators on $C/\\iota$ for $c=x+x^{-1}$, $y'=\\log y/(x-x^{-1})$. Conjecture B modifies Borot–Eynard using a base divisor $D_K$ from adjoint Reidemeister torsion. Theorems C–D prove it formally in $\\hbar$ for $K_p=J(2,2p)$, $p\\ne0,1$, and $J(3,2p)$, $p\\ne0,\\pm1$.",
+     "method": "A uniqueness theorem for loop-equation kernels gives the quotient theorem. Knot inputs: Masbaum's sums for twist knots, Lovejoy–Osburn sums with Bessel vertices for double twist knots, and KP integrability of Alexandrov–Bychkov–Dunin-Barkowski–Kazarian–Shadrin.",
+     "context": "Extends Hock–Shadrin's figure-eight case. Uses the AJ conjecture, a theorem for these knots (Lê; Lê–Tran). The asymptotic form is not addressed; for $5_2$ no single base point works.",
+     "kind": "theorem",
+     "authorship": "ai-generated",
+     "evidence": "Hexagon: authorship mode “no-human-author-claimed”; tools: Anthropic Claude Opus 5.5, Anthropic Claude Fable 5.2, OpenAI ChatGPT Astra 6.2, OpenAI ChatGPT Astra 6.3",
+     "human_understanding": "some",
+     "conditional_on": [],
+     "source_basis": "abstract",
+     "extra_links": [
+      {
+       "label": "Hexagon abstract",
+       "url": "https://hexagonmath.org/abs/2612.01810"
+      }
+     ],
+     "fact_check": "fixed"
+    }
+   ]
+  }
+ ],
+ "adjacent": [
+  {
+   "id": "arxiv:2612.17693",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.17693",
+   "title": "Triple Schubert calculus in classical Lie types",
+   "authors": [
+    "Matthew J. Samuel"
+   ],
+   "line": "Equivariant Schubert structure constants in classical Lie types."
+  },
+  {
+   "id": "arxiv:2612.18835",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.18835",
+   "title": "A nonnegative formula for Schubert structure constants",
+   "authors": [
+    "Hunter Spink",
+    "Vasu Tewari"
+   ],
+   "line": "Manifestly nonnegative rule for Schubert structure constants."
+  },
+  {
+   "id": "arxiv:2612.18883",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.18883",
+   "title": "Elementary Proof of Nagata's Inequality for Plane Curves in Arbitrary Characteristic",
+   "authors": [
+    "Ryutaroh Matsumoto"
+   ],
+   "line": "Lean-checked elementary proof of Nagata's inequality; no novelty claimed over Ito."
+  },
+  {
+   "id": "arxiv:2612.18924",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.18924",
+   "title": "Exotic affine varieties and SYZ mirror symmetry",
+   "authors": [
+    "Denis Auroux",
+    "Shaoyun Bai",
+    "Daniel Pomerleano"
+   ],
+   "line": "Exotic affine varieties, including exotic $\\mathbb C^4$, built via SYZ mirror symmetry."
+  },
+  {
+   "id": "arxiv:2612.18992",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.18992",
+   "title": "Tau functions in the dimer model",
+   "authors": [
+    "Tomas Berggren",
+    "Alexei Borodin",
+    "Terrence George"
+   ],
+   "line": "Dimer-model tau functions as theta functions on the spectral curve's Jacobian."
+  },
+  {
+   "id": "hexagon:2612.01734",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.01734v1",
+   "title": "Exponential fibers of hypertree cross-ratios and restricted singlet measurements",
+   "authors": [
+    "Jon McBee"
+   ],
+   "line": "Hypertree cross-ratios on $\\mathbb P^1$; refutes a graphical scattering equations conjecture."
+  },
+  {
+   "id": "hexagon:2612.01376",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.01376v1",
+   "title": "A Positive Partition Refinement of Kac Polynomials",
+   "authors": [
+    "Jiarui Fei"
+   ],
+   "line": "Positive refinement of Kac polynomials through BPS cohomology of tripled quivers."
+  },
+  {
+   "id": "hexagon:2612.01401",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.01401v1",
+   "title": "A cubic equation and a smooth divisor in the Hilbert scheme of seventeen points",
+   "authors": [
+    "Robert Barritz"
+   ],
+   "line": "A smooth divisor in the Hilbert scheme of seventeen points."
+  },
+  {
+   "id": "hexagon:2612.01258",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.01258v1",
+   "title": "A sharp smoothability threshold in a two-parameter Cauchy family",
+   "authors": [
+    "Robert Barritz"
+   ],
+   "line": "Sharp smoothability threshold for a two-parameter family of finite schemes."
+  },
+  {
+   "id": "hexagon:2612.01229",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.01229v1",
+   "title": "Effective Unlikely Intersections for K3 Surfaces, Hyperkähler Manifolds, and Cubic Fourfolds",
+   "authors": [
+    "Dave Goel"
+   ],
+   "line": "Conditional effective unlikely intersections for K3, hyperkähler and cubic fourfold moduli."
+  },
+  {
+   "id": "hexagon:2612.01192",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.01192v1",
+   "title": "Effective and Uniform Generalized André–Pink–Zannier in All Pure Shimura Varieties",
+   "authors": [
+    "Dave Goel"
+   ],
+   "line": "Effective, uniform André–Pink–Zannier bounds in pure Shimura varieties."
+  },
+  {
+   "id": "hexagon:2612.01289",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.01289v1",
+   "title": "The non-archimedean Hitchin map and integrality of rigid local systems",
+   "authors": [
+    "Daniel Litt"
+   ],
+   "line": "Non-archimedean Hitchin map gives integrality of rigid local systems."
+  },
+  {
+   "id": "hexagon:2612.01771",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.01771v1",
+   "title": "Second Betti Numbers and Deformation Types of Hyperkähler Manifolds",
+   "authors": [
+    "Jie Fu",
+    "Shihao Wang",
+    "Zhiwei Zheng"
+   ],
+   "line": "Hyperkähler second Betti numbers, conditional on a proposition of an OpenAI preprint."
+  },
+  {
+   "id": "hexagon:2612.01280",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.01280v2",
+   "title": "Birch's theorem in fewer variables",
+   "authors": [
+    "Sam Chow",
+    "Rainer Dietmann"
+   ],
+   "line": "Corollary: $\\mathrm{Mor}_d(\\mathbb P^1,X)$ normal, irreducible, expected dimension for smooth hypersurfaces, $n\\ge2d+1$."
+  },
+  {
+   "id": "hexagon:2612.01336",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.01336v1",
+   "title": "The Derived McKay Correspondence in Dimension 2",
+   "authors": [
+    "Dylan Spence"
+   ],
+   "line": "Expository account of the derived McKay correspondence for surfaces."
+  }
+ ],
+ "revisions": [],
+ "triage": [
+  {
+   "id": "arxiv:2612.17693",
+   "tier": "adjacent",
+   "why": "Schubert calculus, enumerative-adjacent"
+  },
+  {
+   "id": "arxiv:2612.17798",
+   "tier": "out",
+   "why": "Singularity bi-Lipschitz invariants"
+  },
+  {
+   "id": "arxiv:2612.18009",
+   "tier": "out",
+   "why": "Value distribution theory"
+  },
+  {
+   "id": "arxiv:2612.18104",
+   "tier": "core",
+   "why": "Stable rationality of $\\mathcal M_g$, $g\\le10$"
+  },
+  {
+   "id": "arxiv:2612.18123",
+   "tier": "core",
+   "why": "VOA coinvariant bundles on $\\overline{\\mathcal M}_{1,n}$"
+  },
+  {
+   "id": "arxiv:2612.18281",
+   "tier": "out",
+   "why": "Diophantine orbifold Mordell"
+  },
+  {
+   "id": "arxiv:2612.18526",
+   "tier": "out",
+   "why": "Stability conditions on K3, not moduli of curves"
+  },
+  {
+   "id": "arxiv:2612.18546",
+   "tier": "out",
+   "why": "Birational boundedness of pairs"
+  },
+  {
+   "id": "arxiv:2612.18689",
+   "tier": "out",
+   "why": "Lie algebroid connections"
+  },
+  {
+   "id": "arxiv:2612.18716",
+   "tier": "out",
+   "why": "Formal power series algebra"
+  },
+  {
+   "id": "arxiv:2612.18805",
+   "tier": "out",
+   "why": "Homotopical algebra"
+  },
+  {
+   "id": "arxiv:2612.18835",
+   "tier": "adjacent",
+   "why": "Schubert structure constants"
+  },
+  {
+   "id": "arxiv:2612.18848",
+   "tier": "out",
+   "why": "GIT projective normality, peripheral"
+  },
+  {
+   "id": "arxiv:2612.18883",
+   "tier": "adjacent",
+   "why": "Plane curve inequality, no new claim"
+  },
+  {
+   "id": "arxiv:2612.18910",
+   "tier": "out",
+   "why": "Dynamics"
+  },
+  {
+   "id": "arxiv:2612.18919",
+   "tier": "out",
+   "why": "Spherical varieties, arithmetic"
+  },
+  {
+   "id": "arxiv:2612.18924",
+   "tier": "adjacent",
+   "why": "SYZ mirror symmetry construction"
+  },
+  {
+   "id": "arxiv:2612.18955",
+   "tier": "out",
+   "why": "Complex Monge–Ampère"
+  },
+  {
+   "id": "arxiv:2612.18992",
+   "tier": "adjacent",
+   "why": "Spectral curves and tau functions"
+  },
+  {
+   "id": "arxiv:2612.19010",
+   "tier": "out",
+   "why": "Algebraic groups, rationality"
+  },
+  {
+   "id": "arxiv:2612.19016",
+   "tier": "out",
+   "why": "Algebraic groups"
+  },
+  {
+   "id": "arxiv:2612.17408",
+   "tier": "out",
+   "why": "Applied identifiability"
+  },
+  {
+   "id": "arxiv:2612.02343",
+   "tier": "adjacent",
+   "why": "v2: typos and added discussion only"
+  },
+  {
+   "id": "hexagon:2612.01809",
+   "tier": "out",
+   "why": "Combinatorics of Littlewood–Richardson"
+  },
+  {
+   "id": "hexagon:2612.01810",
+   "tier": "core",
+   "why": "Topological recursion for knot invariants"
+  },
+  {
+   "id": "hexagon:2612.01795",
+   "tier": "out",
+   "why": "Periods and Mumford–Tate, arithmetic"
+  },
+  {
+   "id": "hexagon:2612.01793",
+   "tier": "out",
+   "why": "Transcendence"
+  },
+  {
+   "id": "hexagon:2612.01785",
+   "tier": "out",
+   "why": "Periods"
+  },
+  {
+   "id": "hexagon:2612.01784",
+   "tier": "out",
+   "why": "Periods"
+  },
+  {
+   "id": "hexagon:2612.01779",
+   "tier": "out",
+   "why": "Fewnomials"
+  },
+  {
+   "id": "hexagon:2612.01773",
+   "tier": "out",
+   "why": "Graph theory"
+  },
+  {
+   "id": "hexagon:2612.01771",
+   "tier": "adjacent",
+   "why": "Hyperkähler topology, conditional"
+  },
+  {
+   "id": "hexagon:2612.01765",
+   "tier": "out",
+   "why": "Transcendence"
+  },
+  {
+   "id": "hexagon:2612.01764",
+   "tier": "out",
+   "why": "Modular forms"
+  },
+  {
+   "id": "hexagon:2612.01734",
+   "tier": "adjacent",
+   "why": "Cross-ratios on $\\mathbb P^1$, $M_{0,n}$-flavoured"
+  },
+  {
+   "id": "hexagon:2612.01726",
+   "tier": "out",
+   "why": "Hodge/Tate conjectures"
+  },
+  {
+   "id": "hexagon:2612.01699",
+   "tier": "out",
+   "why": "Monodromy conjecture, singularities"
+  },
+  {
+   "id": "hexagon:2612.01690",
+   "tier": "out",
+   "why": "Arithmetic dynamics"
+  },
+  {
+   "id": "hexagon:2612.01686",
+   "tier": "out",
+   "why": "Periods"
+  },
+  {
+   "id": "hexagon:2612.01683",
+   "tier": "out",
+   "why": "Arithmetic finiteness"
+  },
+  {
+   "id": "hexagon:2612.01681",
+   "tier": "out",
+   "why": "K3 degenerations, motivic"
+  },
+  {
+   "id": "hexagon:2612.01680",
+   "tier": "out",
+   "why": "Group theory"
+  },
+  {
+   "id": "hexagon:2612.01682",
+   "tier": "out",
+   "why": "Positive characteristic affine forms"
+  },
+  {
+   "id": "hexagon:2612.01676",
+   "tier": "out",
+   "why": "Periods of K3 surfaces"
+  },
+  {
+   "id": "hexagon:2612.01670",
+   "tier": "out",
+   "why": "Arithmetic dynamics"
+  },
+  {
+   "id": "hexagon:2612.01667",
+   "tier": "out",
+   "why": "Stringy Hodge numbers"
+  },
+  {
+   "id": "hexagon:2612.01666",
+   "tier": "out",
+   "why": "Heights of Hodge tensors"
+  },
+  {
+   "id": "hexagon:2612.01663",
+   "tier": "out",
+   "why": "Periods of motives"
+  },
+  {
+   "id": "hexagon:2612.01664",
+   "tier": "out",
+   "why": "Elliptic curves arithmetic"
+  },
+  {
+   "id": "hexagon:2612.01656",
+   "tier": "out",
+   "why": "Transcendence"
+  },
+  {
+   "id": "hexagon:2612.01652",
+   "tier": "out",
+   "why": "Periods"
+  },
+  {
+   "id": "hexagon:2612.01642",
+   "tier": "out",
+   "why": "Transcendence"
+  },
+  {
+   "id": "hexagon:2612.01646",
+   "tier": "core",
+   "why": "Zilber–Pink for curves in $\\mathcal A_g$"
+  },
+  {
+   "id": "hexagon:2612.01638",
+   "tier": "out",
+   "why": "Periods"
+  },
+  {
+   "id": "hexagon:2612.01622",
+   "tier": "out",
+   "why": "Periods"
+  },
+  {
+   "id": "hexagon:2612.01619",
+   "tier": "out",
+   "why": "Transcendence"
+  },
+  {
+   "id": "hexagon:2612.01616",
+   "tier": "out",
+   "why": "Torsion bounds, arithmetic"
+  },
+  {
+   "id": "hexagon:2612.01609",
+   "tier": "out",
+   "why": "Transcendence"
+  },
+  {
+   "id": "hexagon:2612.01634",
+   "tier": "out",
+   "why": "Unit equations"
+  },
+  {
+   "id": "hexagon:2612.01636",
+   "tier": "out",
+   "why": "S-unit counts"
+  },
+  {
+   "id": "hexagon:2612.01627",
+   "tier": "out",
+   "why": "Number fields"
+  },
+  {
+   "id": "hexagon:2612.01604",
+   "tier": "out",
+   "why": "Artin representations"
+  },
+  {
+   "id": "hexagon:2612.01601",
+   "tier": "out",
+   "why": "Multiple zeta values"
+  },
+  {
+   "id": "hexagon:2612.01594",
+   "tier": "out",
+   "why": "p-curvature, arithmetic"
+  },
+  {
+   "id": "hexagon:2612.01596",
+   "tier": "out",
+   "why": "Jacobian conjecture maps"
+  },
+  {
+   "id": "hexagon:2612.01591",
+   "tier": "out",
+   "why": "Arithmetic of abelian varieties"
+  },
+  {
+   "id": "hexagon:2612.01585",
+   "tier": "out",
+   "why": "3-manifold invariants"
+  },
+  {
+   "id": "hexagon:2612.01582",
+   "tier": "out",
+   "why": "Transcendence"
+  },
+  {
+   "id": "hexagon:2612.01578",
+   "tier": "out",
+   "why": "Arithmetic, conditional"
+  },
+  {
+   "id": "hexagon:2612.01577",
+   "tier": "out",
+   "why": "Withdrawn; full text unavailable"
+  },
+  {
+   "id": "hexagon:2612.01575",
+   "tier": "out",
+   "why": "Periods"
+  },
+  {
+   "id": "hexagon:2612.01563",
+   "tier": "out",
+   "why": "Motives over finite fields"
+  },
+  {
+   "id": "hexagon:2612.01551",
+   "tier": "out",
+   "why": "Brauer groups"
+  },
+  {
+   "id": "hexagon:2612.01550",
+   "tier": "out",
+   "why": "Manin's conjecture, arithmetic"
+  },
+  {
+   "id": "hexagon:2612.01514",
+   "tier": "out",
+   "why": "Grothendieck–Teichmüller arithmetic"
+  },
+  {
+   "id": "hexagon:2612.01511",
+   "tier": "out",
+   "why": "Grothendieck–Teichmüller arithmetic"
+  },
+  {
+   "id": "hexagon:2612.01546",
+   "tier": "out",
+   "why": "Arithmetic companions"
+  },
+  {
+   "id": "hexagon:2612.01545",
+   "tier": "out",
+   "why": "p-adic rational points"
+  },
+  {
+   "id": "hexagon:2612.01508",
+   "tier": "out",
+   "why": "Grothendieck–Teichmüller arithmetic"
+  },
+  {
+   "id": "hexagon:2612.01507",
+   "tier": "out",
+   "why": "Grothendieck–Teichmüller arithmetic"
+  },
+  {
+   "id": "hexagon:2612.01535",
+   "tier": "out",
+   "why": "Transcendence"
+  },
+  {
+   "id": "hexagon:2612.01523",
+   "tier": "out",
+   "why": "Enumerative combinatorics"
+  },
+  {
+   "id": "hexagon:2612.01497",
+   "tier": "out",
+   "why": "Point-pushing Lie algebras, arithmetic"
+  },
+  {
+   "id": "hexagon:2612.01310",
+   "tier": "out",
+   "why": "Fermat curves, anabelian"
+  },
+  {
+   "id": "hexagon:2612.01466",
+   "tier": "out",
+   "why": "Polynomials"
+  },
+  {
+   "id": "hexagon:2612.01455",
+   "tier": "out",
+   "why": "Diophantine"
+  },
+  {
+   "id": "hexagon:2612.01456",
+   "tier": "out",
+   "why": "CM periods"
+  },
+  {
+   "id": "hexagon:2612.01444",
+   "tier": "out",
+   "why": "Singularity theory"
+  },
+  {
+   "id": "hexagon:2612.01408",
+   "tier": "out",
+   "why": "Singularity theory"
+  },
+  {
+   "id": "hexagon:2612.01398",
+   "tier": "out",
+   "why": "Function field number theory"
+  },
+  {
+   "id": "hexagon:2612.01401",
+   "tier": "adjacent",
+   "why": "Hilbert scheme of points"
+  },
+  {
+   "id": "hexagon:2612.01397",
+   "tier": "out",
+   "why": "Stringy Hodge numbers"
+  },
+  {
+   "id": "hexagon:2612.01392",
+   "tier": "core",
+   "why": "Mapping class group characters via $\\mathcal M_{g,n}$"
+  },
+  {
+   "id": "hexagon:2612.01391",
+   "tier": "out",
+   "why": "Signal processing"
+  },
+  {
+   "id": "hexagon:2612.01376",
+   "tier": "adjacent",
+   "why": "Quiver BPS cohomology"
+  },
+  {
+   "id": "hexagon:2612.01356",
+   "tier": "out",
+   "why": "Calabi–Yau arithmetic"
+  },
+  {
+   "id": "hexagon:2612.01348",
+   "tier": "out",
+   "why": "Mahler measure"
+  },
+  {
+   "id": "hexagon:2612.01323",
+   "tier": "out",
+   "why": "Positive characteristic comparison"
+  },
+  {
+   "id": "hexagon:2612.01326",
+   "tier": "out",
+   "why": "K-theory"
+  },
+  {
+   "id": "hexagon:2612.01325",
+   "tier": "out",
+   "why": "Surface one-forms, peripheral"
+  },
+  {
+   "id": "hexagon:2612.01322",
+   "tier": "out",
+   "why": "Étale homotopy"
+  },
+  {
+   "id": "hexagon:2612.01321",
+   "tier": "out",
+   "why": "Ramification theory"
+  },
+  {
+   "id": "hexagon:2612.01336",
+   "tier": "adjacent",
+   "why": "Expository derived McKay"
+  },
+  {
+   "id": "hexagon:2612.01330",
+   "tier": "out",
+   "why": "Branch curves of maps"
+  },
+  {
+   "id": "hexagon:2612.01315",
+   "tier": "out",
+   "why": "CM values on modular curves"
+  },
+  {
+   "id": "hexagon:2612.01293",
+   "tier": "out",
+   "why": "Number theory"
+  },
+  {
+   "id": "hexagon:2612.01289",
+   "tier": "adjacent",
+   "why": "Rigid local systems integrality"
+  },
+  {
+   "id": "hexagon:2612.01284",
+   "tier": "out",
+   "why": "Modularity"
+  },
+  {
+   "id": "hexagon:2612.01280",
+   "tier": "adjacent",
+   "why": "Spaces of rational curves on hypersurfaces"
+  },
+  {
+   "id": "hexagon:2612.01278",
+   "tier": "out",
+   "why": "Frobenius liftability"
+  },
+  {
+   "id": "hexagon:2612.01267",
+   "tier": "out",
+   "why": "Modularity"
+  },
+  {
+   "id": "hexagon:2612.01258",
+   "tier": "adjacent",
+   "why": "Smoothability of finite schemes"
+  },
+  {
+   "id": "hexagon:2612.01264",
+   "tier": "out",
+   "why": "Motivic homotopy"
+  },
+  {
+   "id": "hexagon:2612.01253",
+   "tier": "out",
+   "why": "Commutative algebra"
+  },
+  {
+   "id": "hexagon:2612.01248",
+   "tier": "out",
+   "why": "Signal processing"
+  },
+  {
+   "id": "hexagon:2612.01244",
+   "tier": "out",
+   "why": "Motives"
+  },
+  {
+   "id": "hexagon:2612.01232",
+   "tier": "out",
+   "why": "Elliptic curve arithmetic"
+  },
+  {
+   "id": "hexagon:2612.01229",
+   "tier": "adjacent",
+   "why": "Unlikely intersections, K3/hyperkähler moduli"
+  },
+  {
+   "id": "hexagon:2612.01223",
+   "tier": "core",
+   "why": "Property (T) via test curves on $\\overline{\\mathcal M}_{g,n}$"
+  },
+  {
+   "id": "hexagon:2612.01220",
+   "tier": "core",
+   "why": "Special subvarieties in Torelli locus"
+  },
+  {
+   "id": "hexagon:2612.01202",
+   "tier": "out",
+   "why": "Rationality of groups, peripheral"
+  },
+  {
+   "id": "hexagon:2612.01201",
+   "tier": "out",
+   "why": "Complete intersections, peripheral"
+  },
+  {
+   "id": "hexagon:2612.01132",
+   "tier": "out",
+   "why": "Physics problem"
+  },
+  {
+   "id": "hexagon:2612.01192",
+   "tier": "adjacent",
+   "why": "Special points in Shimura varieties"
+  },
+  {
+   "id": "hexagon:2612.01181",
+   "tier": "out",
+   "why": "Algebraic topology"
+  },
+  {
+   "id": "hexagon:2612.01188",
+   "tier": "out",
+   "why": "Cryptography"
+  },
+  {
+   "id": "hexagon:2612.01168",
+   "tier": "out",
+   "why": "Metric geometry"
+  },
+  {
+   "id": "hexagon:2612.01165",
+   "tier": "out",
+   "why": "Rational points"
+  },
+  {
+   "id": "hexagon:2612.01163",
+   "tier": "out",
+   "why": "Deformation theory, peripheral"
+  },
+  {
+   "id": "hexagon:2612.01169",
+   "tier": "out",
+   "why": "Branch curves of maps"
+  },
+  {
+   "id": "hexagon:2612.01162",
+   "tier": "out",
+   "why": "Grothendieck ring, peripheral"
+  },
+  {
+   "id": "hexagon:2612.01159",
+   "tier": "out",
+   "why": "Topos theory"
+  },
+  {
+   "id": "hexagon:2612.01151",
+   "tier": "out",
+   "why": "Hodge/Tate conjectures"
+  },
+  {
+   "id": "github:openai/math/Arithmetic-tensor-geometry-December-11-2026",
+   "tier": "out",
+   "why": "Arithmetic"
+  },
+  {
+   "id": "github:openai/math/Adelic-comparison-for-tensors-and-Hodge-filtrations-December-",
+   "tier": "out",
+   "why": "Arithmetic Hodge theory"
+  },
+  {
+   "id": "github:openai/math/Monodromy-and-algebraic-relations-among-periods-December-11-2",
+   "tier": "out",
+   "why": "Periods"
+  },
+  {
+   "id": "github:openai/math/Schanuels-conjecture-December-11-2026",
+   "tier": "out",
+   "why": "Transcendence"
+  },
+  {
+   "id": "github:openai/math/The-Mumford-Tate-conjecture-for-abelian-varieties-December-11",
+   "tier": "out",
+   "why": "Arithmetic of abelian varieties"
+  },
+  {
+   "id": "github:openai/math/Algebraic-independence-of-odd-zeta-values-December-11-2026",
+   "tier": "out",
+   "why": "Transcendence"
+  },
+  {
+   "id": "github:openai/math/The-conjectures-of-Leopoldt-and-Gross-Kuzmin-December-11-2026",
+   "tier": "out",
+   "why": "Algebraic number theory"
+  },
+  {
+   "id": "github:openai/math/The-p-adic-Schanuel-conjecture-December-11-2026",
+   "tier": "out",
+   "why": "Transcendence"
+  },
+  {
+   "id": "github:openai/math/The-abc-conjecture-December-11-2026",
+   "tier": "out",
+   "why": "Diophantine"
+  },
+  {
+   "id": "github:openai/math/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026",
+   "tier": "out",
+   "why": "Diophantine geometry"
+  },
+  {
+   "id": "github:openai/math/Effective-Zilber-Pink-for-mixed-Shimura-varieties-December-11",
+   "tier": "core",
+   "why": "Effective Zilber–Pink, contains $\\mathcal A_g$ curve case"
+  },
+  {
+   "id": "github:openai/math/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-D",
+   "tier": "out",
+   "why": "Analytic number theory"
+  }
+ ],
+ "new_stories": {
+  "mapping-class-group-rigidity": {
+   "title": "Rigidity of mapping class groups via moduli",
+   "summary": "Property (T), Ivanov's conjecture, Putman–Wieland and finiteness of surface-group characters, attacked through holomorphic forms and test curves on $\\mathcal M_{g,n}$ and its compactification."
+  },
+  "vertex-algebra-coinvariant-bundles": {
+   "title": "Vector bundles of VOA coinvariants",
+   "summary": "When sheaves of coinvariants from vertex operator algebras on $\\overline{\\mathcal M}_{g,n}$ are vector bundles, beyond rational VOAs: strong identity conditions, admissible levels, coherence and rank formulas."
+  },
+  "borot-eynard-knots-tr": {
+   "title": "Topological recursion for knot invariants",
+   "summary": "Borot–Eynard's prediction that topological recursion on the A-polynomial curve recovers colored Jones asymptotics, and proofs for specific knot families."
+  }
+ },
+ "meta": {
+  "model": "Claude Opus 5.5",
+  "engine": "claude",
+  "seconds": 476,
+  "exit": 0,
+  "warnings": [],
+  "candidates": 144,
+  "collector_errors": [],
+  "job": ".work/jobs/claude-2026-12-14-20261216-190524",
+  "factcheck": {
+   "model": "GPT-6.3 Astra",
+   "seconds": 211,
+   "job": ".work/jobs/check-codex-2026-12-14-20261216-191333",
+   "log": [
+    "group 0.connection: 'Both prove Ivanov's conjecture for $g\\ge5$ through vanishing of 1-forms on $\\mathcal M_{g,n}$ tested at boundary degener' -> 'Both prove Ivanov's conjecture for $g\\ge5$ through vanishing of 1-forms on $\\mathcal M_{g,n}$ tested at boundary degener'",
+    "group 1.connection: 'Jaswal notes that OpenAI's effective Zilber–Pink contains his Theorem A by other means; Goel builds on Alpöge's announce' -> 'Jaswal notes that OpenAI's effective Zilber–Pink contains his Theorem A, which he proves by other means. Goel builds on '",
+    "hexagon:2612.01223.method: 'A failure of (T) yields a finite-energy holomorphic 1-form on $\\mathcal M_{g,n}$ with unitary coefficients. Its energy c' -> 'A failure of (T) yields a nonzero closed finite-energy holomorphic 1-form on $\\mathcal M_{g,n}$ with unitary coefficient'",
+    "hexagon:2612.01223.context: 'Fu earlier disproved $\\mathrm{PW}_{3,0}$ ([arXiv:2611.06357](https://arxiv.org/abs/2611.06357)). An earlier preprint by ' -> 'Fu earlier disproved $\\mathrm{PW}_{3,0}$ ([arXiv:2611.06357](https://arxiv.org/abs/2611.06357)). An earlier preprint by '",
+    "hexagon:2612.01223: problem: In §3 the fixed curve has genus $g-3$ for $n=0$ and $g-2$ for $n\\ge1$.",
+    "hexagon:2612.01223: problem: The Arbarello–Cornalba attribution is for the cohomology basis (Thm 2.1). Yang computes the test families in Props 4.13–4.14.",
+    "hexagon:2612.01223: problem: Yang cites Andersen’s quantum-representation approach in §1 and [3] without specifying the claimed genus range.",
+    "hexagon:2612.01646.takeaway: 'Unlikely intersections on curves in $\\mathcal A_g$ that reach the boundary are finite, with $L$-function input only at r' -> 'Unlikely intersections on Hodge-generic curves over $\\overline{\\mathbb Q}$ in $\\mathcal A_g$ ($g\\ge3$) reaching the boun'",
+    "hexagon:2612.01646.method: 'Counting by Mumford–Tate discriminant bounds a point's degree by a power of the logarithm of its height; Galois orbits o' -> 'Counting by Mumford–Tate discriminant bounds a point's degree by a power of the logarithm of its height; Galois orbits o'",
+    "hexagon:2612.01646.conditional_on: ['Theorem A via Theorem C assumes $H(\\\\theta)$ for some $\\\\theta<1$: $L(s,\\\\chi)\\\\ne0$ for $\\\\mathrm{Re}\\\\,s>\\\\theta$, every primitive even Dirichlet $\\\\chi$ of exact order two or three; the author takes $H(1/2)$ from a Lean theorem of Alpöge and an OpenAI preprint'] -> ['Theorem C assumes $H(\\\\theta)$ for some $\\\\theta<1$, meaning $L(s,\\\\chi)\\\\ne0$ for $\\\\mathrm{Re}\\\\,s>\\\\theta$ for every primitive even Dirichlet character $\\\\chi$ of exact order two or three. For Theorem A, §9.1 cites a Lean theorem of Alpöge with Claude and an OpenAI preprint for $H(1/2)$.']",
+    "hexagon:2612.01646: problem: Theorem A requires a Hodge-generic curve over $\\overline{\\mathbb Q}$ and $g\\ge3$. Its proof invokes $H(1/2)$ from §9.1 (§9.4).",
+    "hexagon:2612.01646: problem: Only the remaining real quadratic and totally real cubic cases use the zero-free half-plane (Thms B–C, §1.1).",
+    "github:openai/math/Effective-Zilber-Pink-for-mixed-Shimura-varieties-December-11-2026.result: 'Theorem 1.1: fix a complex mixed Shimura variety $S$ and a locally closed projective embedding; a recursive $F_S$ bounds' -> 'Theorem 1.1 gives a recursive $F_S$ for a fixed complex mixed Shimura variety $S$ with a locally closed projective embed'",
+    "github:openai/math/Effective-Zilber-Pink-for-mixed-Shimura-varieties-December-11-2026.method: 'Each degree-$d$ input becomes a fibre of one family over a power of a curve defined over $\\overline{\\mathbb Q}$; optima ' -> 'On a positive-dimensional component in the canonical model, each degree-$d$ input’s closure in $S$ becomes a fibre over '",
+    "github:openai/math/Effective-Zilber-Pink-for-mixed-Shimura-varieties-December-11-2026.context: 'Optimality follows Habegger–Pila; finiteness of $O(Y)$ for closed $Y$ is their conjecture in the mixed Shimura case. The' -> 'Optimality follows Habegger–Pila; finiteness of $O(Y)$ for closed irreducible $Y$ is their conjecture in the mixed Shimu'",
+    "github:openai/math/Effective-Zilber-Pink-for-mixed-Shimura-varieties-December-11-2026: problem: The universal family realizes the closure of $Y$ in $S$ as a fibre. A locally closed $Y$ can omit points of that fibre (§3.3).",
+    "github:openai/math/Effective-Zilber-Pink-for-mixed-Shimura-varieties-December-11-2026: problem: Theorem 1.2 uses an embedding of the canonical model. The listing procedure takes fixed period and map data on a smooth level cover (Prop 17.1).",
+    "github:openai/math/Effective-Zilber-Pink-for-mixed-Shimura-varieties-December-11-2026: problem: The introduction identifies the Habegger–Pila conjecture for closed irreducible $Y$. Reducible inputs occur in the listing theorem.",
+    "hexagon:2612.01220.result: 'Theorem 1.1: for $g\\ge4$, the closed Torelli locus $T_g$ contains at most $N_{Tor}(g)$ optimal subvarieties, including a' -> 'Under Theorem 2.1, Theorem 1.1 bounds the number of optimal subvarieties in the closed Torelli locus $T_g$ by $N_{Tor}(g'",
+    "hexagon:2612.01220: problem: Theorem 1.1(1) counts isolated CM points. CM points on positive-dimensional special subvarieties need not be optimal.",
+    "hexagon:2612.01220: problem: Theorem 1.1(2) bounds CM field discriminants of simple factors at isolated CM points and discriminants of specific witnessed endomorphism suborders.",
+    "arxiv:2612.18104.result: 'Theorem A: the coarse space $\\mathcal M_g$ over $\\mathbb C$ is stably rational for $0\\le g\\le10$; explicitly $\\mathcal M' -> 'Theorem A: the coarse space $\\mathcal M_g$ over $\\mathbb C$ is stably rational for $0\\le g\\le10$; explicitly $\\mathcal M'",
+    "arxiv:2612.18104.method: 'Genus 7 and 9 use Mukai models with special structure groups ($\\mathrm{Spin}_{10}$, via Reichstein–Scavia on $B\\mathrm{S' -> 'Genus 7 and 9 use Mukai models, with Reichstein–Scavia’s stable rationality of $B\\mathrm{Spin}_{10}$ in genus 7 and spec'",
+    "arxiv:2612.18104.context: 'Theorem B answers an Eisenbud–Popescu question in the stable setting. Companion: [arXiv:2612.13979](https://arxiv.org/ab' -> 'Theorem B partially answers an Eisenbud–Popescu question in the stable setting. The companion paper is [arXiv:2612.13979'",
+    "arxiv:2612.18104: problem: Theorem B assumes $n\\ge2$ and concerns unordered self-associated configurations of $2n+2$ points in $\\mathbb P^n$ (§1).",
+    "arxiv:2612.18104: problem: Genus seven uses stable rationality of $B\\mathrm{Spin}_{10}$. The special-group argument is for genus nine (Thm 3.2 and equations (8)–(10)).",
+    "arxiv:2612.18104: problem: §1 calls Theorem B a partial answer to Eisenbud–Popescu. The introduction and bibliography do not substantiate the separate Hexagon claim about $\\mathcal M_9$.",
+    "arxiv:2612.18123.takeaway: 'Admissible-level affine VOAs give vector bundles of coinvariants on $\\overline{\\mathscr M}_{1,n}$, while coherence alrea' -> 'Ordinary modules of admissible-level affine VOAs give coinvariant bundles on $\\overline{\\mathscr M}_{1,n}$ for $n\\ge1$. '",
+    "arxiv:2612.18123.result: 'Theorem A: for admissible level $k$, $n\\ge1$ and ordinary $L_k(\\mathfrak g)$-modules, $\\mathbb V_{1,n}$ is a vector bund' -> 'Theorem A: for admissible level $k$, $n\\ge1$ and ordinary $L_k(\\mathfrak g)$-modules, $\\mathbb V_{1,n}$ is a vector bund'",
+    "arxiv:2612.18123.method: 'A criterion reduces the strong identity condition to projectivity of modules $\\Phi^L(A)_d$, verified using Harish-Chandr' -> 'A criterion reduces the strong identity condition to finite projectivity of the right $A$-modules $\\Phi^L(A)_d$ and perf'",
+    "arxiv:2612.18123: problem: Remark 5.10 states genus-two noncoherence specifically for the vacuum of $L_{-1/2}(\\mathfrak{sl}_2)$ and omits the proof.",
+    "arxiv:2612.18123: problem: Theorem 3.6(c) requires finite projectivity and a perfect pairing. Proposition 4.20 establishes the pairing condition separately.",
+    "hexagon:2612.01810.takeaway: 'Topological recursion on a quotient of the A-polynomial curve yields the formal $\\hbar$-expansions of colored Jones inva' -> 'Topological recursion on a quotient of the A-polynomial curve yields formal solutions of the colored Jones recurrence fo'",
+    "hexagon:2612.01810.result: 'Theorem A: non-perturbative TR on $C$ with involution $\\iota^*x=x^{-1}$, $\\iota^*y=y^{-1}$ pushes forward to TR on $C/\\i' -> 'Under (H1)–(H3) of §2.1, including simple zeros of $d\\log x$ and $dc$ and $\\iota^*x=x^{-1}$, $\\iota^*y=y^{-1}$, Theorem '",
+    "hexagon:2612.01810: problem: Theorems C–D give formal solutions of the colored Jones recurrence. The saddle expansions are sheetwise, and §1.1 explicitly leaves asymptotics of the polynomials open.",
+    "hexagon:2612.01810: problem: Theorem A requires (H1)–(H3) and a suitable lifted theta characteristic. The quotient correlators are half the pushforward (Thm 2.1(3)).",
+    "hexagon:2612.01810: problem: Conjecture B modifies the original base-point prescription by introducing a divisor (§§1.1, 1.3)."
+   ]
+  }
+ }
+}

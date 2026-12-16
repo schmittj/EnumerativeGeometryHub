@@ -6,3 +6,7 @@ __pycache__/
 _site/
 secrets.env
 *.key
+data/backtest/claude/
+data/backtest/codex/
+data/backtest/claude-fc/
+data/backtest/claude-v2/

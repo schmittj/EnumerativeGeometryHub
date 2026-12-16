@@ -1,0 +1,518 @@
+{
+ "date": "2026-12-04",
+ "lede": "Two proofs of the $\\Gamma_{00}$ conjecture characterizing Jacobians ($g\\ge4$); F-conjecture for $\\overline{M}_g$, $g\\le74$, char $\\ne2$; refined $b$-conjecture; attractor DT invariants of local del Pezzos.",
+ "groups": [
+  {
+   "title": "Schottky problem",
+   "items": [
+    {
+     "id": "arxiv:2612.06158",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.06158",
+     "title": "The $Γ_{00}$ conjecture and hyperelliptic Jacobians",
+     "authors": [
+      "Samuel Grushevsky",
+      "Anatoli Shatsila"
+     ],
+     "date": "2026-12-04",
+     "categories": [
+      "math.AG"
+     ],
+     "comments": "",
+     "journal_ref": "",
+     "story": "schottky-problem-jacobians",
+     "takeaway": "An indecomposable complex ppav of dimension $g\\ge4$ is a Jacobian iff $\\Gamma_{00}$ has positive-dimensional base locus, by Schreieder's curve-summand criterion.",
+     "result": "For an indecomposable complex ppav $(A,\\Theta)$ of dimension $g\\ge4$, let $\\Gamma_{00}\\subset H^0(A,2\\Theta)$ consist of sections vanishing to order $\\ge4$ at $0$. Then $\\dim\\mathrm{Bs}(\\Gamma_{00})>0$ iff $A$ is the Jacobian of a smooth curve (stronger than van Geemen–van der Geer's $\\dim\\ge2$ version). Hyperelliptic Jacobians are exactly the ippavs in this range with Seshadri constant $<2$. Jacobians are characterized by a nondegenerate irreducible curve in $\\mathbb P(T_0A)$ parametrizing generically reducible Gauss divisors, answering Smith–Varley.",
+     "method": "First proof: a curve in the base locus gives a non-constant family of divisors on a resolution of $\\Theta$, hence $\\Theta=Y+C$ with $C$ a curve; Schreieder's criterion concludes. Second proof ($\\dim\\ge2$ case): a cubic incidence statement forces the Kummer-relation matrix to have rank $\\le2$ at general points, reducing to Grushevsky's rank-two case and the semidegenerate trisecant conjecture.",
+     "context": "The strongest form (base locus supported at $0$ for non-Jacobian ippavs, $g\\ge5$) was disproved in [Grushevsky's Coxeter–Todd paper](https://arxiv.org/abs/2611.02013). The authors write that [Ryo Nishimura's Hexagon posting](https://hexagonmath.org/abs/2612.00275v1) proved the weaker version by combining aspects of their two proofs and that he agreed to withdraw it.",
+     "kind": "theorem",
+     "authorship": "ai-assisted",
+     "evidence": "The ideas of these proofs were discovered by the two of us independently in conversations with AI.",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "parallel",
+       "target": "hexagon:2612.00275",
+       "note": "Withdrawn AI-generated proof of the $\\dim V_{00}\\ge2$ version"
+      },
+      {
+       "type": "extends",
+       "target": "https://arxiv.org/abs/2611.02013",
+       "note": "Same author disproved the strongest $\\Gamma_{00}$ version"
+      }
+     ],
+     "fact_check": "fixed"
+    }
+   ]
+  },
+  {
+   "title": "Nef cones of moduli of curves",
+   "items": [
+    {
+     "id": "hexagon:2612.00361",
+     "source": "Hexagon",
+     "url": "https://hexagonmath.org/abs/2612.00361v1",
+     "title": "The symmetric F-conjecture through 74 markings",
+     "authors": [
+      "Maksym Fedorchuk"
+     ],
+     "date": "2026-12-03",
+     "categories": [
+      "math.AG"
+     ],
+     "comments": "",
+     "journal_ref": null,
+     "story": "f-conjecture",
+     "takeaway": "Every $S_n$-invariant F-nef divisor on $\\overline{M}_{0,n}$ is nef for $4\\le n\\le74$, hence the F-conjecture for $\\overline{M}_g$, $2\\le g\\le74$, char $\\ne2$, via edge weightings verified in integer arithmetic.",
+     "result": "Theorem 1.1: for $4\\le n\\le74$, every $S_n$-invariant F-nef divisor on $\\overline{M}_{0,n}$ is stratally effective boundary, hence nef; by the Gibney–Keel–Morrison Bridge Theorem the F-conjecture holds for $\\overline{M}_g$, $2\\le g\\le74$, in characteristic $\\ne2$. Theorem 1.3: a single certificate covers attaching maps for all partitions $(d,2d,3d,4d,5d,w,x,y,z)$, with no bound on $n$.",
+     "method": "With $k\\le8$ known, the Fedorchuk–Mellit ascent lemma leaves 17,022 strict partitions of length $k\\ge9$ for $45\\le n\\le74$. Linear programming locates sparse supports for edge weights on $K_k$ and multipliers. The verifier reconstructs rational linear edge weights and checks in integer arithmetic that cut slacks are non-negative rational combinations of F-inequalities.",
+     "context": "Raises the bound $n\\le44$ of [Fedorchuk–Mellit](https://arxiv.org/abs/2507.12434), who also showed that the symmetric F-conjecture for all $n$ is equivalent to the full F-conjecture for all $\\overline{M}_{g,n}$ away from characteristic 2.",
+     "kind": "theorem",
+     "authorship": "ai-generated",
+     "evidence": "Hexagon: authorship mode “no-human-author-claimed”; tools: OpenAI ChatGPT Astra 6.2",
+     "human_understanding": "all",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "extends",
+       "target": "https://arxiv.org/abs/2507.12434",
+       "note": "Pushes symmetric F-conjecture bound from 44 to 74"
+      }
+     ],
+     "fact_check": "fixed"
+    }
+   ]
+  },
+  {
+   "title": "Hilbert schemes and Jack positivity",
+   "items": [
+    {
+     "id": "arxiv:2612.06115",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.06115",
+     "title": "Refined $b$-conjecture, Hurwitz theory and Hilbert schemes",
+     "authors": [
+      "Sergey Mozgovoy"
+     ],
+     "date": "2026-12-04",
+     "categories": [
+      "math.AG",
+      "math.CO"
+     ],
+     "comments": "22 pages",
+     "journal_ref": "",
+     "story": "b-conjecture-jack-positivity",
+     "takeaway": "Conjectures $\\mathbb N[b,e]$-positivity of cup-product coefficients and connected correlators of $T$-equivariant $H^*(\\mathrm{Hilb}^n\\mathbb A^2)$, refining matching–Jack and $b$-conjectures; proves integrality geometrically.",
+     "result": "With $b=t_1+t_2$, $e=-t_1t_2$ and normalized Heisenberg monomials $\\mathsf d_\\lambda$, cup-product coefficients and connected correlators lie in $\\mathbb Z[b,e]$ (Theorems 3.5, 3.9). Positivity is conjectured. Setting $e=b+1$ recovers Goulden–Jackson's Jack connection and hypermap coefficients, so both lie in $\\mathbb Z[b]$. At $t_2=-1$, disconnected weighted $b$-Hurwitz numbers are signed matrix coefficients of tautological cup-product operators, $H_k^{G,b}(\\mu,\\nu)=(-1)^k\\langle\\mathsf d_\\mu,\\mathcal G_k^\\bullet\\mathsf d_\\nu\\rangle$ (Theorem 4.2).",
+     "method": "Nakajima–Grojnowski identifies the direct sum over $n$ of localized equivariant cohomologies with a Fock space in which fixed-point classes correspond to rescaled Jack functions. Integrality uses compactly supported classes on $\\mathrm{Hilb}^n\\mathbb A^2$ and correlator factorization on $\\mathrm{Hilb}^n\\mathbb P^2$. Tautological cup products deform the Jucys–Murphy action.",
+     "context": "Polynomiality of both Goulden–Jackson families and integrality of the Jack connection coefficients were known; the paper's integrality results add the hypermap coefficients. Conjecture 2 implies Conjecture 1 and the $b$-conjecture.",
+     "kind": "conjecture",
+     "authorship": "ai-assisted",
+     "evidence": "An LLM was used for exploratory discussions and editorial assistance",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "fact_check": "fixed"
+    }
+   ]
+  },
+  {
+   "title": "DT invariants of quivers",
+   "items": [
+    {
+     "id": "arxiv:2612.05298",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.05298",
+     "title": "Refined attractor Donaldson--Thomas invariants of quiver models for local toric del Pezzo surfaces and local $\\mathrm{PdP}_2$",
+     "authors": [
+      "Yexu Xing"
+     ],
+     "date": "2026-12-04",
+     "categories": [
+      "math.AG",
+      "math.RT"
+     ],
+     "comments": "",
+     "journal_ref": "",
+     "story": "attractor-dt-quivers",
+     "takeaway": "For chosen quivers with potential of local $\\mathbb F_0,\\mathbb F_1,\\mathrm{dP}_2,\\mathrm{dP}_3$, refined attractor DT invariants vanish except at vertex simples and multiples of $\\boldsymbol\\delta$; via a cut dimension bound.",
+     "result": "For the specified quivers with potential for $\\mathrm{Tot}(K_S)$, $S$ a smooth toric del Pezzo, $\\Omega_*(\\mathbf d;y)$ in the unframed integer normalization is $1$ at $\\mathbf e_i$, $-y^3-b_2(S)y-y^{-1}$ at positive multiples of the all-ones vector $\\boldsymbol\\delta$, and $0$ in other nonzero degrees (Theorem 1.1). For the weak del Pezzo $\\mathrm{PdP}_2$ quiver (17), $n\\boldsymbol\\delta+\\mathbf H$ and $n\\boldsymbol\\delta+\\mathbf K$ ($n\\ge0$, $\\mathbf H=\\mathbf e_1+\\mathbf e_3$, $\\mathbf K=\\mathbf e_2+\\mathbf e_4+\\mathbf e_5$) additionally carry $-y$, proving Mozgovoy–Pioline's Conjecture 6.8 (Theorem 1.2).",
+     "method": "On nonconstant rays supported on multiple vertices, stability excludes some supports directly. Otherwise perturbing the attractor weight forces stable factors to vanish on a common cut $I$. Their dimensions satisfy $q_I(\\mathbf d')>1$, violating Lemma 2.1. Comparing $\\mathrm{PdP}_2$ and $\\mathrm{dP}_2$ stack series under the Cremonesi–Sá deformation yields extra classes from odd-length nilpotent chains of a two-cycle.",
+     "context": "[Mozgovoy–Pioline](https://arxiv.org/abs/2012.14358) conjectured the $\\mathbb F_0$, $\\mathbb F_1$, $\\mathrm{dP}_2$ and $\\mathrm{PdP}_2$ formulas; local $\\mathbb P^2$ was proved by Bousseau, Descombes, Le Floch and Pioline. The $\\mathrm{PdP}_2$ answer differs from the vanishing suggested by Beaujard, Manschot and Pioline.",
+     "kind": "theorem",
+     "authorship": "ai-assisted",
+     "evidence": "The author used OpenAI Codex to explore proof strategies, check calculations and references, draft and revise the manuscript",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "answers",
+       "target": "https://arxiv.org/abs/2012.14358",
+       "note": "Proves Conjectures 6.3–6.5 and 6.8 of Mozgovoy–Pioline"
+      }
+     ],
+     "fact_check": "fixed"
+    }
+   ]
+  },
+  {
+   "title": "Conformal blocks",
+   "items": [
+    {
+     "id": "arxiv:2612.05264",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.05264",
+     "title": "Three-Point Conformal Blocks in Type $A$ via Theta Bases and Laurent Phenomenon Algebras",
+     "authors": [
+      "Jiarui Fei"
+     ],
+     "date": "2026-12-04",
+     "categories": [
+      "math.AG",
+      "math.AC",
+      "math.CO",
+      "math.RT"
+     ],
+     "comments": "43 pages, comments are welcome",
+     "journal_ref": "",
+     "takeaway": "Theta basis of $\\mathrm{SL}_N$ tensor invariants adapted to level filtration, via upper LP algebras and intrinsic mirrors; conformal-block dimensions in any genus become lattice-point counts.",
+     "result": "Theorem 0.1 gives a tensor-invariant basis $b_n$ indexed by lattice points of a tensor polytope for ordered dominant integral weights $(\\lambda,\\mu,\\nu)$. With $z$ the vacuum section, $z^\\ell b_n$ for $\\mathrm{th}(b_n)\\le\\ell$ form a basis of level-$\\ell$ three-point conformal blocks on $\\mathbb P^1$. For $N\\ge4$ the threshold is $\\max\\{x,x-y,x-u\\}$, with all three bounds necessary at $(4\\rho,4\\rho,4\\rho;4N-3)$. Corollary 8.13 computes conformal-block dimensions on stable pointed curves of any genus by gluing cones along trivalent graphs.",
+     "method": "The three-point conformal-block algebra is realized as an upper Laurent phenomenon algebra. For $N\\ge3$ its charts identify the locus where all frozen sections are nonzero and an open subset of the affine half-spin cone times a torus as Keel–Yu intrinsic mirrors. Vanishing orders come from tropicalizing Pfaffians multiplied by monomials.",
+     "context": "Gives a toric degeneration of Manon's factorization algebra for all $\\mathrm{SL}_N$; Manon had graph degenerations for $\\mathrm{SL}_2$ and $\\mathrm{SL}_3$.",
+     "kind": "theorem",
+     "authorship": "ai-assisted",
+     "evidence": "The author used ChatGPT 6.0 to explore proof arguments and revise the exposition.",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "fact_check": "fixed"
+    }
+   ]
+  }
+ ],
+ "adjacent": [
+  {
+   "id": "hexagon:2612.00275",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.00275v1",
+   "title": "A proof of the van Geemen-van der Geer conjecture on the base locus of $\\Gamma_{00}$",
+   "authors": [
+    "Ryo Nishimura"
+   ],
+   "line": "[withdrawn] Withdrawn. AI-generated proof of the $\\dim V_{00}\\ge2$ case of the $\\Gamma_{00}$ conjecture."
+  },
+  {
+   "id": "arxiv:2612.04977",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.04977",
+   "title": "Rational Hodge splitting and Galois uniqueness for a Hulek-Verrill threefold",
+   "authors": [
+    "Yan Xiao",
+    "Zongai Wu"
+   ],
+   "line": "Rank-two attractor fiber $\\varphi=-1/7$; proves Dummigan's modularity conjecture for this model."
+  },
+  {
+   "id": "arxiv:2612.05309",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.05309",
+   "title": "On the generalized Franchetta conjecture for double EPW sextics",
+   "authors": [
+    "Robert Laterveer"
+   ],
+   "line": "Generically defined cycles inject into cohomology in codimension 3 and 4."
+  }
+ ],
+ "revisions": [],
+ "triage": [
+  {
+   "id": "arxiv:2612.04424",
+   "tier": "out",
+   "why": "Crane–Yetter TQFT invariants of four-manifolds"
+  },
+  {
+   "id": "arxiv:2612.04433",
+   "tier": "out",
+   "why": "Hasse principle, analytic number theory"
+  },
+  {
+   "id": "arxiv:2612.04784",
+   "tier": "out",
+   "why": "Graph theory"
+  },
+  {
+   "id": "arxiv:2612.04806",
+   "tier": "out",
+   "why": "Classification of surfaces of general type"
+  },
+  {
+   "id": "arxiv:2612.04852",
+   "tier": "out",
+   "why": "Exotic four-manifolds, symplectic topology"
+  },
+  {
+   "id": "arxiv:2612.04977",
+   "tier": "adjacent",
+   "why": "CY3 attractor point modularity, no counts"
+  },
+  {
+   "id": "arxiv:2612.05084",
+   "tier": "out",
+   "why": "Bernstein–Kushnirenko root counts, toric polynomial systems"
+  },
+  {
+   "id": "arxiv:2612.05189",
+   "tier": "out",
+   "why": "Real algebraic geometry, sums of squares"
+  },
+  {
+   "id": "arxiv:2612.05264",
+   "tier": "core",
+   "why": "Conformal-block dimensions on stable pointed curves"
+  },
+  {
+   "id": "arxiv:2612.05298",
+   "tier": "core",
+   "why": "Attractor DT invariants of CY3 quivers"
+  },
+  {
+   "id": "arxiv:2612.05309",
+   "tier": "adjacent",
+   "why": "Chow of hyperkähler families, Franchetta"
+  },
+  {
+   "id": "arxiv:2612.05428",
+   "tier": "out",
+   "why": "Number theory"
+  },
+  {
+   "id": "arxiv:2612.05676",
+   "tier": "out",
+   "why": "Hyperplane arrangements"
+  },
+  {
+   "id": "arxiv:2612.05987",
+   "tier": "out",
+   "why": "Integrable systems; keyword match spurious"
+  },
+  {
+   "id": "arxiv:2612.05994",
+   "tier": "out",
+   "why": "Division algebras"
+  },
+  {
+   "id": "arxiv:2612.06103",
+   "tier": "out",
+   "why": "Complex dynamics"
+  },
+  {
+   "id": "arxiv:2612.06104",
+   "tier": "out",
+   "why": "Birational automorphisms of K3s in Fanos"
+  },
+  {
+   "id": "arxiv:2612.06115",
+   "tier": "core",
+   "why": "Hilbert schemes, b-Hurwitz numbers, Jack positivity"
+  },
+  {
+   "id": "arxiv:2612.06146",
+   "tier": "out",
+   "why": "Inverse problems, applied algebraic geometry"
+  },
+  {
+   "id": "arxiv:2612.06158",
+   "tier": "core",
+   "why": "Jacobian locus in A_g, Gamma_00 conjecture"
+  },
+  {
+   "id": "arxiv:2612.06174",
+   "tier": "out",
+   "why": "Neural networks and singularities"
+  },
+  {
+   "id": "arxiv:2612.06212",
+   "tier": "out",
+   "why": "Differential geometry"
+  },
+  {
+   "id": "arxiv:2612.04754",
+   "tier": "out",
+   "why": "Physics gauge theory, Floer homology"
+  },
+  {
+   "id": "arxiv:2612.06085",
+   "tier": "out",
+   "why": "5d SCFT singularities, physics"
+  },
+  {
+   "id": "arxiv:2612.06200",
+   "tier": "out",
+   "why": "Machine learning"
+  },
+  {
+   "id": "hexagon:2612.00367",
+   "tier": "out",
+   "why": "Hessian map of plane quintics, classical projective"
+  },
+  {
+   "id": "hexagon:2612.00371",
+   "tier": "out",
+   "why": "Music theory groups, graphs"
+  },
+  {
+   "id": "hexagon:2612.00370",
+   "tier": "out",
+   "why": "Proof assistant"
+  },
+  {
+   "id": "hexagon:2612.00368",
+   "tier": "out",
+   "why": "Nodal surfaces, singularities"
+  },
+  {
+   "id": "hexagon:2612.00365",
+   "tier": "out",
+   "why": "Relative Langlands"
+  },
+  {
+   "id": "hexagon:2612.00362",
+   "tier": "out",
+   "why": "Standard conjectures, positive characteristic"
+  },
+  {
+   "id": "hexagon:2612.00361",
+   "tier": "core",
+   "why": "F-conjecture for moduli of curves"
+  },
+  {
+   "id": "hexagon:2612.00360",
+   "tier": "out",
+   "why": "Standard conjectures, motives"
+  },
+  {
+   "id": "hexagon:2612.00359",
+   "tier": "out",
+   "why": "Standard conjectures, Shimura varieties"
+  },
+  {
+   "id": "hexagon:2612.00320",
+   "tier": "out",
+   "why": "Polynomial optimization"
+  },
+  {
+   "id": "hexagon:2612.00304",
+   "tier": "out",
+   "why": "Nash equilibria"
+  },
+  {
+   "id": "hexagon:2612.00294",
+   "tier": "out",
+   "why": "Nash equilibria"
+  },
+  {
+   "id": "hexagon:2612.00291",
+   "tier": "out",
+   "why": "Integral Hodge conjecture, Fermat varieties"
+  },
+  {
+   "id": "hexagon:2612.00283",
+   "tier": "out",
+   "why": "Differential topology"
+  },
+  {
+   "id": "hexagon:2612.00275",
+   "tier": "adjacent",
+   "why": "Gamma_00 conjecture, but withdrawn"
+  },
+  {
+   "id": "hexagon:2612.00268",
+   "tier": "out",
+   "why": "Invariant theory, complexity"
+  },
+  {
+   "id": "hexagon:2612.00262",
+   "tier": "out",
+   "why": "Grothendieck–Teichmüller group"
+  },
+  {
+   "id": "hexagon:2612.00260",
+   "tier": "out",
+   "why": "Grothendieck–Teichmüller group, Galois theory"
+  },
+  {
+   "id": "hexagon:2612.00257",
+   "tier": "out",
+   "why": "Descent for abelian schemes"
+  },
+  {
+   "id": "arxiv:2609.10148",
+   "tier": "out",
+   "why": "Additive combinatorics; author match spurious"
+  },
+  {
+   "id": "arxiv:2611.20013",
+   "tier": "out",
+   "why": "PDE, Toda system"
+  }
+ ],
+ "new_stories": {
+  "schottky-problem-jacobians": {
+   "title": "Schottky problem and characterizations of Jacobians",
+   "summary": "Which principally polarized abelian varieties are Jacobians: the $\\Gamma_{00}$ conjecture, trisecant and Gauss-map characterizations, and the geometry of theta divisors used to detect curves."
+  },
+  "f-conjecture": {
+   "title": "F-conjecture and nef cones of $\\overline{M}_{g,n}$",
+   "summary": "Whether F-nef divisors on $\\overline{M}_{g,n}$ are nef: symmetric and genus-zero reductions, boundary effectivity certificates, and the resulting description of the ample cone of $\\overline{M}_g$."
+  },
+  "b-conjecture-jack-positivity": {
+   "title": "Goulden–Jackson $b$-conjecture and Jack positivity",
+   "summary": "Positivity and integrality of Jack connection coefficients, $b$-deformed Hurwitz numbers and maps on non-orientable surfaces, and their geometric realizations, e.g. via equivariant cohomology of Hilbert schemes of points."
+  },
+  "attractor-dt-quivers": {
+   "title": "Attractor DT invariants of toric CY3 quivers",
+   "summary": "Computing refined attractor (BPS) invariants of quivers with potential from brane tilings of local surfaces and toric CY3s, and testing the Mozgovoy–Pioline vanishing predictions."
+  }
+ },
+ "meta": {
+  "model": "Claude Opus 5.5",
+  "engine": "claude",
+  "seconds": 198,
+  "exit": 0,
+  "warnings": [],
+  "candidates": 44,
+  "collector_errors": [],
+  "job": ".work/jobs/claude-2026-12-04-20261216-181233",
+  "factcheck": {
+   "model": "GPT-6.3 Astra",
+   "seconds": 154,
+   "job": ".work/jobs/check-codex-2026-12-04-20261216-181552",
+   "log": [
+    "arxiv:2612.06158.takeaway: 'An indecomposable ppav of dimension $g\\ge4$ is a Jacobian iff $\\Gamma_{00}$ has positive-dimensional base locus; proofs ' -> 'An indecomposable complex ppav of dimension $g\\ge4$ is a Jacobian iff $\\Gamma_{00}$ has positive-dimensional base locus,'",
+    "arxiv:2612.06158.result: 'For an indecomposable ppav $(A,\\Theta)$ of dimension $g\\ge4$, with $\\Gamma_{00}\\subset H^0(A,2\\Theta)$ the sections vani' -> 'For an indecomposable complex ppav $(A,\\Theta)$ of dimension $g\\ge4$, let $\\Gamma_{00}\\subset H^0(A,2\\Theta)$ consist of'",
+    "arxiv:2612.06158.context: 'The strongest form (base locus supported at $0$ for non-Jacobians, $g\\ge5$) was disproved in [Grushevsky's Coxeter–Todd ' -> 'The strongest form (base locus supported at $0$ for non-Jacobian ippavs, $g\\ge5$) was disproved in [Grushevsky's Coxeter'",
+    "arxiv:2612.06158: problem: Section 1 works over $\\mathbb C$. The rank-two proof covers only $\\dim V_{00}\\ge2$ (Theorem 10). Theorem 1 proves the positive-dimensional case via Schreieder.",
+    "arxiv:2612.06158: problem: Proposition 11 requires a nondegenerate irreducible parameter curve in $\\mathbb P(T_0A)$. Section 5 proves this separately using the techniques of §3.",
+    "arxiv:2612.06158: problem: Section 1, “AI context”, reports Nishimura's agreement to withdraw the postings without confirming completed withdrawal.",
+    "hexagon:2612.00361.takeaway: 'Every $S_n$-invariant F-nef divisor on $\\overline{M}_{0,n}$ is nef for $n\\le74$, hence the F-conjecture for $\\overline{M' -> 'Every $S_n$-invariant F-nef divisor on $\\overline{M}_{0,n}$ is nef for $4\\le n\\le74$, hence the F-conjecture for $\\overl'",
+    "hexagon:2612.00361.method: 'The Fedorchuk–Mellit ascent lemma reduces to attaching maps of strict partitions of length $\\ge9$: 17,022 cases for $45\\' -> 'With $k\\le8$ known, the Fedorchuk–Mellit ascent lemma leaves 17,022 strict partitions of length $k\\ge9$ for $45\\le n\\le7'",
+    "hexagon:2612.00361: problem: Linear programming finds supports. Exact integer checks certify the reconstructed weights and cut identities (§3.2, Appendix A.2). Theorem 1.1 starts at $n=4$.",
+    "hexagon:2612.00361: problem: Section 3.2 certifies rational linear edge weights without asserting cyclic-order averages for all 17,022 cases. Section 4 explicitly uses such averages for Theorem 1.3.",
+    "arxiv:2612.06115.result: 'With $b=t_1+t_2$, $e=-t_1t_2$ and normalized Heisenberg monomials $\\mathsf d_\\lambda$, cup-product coefficients and conn' -> 'With $b=t_1+t_2$, $e=-t_1t_2$ and normalized Heisenberg monomials $\\mathsf d_\\lambda$, cup-product coefficients and conn'",
+    "arxiv:2612.06115.method: 'Nakajima–Grojnowski identifies the equivariant cohomology with a Fock space in which torus-fixed classes are Jack functi' -> 'Nakajima–Grojnowski identifies the direct sum over $n$ of localized equivariant cohomologies with a Fock space in which '",
+    "arxiv:2612.06115: problem: Theorem 4.2 treats disconnected weighted $b$-Hurwitz numbers and includes the factor $(-1)^k$ in the matrix coefficient.",
+    "arxiv:2612.06115: problem: The Fock space is the localized direct sum over $n$ (§0.1). Equation (2.8) rescales the Jack functions and their power-sum variables.",
+    "arxiv:2612.06115: problem: Theorem 3.5 uses the punctual Hilbert scheme, but the connected integrality proof in Theorem 3.9 uses projectivity and factorization on Hilbert schemes of $\\mathbb P^2$.",
+    "arxiv:2612.05298.result: 'Theorem 1.1: for $\\mathrm{Tot}(K_S)$, $S$ a smooth toric del Pezzo, $\\Omega_*(\\mathbf d;y)$ is $1$ at $\\mathbf e_i$, $-y' -> 'For the specified quivers with potential for $\\mathrm{Tot}(K_S)$, $S$ a smooth toric del Pezzo, $\\Omega_*(\\mathbf d;y)$ '",
+    "arxiv:2612.05298.method: 'Perturb the attractor weight so that stable modules vanish on a cut $I$; then an Euler-form bound $q_I(\\mathbf d)\\le1$ r' -> 'On nonconstant rays supported on multiple vertices, stability excludes some supports directly. Otherwise perturbing the '",
+    "arxiv:2612.05298: problem: Theorem 1.1 concerns specified quivers in the unframed integer normalization and excludes degree zero. Theorem 1.2 fixes $\\mathbf H,\\mathbf K$ in the numbering of (17).",
+    "arxiv:2612.05298: problem: Some supports are excluded directly. Otherwise a common cut forces the necessary bound $q_I\\le1$, contradicted for every possible stable factor (§1, Lemma 2.1, §8).",
+    "arxiv:2612.05264.result: 'Theorem 0.1: for dominant weights $(\\lambda,\\mu,\\nu)$, theta tensors $b_n$ indexed by lattice points of a tensor polytop' -> 'Theorem 0.1 gives a tensor-invariant basis $b_n$ indexed by lattice points of a tensor polytope for ordered dominant int'",
+    "arxiv:2612.05264.method: 'The conformal-block algebra is realized as an upper Laurent phenomenon algebra; its charts identify the conformal-block ' -> 'The three-point conformal-block algebra is realized as an upper Laurent phenomenon algebra. For $N\\ge3$ its charts ident'",
+    "arxiv:2612.05264: problem: Theorem 0.1 distinguishes the tensor basis $b_n$ from the level-$\\ell$ sections $z^\\ell b_n$ for ordered dominant integral weights.",
+    "arxiv:2612.05264: problem: Theorem 0.1 asserts necessity at some weights and level for each $N\\ge4$. Corollary 8.8 supplies $(4\\rho,4\\rho,4\\rho;4N-3)$.",
+    "arxiv:2612.05264: problem: Theorem 0.3 uses the half-spin mirror only for $N\\ge3$ and includes monomial factors in the tropicalization. For $N=2$ the mirror is a dual torus."
+   ]
+  }
+ }
+}
