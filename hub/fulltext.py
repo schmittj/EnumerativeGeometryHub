@@ -14,6 +14,7 @@ from __future__ import annotations
 import argparse
 import html
 import json
+import os
 import re
 import subprocess
 import tempfile
@@ -56,21 +57,31 @@ def _arxiv_get(url: str) -> tuple[int, bytes, str]:
 
 
 def pdf_text(data: bytes) -> str:
-    """pdftotext on an untrusted PDF, inside a bubblewrap sandbox without network or home when
-    available (a parser bug must not give access to the account)."""
+    """pdftotext on an untrusted PDF inside bubblewrap: no network, no home, no capabilities, no
+    user namespaces, seccomp filter; output capped while reading. Fails closed without bwrap."""
     import shutil
-    with tempfile.NamedTemporaryFile(suffix=".pdf") as f:
-        f.write(data)
-        f.flush()
-        cmd = ["pdftotext", "-q", "-layout", f.name, "-"]
-        if shutil.which("bwrap"):
-            cmd = ["bwrap", "--unshare-all", "--die-with-parent", "--new-session", "--cap-drop", "ALL",
-                   "--ro-bind", "/usr", "/usr", "--symlink", "usr/bin", "/bin", "--symlink", "usr/lib", "/lib",
-                   "--symlink", "usr/lib64", "/lib64", "--tmpfs", "/tmp", "--proc", "/proc", "--dev", "/dev",
-                   "--ro-bind", f.name, "/tmp/in.pdf", "--clearenv", "--setenv", "PATH", "/usr/bin",
-                   "pdftotext", "-q", "-layout", "/tmp/in.pdf", "-"]
-        r = subprocess.run(cmd, capture_output=True, timeout=180)
-        return r.stdout.decode("utf-8", "replace")[:3_000_000]
+    import sys
+    if not shutil.which("bwrap"):
+        raise RuntimeError("bwrap missing: refusing to parse untrusted PDFs unsandboxed")
+    ops = Path(__file__).resolve().parents[1] / "ops"
+    with tempfile.TemporaryDirectory() as td:
+        pdf, filt = Path(td) / "in.pdf", Path(td) / "seccomp.bpf"
+        pdf.write_bytes(data)
+        subprocess.run([sys.executable, str(ops / "seccomp_filter.py"), str(filt)], check=True)
+        cmd = ["bwrap", "--unshare-all", "--unshare-user", "--disable-userns", "--die-with-parent", "--new-session", "--cap-drop", "ALL",
+               "--ro-bind", "/usr", "/usr", "--symlink", "usr/bin", "/bin", "--symlink", "usr/lib", "/lib",
+               "--symlink", "usr/lib64", "/lib64", "--tmpfs", "/tmp", "--proc", "/proc", "--dev", "/dev",
+               "--ro-bind", str(pdf), "/tmp/in.pdf", "--clearenv", "--setenv", "PATH", "/usr/bin",
+               "--seccomp", "SECCOMP_FD", "pdftotext", "-q", "-layout", "/tmp/in.pdf", "-"]
+        with open(filt, "rb") as fh:
+            cmd[cmd.index("SECCOMP_FD")] = str(fh.fileno())
+            p = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, pass_fds=(fh.fileno(),))
+            try:
+                out = p.stdout.read(3_000_001)
+            finally:
+                p.kill()
+                p.wait(timeout=30)
+        return out[:3_000_000].decode("utf-8", "replace")
 
 
 def html_text(page: str) -> str:

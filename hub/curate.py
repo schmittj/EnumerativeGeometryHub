@@ -15,6 +15,7 @@ import json
 import os
 import shutil
 import subprocess
+import sys
 import time
 from pathlib import Path
 
@@ -32,7 +33,7 @@ PROMPT = "daily.md"
 
 def command(engine: str, job: Path) -> list[str]:
     """The agent command line. With EG_HUB_SANDBOX=1 (production on the server) it runs inside
-    ops/agent-sandbox.sh (bubblewrap: no access to the user's home, keys or the repository)."""
+    ops/agent_sandbox.py (pasta + bubblewrap: no access to the user's home, keys or the repository)."""
     model = ENGINES[engine][0]
     if engine == "claude":
         tools = "Read,Glob,Grep,Write,WebSearch,WebFetch"
@@ -40,13 +41,13 @@ def command(engine: str, job: Path) -> list[str]:
                "--tools", tools, "--allowedTools", tools, "--permission-mode", "acceptEdits"]
     else:
         sandboxed = os.environ.get("EG_HUB_SANDBOX") == "1"
-        # inside ops/agent-sandbox.sh Codex's own sandbox cannot work (no user namespaces); the outer
+        # inside ops/agent_sandbox.py Codex's own sandbox cannot work (no user namespaces); the outer
         # sandbox is the boundary there. Unsandboxed (local development) Codex keeps its own sandbox.
         cmd = ["codex", "exec", "--model", model, "-c", "model_reasoning_effort=high", "-c", 'web_search="live"',
                "-c", 'approval_policy="never"', "--sandbox", "danger-full-access" if sandboxed else "workspace-write",
                "-C", str(job), "--skip-git-repo-check", "-"]
     if os.environ.get("EG_HUB_SANDBOX") == "1":
-        cmd = [str(ROOT / "ops" / "agent-sandbox.sh"), str(job), "--"] + cmd
+        cmd = [sys.executable, str(ROOT / "ops" / "agent_sandbox.py"), str(job), "--"] + cmd
     return cmd
 
 

@@ -36,80 +36,100 @@ _url_cache: dict[str, bool] = {}
 _text_cache: dict[str, str] = {}
 
 
-def _get(url: str, timeout: int = 90) -> bytes:
-    req = urllib.request.Request(url, headers={"User-Agent": "EnumerativeGeometryHub/0.1 (quote check)"})
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return r.read()
-
-
 def fulltext(c: dict) -> str:
-    """Normalized full text of a work, for checking quotes (acknowledgements, AI-use statements):
-    arXiv HTML, else the arXiv PDF through pdftotext; for Hexagon the abstract page."""
-    import subprocess
-    import tempfile
-    import time
+    """Normalized full text of a work for checking quotes (acknowledgements, AI-use statements).
+    Uses the hardened shared fetcher of hub.fulltext (pinned public HTTPS, size caps, sandboxed
+    pdftotext) and its cache; never fetches or converts anything itself."""
     key = c["id"]
     if key in _text_cache:
         return _text_cache[key]
-    from .fulltext import CACHE, safe
+    from .fulltext import CACHE, _one, safe
     cached = CACHE / (safe(key) + ".txt")
-    if cached.exists() and cached.stat().st_size > 2000:
-        _text_cache[key] = _norm(cached.read_text())
-        return _text_cache[key]
-    text = ""
-    try:
-        if c.get("source") == "arXiv":
-            time.sleep(15)  # arXiv crawl-delay
-            try:
-                text = re.sub(r"<[^>]+>", " ", _get(f"https://arxiv.org/html/{c['arxiv_id']}").decode("utf-8", "replace"))
-            except Exception:  # noqa: BLE001
-                text = ""
-            if len(text) < 5000:
-                time.sleep(15)
-                with tempfile.NamedTemporaryFile(suffix=".pdf") as f:
-                    f.write(_get(f"https://arxiv.org/pdf/{c['arxiv_id']}"))
-                    f.flush()
-                    text = subprocess.run(["pdftotext", "-q", f.name, "-"], capture_output=True, text=True,
-                                          timeout=120).stdout
-        elif c.get("source") == "Hexagon":
-            text = re.sub(r"<[^>]+>", " ", _get(c["url"]).decode("utf-8", "replace"))
-    except Exception:  # noqa: BLE001
-        text = ""
+    if not cached.exists():
+        try:
+            CACHE.mkdir(parents=True, exist_ok=True)
+            _one(c)
+        except Exception:  # noqa: BLE001
+            pass
+    text = cached.read_text() if cached.exists() else ""
     _text_cache[key] = _norm(text)
     return _text_cache[key]
+
 
 def words(s: str) -> int:
     return len(re.sub(r"\$[^$]*\$", "X", s or "").split())
 
 
-def _public_https(url: str) -> bool:
+BLOCKED_NETS = ["129.132.0.0/16", "82.130.64.0/18", "192.33.87.0/24", "195.176.96.0/19", "2001:67c:10ec::/48"]  # ETH
+
+
+def _ip_allowed(ip) -> bool:
     import ipaddress
-    import socket
+    if not ip.is_global:
+        return False
+    return not any(ip in ipaddress.ip_network(n) for n in BLOCKED_NETS)
+
+
+def _public_https(url: str) -> bool:
+    """Cheap pre-check (the binding check happens at connection time in _PinnedHTTPSConnection)."""
     import urllib.parse
     u = urllib.parse.urlparse(url)
-    if u.scheme != "https" or not u.hostname:
-        return False
-    try:
-        for info in socket.getaddrinfo(u.hostname, 443):
-            ip = ipaddress.ip_address(info[4][0])
-            if ip.is_private or ip.is_loopback or ip.is_link_local or ip.is_reserved or ip.is_multicast:
-                return False
-    except Exception:  # noqa: BLE001
-        return False
-    return True
+    return u.scheme == "https" and bool(u.hostname) and (u.port in (None, 443))
+
+
+import http.client  # noqa: E402
+import ssl  # noqa: E402
+
+
+class _PinnedHTTPSConnection(http.client.HTTPSConnection):
+    """Resolve once, check every address, connect to the checked address (no DNS rebinding),
+    verify TLS for the original host name. Port 443 only."""
+
+    def connect(self):
+        import ipaddress
+        import socket
+        if self.port != 443:
+            raise OSError(f"port {self.port} not allowed")
+        infos = socket.getaddrinfo(self.host, 443, type=socket.SOCK_STREAM)
+        addrs = [i[4][0] for i in infos]
+        if not addrs or not all(_ip_allowed(ipaddress.ip_address(a)) for a in addrs):
+            raise OSError(f"{self.host}: non-public address refused")
+        err = None
+        for a in addrs:
+            try:
+                sock = socket.create_connection((a, 443), self.timeout)
+                self.sock = self._context.wrap_socket(sock, server_hostname=self.host)
+                return
+            except OSError as e:
+                err = e
+        raise err or OSError("connect failed")
+
+
+class _PinnedHTTPSHandler(urllib.request.HTTPSHandler):
+    def __init__(self):
+        super().__init__(context=ssl.create_default_context())
+
+    def https_open(self, req):
+        return self.do_open(_PinnedHTTPSConnection, req, context=self._context)
 
 
 class _SafeRedirect(urllib.request.HTTPRedirectHandler):
-    """Follow redirects only to public HTTPS hosts (agent-chosen URLs are untrusted)."""
+    """Follow redirects only to HTTPS on port 443 (the address is checked again on connect)."""
+    max_redirections = 5
 
     def redirect_request(self, req, fp, code, msg, headers, newurl):
         if not _public_https(newurl):
-            raise urllib.error.HTTPError(newurl, 403, "redirect to non-public or non-HTTPS target blocked", headers, fp)
+            raise urllib.error.HTTPError(newurl, 403, "redirect to non-HTTPS target blocked", headers, fp)
         return super().redirect_request(req, fp, code, msg, headers, newurl)
 
 
 def safe_opener():
-    return urllib.request.build_opener(_SafeRedirect)
+    """An opener with HTTPS only: no http/file/ftp/data handlers, no proxies from the environment."""
+    od = urllib.request.OpenerDirector()
+    for h in (_PinnedHTTPSHandler(), _SafeRedirect(), urllib.request.HTTPErrorProcessor(),
+              urllib.request.HTTPDefaultErrorHandler(), urllib.request.UnknownHandler()):
+        od.add_handler(h)
+    return od
 
 
 def url_ok(url: str) -> bool:
@@ -133,7 +153,7 @@ def url_ok(url: str) -> bool:
 
 
 def _slug(s) -> str:
-    return re.sub(r"[^a-z0-9-]+", "-", (s or "").lower()).strip("-")
+    return re.sub(r"[^a-z0-9-]+", "-", str(s or "").lower()).strip("-")[:80]
 
 
 def _norm(s: str) -> str:
@@ -179,10 +199,12 @@ def validate(issue: dict, cands: dict, stories: dict, check_urls: bool = True) -
     w: list[str] = []
 
     def limit(field: str, text: str, where: str) -> str:
-        text = normalize_ws(text)
+        text = normalize_ws(str(text or ""))[: LIMITS[field] * 40]          # hard character cap
         n = words(text)
         if n > LIMITS[field]:
             w.append(f"{where}.{field}: {n} words > {LIMITS[field]}")
+        if n > LIMITS[field] * 1.5:                                          # hard word cap
+            text = " ".join(text.split()[: int(LIMITS[field] * 1.5)]) + " …"
         for m in HYPE.finditer(text):
             w.append(f"{where}.{field}: hype word '{m.group(0)}'")
         for m in INTERNAL.finditer(text):
@@ -217,8 +239,9 @@ def validate(issue: dict, cands: dict, stories: dict, check_urls: bool = True) -
             if slug and slug not in stories and slug not in new_stories:
                 if not ns.get("title"):
                     w.append(f"{cid}: new story '{slug}' without title")
-                new_stories[slug] = {"title": normalize_ws(ns.get("title") or g.get("title") or slug),
-                                     "summary": normalize_ws(ns.get("summary", ""))}
+                if len(new_stories) < 20:
+                    new_stories[slug] = {"title": normalize_ws(str(ns.get("title") or g.get("title") or slug))[:120],
+                                         "summary": normalize_ws(str(ns.get("summary", "")))[:600]}
             ni = {k: c.get(k) for k in ("id", "source", "url", "title", "authors", "date", "categories",
                                           "comments", "journal_ref")}
             if slug:
@@ -246,7 +269,9 @@ def validate(issue: dict, cands: dict, stories: dict, check_urls: bool = True) -
             ni["conditional_on"] = [normalize_ws(str(x))[:300] for x in (it.get("conditional_on") or [])[:6] if x]
             ni["source_basis"] = "fulltext" if it.get("source_basis") == "fulltext" else "abstract"
             rels = []
-            for r in it.get("relations") or []:
+            for r in (it.get("relations") or [])[:5]:
+                if not isinstance(r, dict):
+                    continue
                 t, tgt = r.get("type"), r.get("target", "")
                 if t not in RELATIONS:
                     w.append(f"{cid}: bad relation type {t!r}")
@@ -265,7 +290,9 @@ def validate(issue: dict, cands: dict, stories: dict, check_urls: bool = True) -
             if rels:
                 ni["relations"] = rels
             links = []
-            for l in it.get("extra_links") or []:
+            for l in (it.get("extra_links") or [])[:3]:
+                if not isinstance(l, dict) or not str(l.get("url", "")).startswith("https://"):
+                    continue
                 if check_urls and not url_ok(l.get("url", "")):
                     w.append(f"ERROR {cid}: link does not resolve, dropped: {l.get('url')}")
                     continue

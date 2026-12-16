@@ -52,7 +52,7 @@ def run(date: str, engine: str, days: int, tree) -> None:
     if code != 0 or out is None:
         raise SystemExit(f"discover {engine} {date}: failed (exit {code}); see {job}/agent.log")
     added, rejected = [], []
-    for it in out.get("items", [])[:15]:
+    for it in [x for x in (out.get("items") or []) if isinstance(x, dict)][:15]:
         url = (it.get("url") or "").strip()
         if not url or url in known or not url_ok(url):
             rejected.append(url)
@@ -73,8 +73,10 @@ def run(date: str, engine: str, days: int, tree) -> None:
     log = ROOT / "data" / "discovery" / "sources.jsonl"
     log.parent.mkdir(parents=True, exist_ok=True)
     with open(log, "a") as fh:
-        for s in out.get("source_suggestions", []):
-            fh.write(json.dumps({"date": date, "engine": engine, **s}, ensure_ascii=False) + "\n")
+        for s in (out.get("source_suggestions") or [])[:10]:
+            if isinstance(s, dict):
+                rec = {k: normalize_ws(str(s.get(k, "")))[:300] for k in ("source", "why", "how")}
+                fh.write(json.dumps({"date": date, "engine": engine, **rec}, ensure_ascii=False) + "\n")
     print(f"discover {engine} {date}: {len(added)} added, {len(rejected)} rejected, "
           f"{len(out.get('source_suggestions', []))} source suggestions, {round(time.time() - t0)}s")
 

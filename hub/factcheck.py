@@ -45,22 +45,26 @@ def apply(issue: dict, checks: dict) -> list[str]:
                 it["fact_check"] = "missing"
                 log.append(f"{it['id']}: not checked")
                 continue
-            it["fact_check"] = c.get("status", "ok")
+            st_ = c.get("status", "ok")
+            it["fact_check"] = st_ if st_ in ("ok", "fixed", "could-not-check") else "unknown"
+            if not isinstance(c.get("fixes"), dict):
+                c["fixes"] = {}
             for f, new in (c.get("fixes") or {}).items():
                 if f in FIELDS:
-                    new = normalize_ws(new)
+                    new = normalize_ws(str(new))[: LIMITS[f] * 40]
                     if not new or words(new) > LIMITS[f] + 5 or HYPE.search(new):
                         log.append(f"{it['id']}.{f}: fix rejected (empty, too long or hype)")
                         continue
                     log.append(f"{it['id']}.{f}: '{it.get(f, '')[:120]}' -> '{new[:120]}'")
                     it[f] = new
                 elif f == "conditional_on" and isinstance(new, list):
+                    new = [normalize_ws(str(x))[:300] for x in new[:6] if x]
                     log.append(f"{it['id']}.conditional_on: {it.get('conditional_on')} -> {new}")
-                    it["conditional_on"] = [normalize_ws(x) for x in new if x]
+                    it["conditional_on"] = new
                 elif f == "kind" and new in ("theorem", "computation", "conjecture", "survey", "exposition",
                                              "formalization", "software"):
                     it["kind"] = new
-            for p in c.get("problems") or []:
+            for p in (c.get("problems") if isinstance(c.get("problems"), list) else [])[:10]:
                 log.append(f"{it['id']}: problem: {normalize_ws(p)[:300]}")
     return log
 
