@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% block main %}
-<h1>Topics</h1>
-<p class="muted">Lines of research followed over time, most recently active first. Each page lists the items on one topic.</p>
+<h1>Stories</h1>
+<p class="muted">Lines of research followed over time, most recently active first. Each story page lists its items, newest first.</p>
 <ul class="stories">
 {% for s in stories %}
 <li><a href="{{ root }}stories/{{ s.slug }}/">{{ s.title|inline }}</a> <span class="count">{{ s['items']|length }}</span> <span class="muted small">· {{ s.updated }}</span>

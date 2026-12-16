@@ -175,7 +175,7 @@ def build(tree: Path, out: Path, variant: str | None = None, root_prefix: str = 
         sl.append({"slug": slug, **s})
         page(f"stories/{slug}/index.html", "story.html", 2, nav="stories", page_title=s["title"], story=s)
     sl.sort(key=lambda s: (s.get("updated", ""), len(s["items"])), reverse=True)
-    page("stories/index.html", "stories.html", 1, nav="stories", page_title="Topics", stories=sl)
+    page("stories/index.html", "stories.html", 1, nav="stories", page_title="Stories", stories=sl)
     weeks = []
     for w in weeklies:
         w = dict(w)

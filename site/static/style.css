@@ -1,5 +1,5 @@
-:root{--fg:#1d1d1f;--muted:#6b6b70;--line:#e4e4e8;--bg:#fff;--accent:#2f5d8a;--accent-bg:#eef3f8;--ai:#7a4b00;--ai-bg:#fbefd9;--cond:#5a3d8a;--cond-bg:#efe9f8}
-@media (prefers-color-scheme:dark){:root{--fg:#e6e6e8;--muted:#9a9aa2;--line:#33343a;--bg:#16171a;--accent:#8db7e0;--accent-bg:#1f2833;--ai:#f2c27a;--ai-bg:#3a2d17;--cond:#c6b2ee;--cond-bg:#2c2440}}
+:root{--fg:#1d1d1f;--muted:#6b6b70;--line:#e3e6ea;--bg:#fff;--accent:#1f5f86;--accent-bg:#eaf3f3;--topic:#1d6b72;--card:#f8fafb;--card-line:#dfe8ea;--ai:#7a4b00;--ai-bg:#fbefd9;--cond:#5a3d8a;--cond-bg:#efe9f8}
+@media (prefers-color-scheme:dark){:root{--fg:#e6e6e8;--muted:#9a9aa2;--line:#33343a;--bg:#16171a;--accent:#8db7e0;--accent-bg:#1b2b2d;--topic:#7cc3c8;--card:#1c1f22;--card-line:#2c3438;--ai:#f2c27a;--ai-bg:#3a2d17;--cond:#c6b2ee;--cond-bg:#2c2440}}
 *{box-sizing:border-box}
 html{font-size:17px}
 body{margin:0;background:var(--bg);color:var(--fg);font-family:Charter,"Bitstream Charter","Sitka Text",Cambria,Georgia,serif;line-height:1.5}
@@ -62,3 +62,24 @@ footer a{color:var(--muted)}
 .pill.wd{background:#f6dede;color:#8a1f1f}
 h2 .katex,summary .katex{text-transform:none}
 .wsec h2{text-transform:none;letter-spacing:0;font-size:1.05rem;color:var(--fg);font-family:inherit}
+
+/* topic boxes and colour */
+section.group{background:var(--card);border:1px solid var(--card-line);border-left:4px solid var(--topic);border-radius:8px;padding:.15rem 1rem .35rem;margin:1.1rem 0}
+section.group h2{color:var(--topic);margin:.75rem 0 .2rem}
+section.group h2 a{color:var(--topic)}
+section.group .conn{margin-bottom:.4rem}
+section.group .item{border-bottom:1px solid var(--card-line)}
+section.group .item:last-child{border-bottom:none}
+.brand{color:var(--topic)}
+.brand::before{content:"";display:inline-block;width:.6rem;height:.6rem;border-radius:2px;background:var(--topic);margin-right:.45rem;vertical-align:.05rem}
+.banner a{background:var(--accent-bg);border:1px solid var(--card-line)}
+.banner b{color:var(--topic)}
+nav a[aria-current]{color:var(--topic);box-shadow:inset 0 -2px 0 var(--topic)}
+.dayhead h1{color:var(--fg)}
+details.fold summary{color:var(--topic)}
+.count{background:var(--accent-bg);color:var(--topic)}
+ul.stories li a,ul.archive li a{font-weight:600}
+.wsec{border-top:1px solid var(--card-line);padding-top:.4rem}
+.wsec h2{color:var(--topic)}
+ol.timeline li::marker{color:var(--topic)}
+.state{background:var(--card);border-left:4px solid var(--topic);padding:.5rem .8rem;border-radius:6px}
