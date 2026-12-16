@@ -35,7 +35,10 @@ def story_items(tree: Path) -> dict[str, list[dict]]:
         d = read_json(p)
         for g in d["groups"]:
             for it in g["items"]:
-                out.setdefault(g["story"], []).append(
+                slug = it.get("story") or g.get("story")
+                if not slug:
+                    continue
+                out.setdefault(slug, []).append(
                     {"date": d["date"], "id": it["id"], "title": it["title"], "url": it["url"],
                      "takeaway": it["takeaway"], "authorship": it["authorship"]})
     return out

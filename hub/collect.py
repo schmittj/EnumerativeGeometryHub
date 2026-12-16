@@ -206,7 +206,8 @@ def hexagon(since: str, until: str, scope: dict) -> list[dict]:
                 "comments": normalize_ws(w.get("comments") or ""),
                 "date": pub, "version": v,
                 "hexagon": {k: w.get(k) for k in ("authorshipMode", "humanUnderstanding", "sponsorName",
-                                                   "pageCount", "arxivId", "doi", "mscCodes", "tags")}
+                                                   "pageCount", "arxivId", "doi", "mscCodes", "tags", "status",
+                                                   "withdrawnAt", "withdrawalNote", "formalizations", "provenance")}
                            | {"tools": [f"{t.get('provider')} {t.get('name')} {t.get('version') or ''}".strip()
                                         for t in w.get("tools") or []]},
             })

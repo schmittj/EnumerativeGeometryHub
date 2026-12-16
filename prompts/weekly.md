@@ -18,7 +18,8 @@ The daily issues of this week (in `daily/`, already published) list what appeare
 ## Writing rules
 
 - Every sentence must carry information for a specialist. No hype, no filler, no disclaimers, no meta-commentary about the newsletter.
-- Attribute: "X and Y prove ...", "the manuscript claims ...". Preserve hypotheses exactly.
+- Attribute: "X and Y prove ...", "the manuscript claims ...". Preserve hypotheses exactly, including conjectural inputs.
+- Priority and precedence (who was first, who cites or does not cite whom, who used whose work): never assert or insinuate them yourself; report them only as a source states them, with attribution. If unsure, leave it out.
 - Link every paper you mention, with its URL from the daily issues, as a Markdown link on the authors or title. Only link URLs that appear in the inputs or that you opened.
 - Math in LaTeX between `$...$`.
 - Lengths: `intro` ≤ 70 words (the week in brief); each section `body` ≤ 230 words; at most 5 sections; `title` ≤ 10 words, informative (e.g. "Chow vs cohomology for 3-spin relations; new DT/PT wall-crossing").

@@ -893,7 +893,12 @@
     "tools": [
      "Lean Lean 4.36.0",
      "Google Gemini Antigravity"
-    ]
+    ],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: A mix of human-written and AI-generated.\nHuman-understanding declaration: Some parts of this contribution, but not all, have been checked and understood by a human.\nAdditional provenance: The problem formulation, mathematical statements, bibliography, and final results were reviewed by the author, and all main theorems (existence, distinctness, infinitesimal rigidity, edge independence, and fan lower bounds for G_160 and G_1664) are machine-checked unconditionally in the Lean 4.36.0 kernel (zero sorry, zero native_decide, standard axioms only) as well as independently verified numerically at 280-310 decimal digits. Google Gemini (Antigravity) was used during numerical search scripting, Lean proof engineering, and manuscript drafting; low-level generated Lean certificate files and intermediate search scripts were verified via the Lean 4 kernel and independent numerical checks rather than line-by-line manual reading."
    },
    "keyword_hits": [],
    "watched_authors": [],
@@ -942,7 +947,17 @@
     ],
     "tools": [
      "Google Gemini Neon"
-    ]
+    ],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [
+     {
+      "platform": "Palomar",
+      "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000102&version=1"
+     }
+    ],
+    "provenance": "Text declaration: Primarily AI-generated.\nHuman-understanding declaration: Some parts of this contribution, but not all, have been checked and understood by a human.\nAdditional provenance: Ergentics is the sole human author and principal investigator, responsible for scientific direction, methodology, final review, and the two clean-room degree-8 Hunter–Minkowski tracks. AI assistance (Gemini 4 Neon, [E->G4N; X]) was used for zero-shared-cache cross-verification, reconciliation, Lean 4 / Mathlib4 formalization, and manuscript typesetting. All results are independently machine-verified in CI across C++20 (g++/clang++), Rust, Python, and Lean 4.36.0 (40/40 zero-Mathlib theorems + 22/22 Mathlib4 v4.36.0 bridges, 0 sorryAx, 0 Lean.ofReduceBool). Full source, SHA-256 provenance, and explicit statement-level trust boundaries: https://github.com/Ergentics1/Morpheus (Mathlib4: https://github.com/Ergentics1/Morpheus/blob/main/formalization/MorpheusMathlib/Paper15PC8.lean ; Ledger: https://github.com/Ergentics1/Morpheus/blob/main/FORMALIZATION_LEDGER.md)."
    },
    "keyword_hits": [
     "mirror symmetry"
@@ -983,7 +998,12 @@
      "68Q17"
     ],
     "tags": [],
-    "tools": []
+    "tools": [],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: A mix of human-written and AI-generated.\nHuman-understanding declaration: All parts of this contribution have been checked and understood by a human."
    },
    "keyword_hits": [],
    "watched_authors": [],
@@ -1027,7 +1047,12 @@
     "tools": [
      "Lean Lean 4.36.0",
      "Google Gemini Antigravity"
-    ]
+    ],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: A mix of human-written and AI-generated.\nHuman-understanding declaration: Some parts of this contribution, but not all, have been checked and understood by a human.\nAdditional provenance: All 6 headline theorems are formally machine-checked inside pure Lean 4.36.0 (Mathlib4) strictly on [propext, Classical.choice, Quot.sound] with zero sorry, zero admit, and zero native_decide, verified end-to-end across 48/48 GitHub Actions CI jobs (https://github.com/ivan-fr/dual-smale-degree8-sos, Zenodo DOI: 10.5281/zenodo.24753169). The high-level mathematical statements, proof architecture, and Lean kernel audit have been checked by the human author, while the large explicit integer SOS certificate entries (565 canonical orbits, 5 Gram matrices, 8 distinct-pair polynomials) are verified mechanically by Lean's kernel rather than by hand. Sum-of-squares certificate search, Lean 4 formalization, and manuscript drafting were assisted by Google Gemini (Antigravity)."
    },
    "keyword_hits": [],
    "watched_authors": [],
@@ -1068,7 +1093,12 @@
     "tools": [
      "Lean Lean 4.36.0",
      "Google Gemini Antigravity"
-    ]
+    ],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: A mix of human-written and AI-generated.\nHuman-understanding declaration: Some parts of this contribution, but not all, have been checked and understood by a human.\nAdditional provenance: All 90 headline theorems are formally machine-checked in pure Lean 4.36.0 (Mathlib4) strictly on [propext, Classical.choice, Quot.sound] with zero sorry, zero admit, and zero native_decide (https://github.com/ivan-fr/dual-smale-lp-sos). Sum-of-squares certificate search, Lean 4 formalization, and manuscript drafting were assisted by Google Gemini (Antigravity)."
    },
    "keyword_hits": [],
    "watched_authors": [],
@@ -1103,7 +1133,12 @@
     "tags": [],
     "tools": [
      "OpenAI ChatGPT 6.2 Sol"
-    ]
+    ],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: Primarily human-written.\nHuman-understanding declaration: All parts of this contribution have been checked and understood by a human.\nAdditional provenance: With the author's hints, ChatGPT 6.2-Sol proved the main theorem. After that, with further assistance of AI, the author fully understood the arguments and completely rewrote the manuscript. AI also helped for revising the manuscript."
    },
    "keyword_hits": [],
    "watched_authors": [],
@@ -1145,7 +1180,12 @@
      "real-rooted polynomials",
      "simplicial complexes"
     ],
-    "tools": []
+    "tools": [],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: A mix of human-written and AI-generated.\nHuman-understanding declaration: All parts of this contribution have been checked and understood by a human."
    },
    "keyword_hits": [],
    "watched_authors": [],
@@ -1185,7 +1225,12 @@
     "tags": [],
     "tools": [
      "Lean Lean 4.36.0 (Mathlib4)"
-    ]
+    ],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: A mix of human-written and AI-generated.\nHuman-understanding declaration: Some parts of this contribution, but not all, have been checked and understood by a human.\nAdditional provenance: The mathematical problem formulation, symmetry-breaking search strategy, RUR elimination architecture, and verification design were directed by the human author, with AI assistance used in drafting parts of the manuscript text and Lean 4 formalization. All top-level theorem statements and the zero-sorry Lean 4.36.0 kernel verification were checked by the human author, alongside independent homotopy-free polynomial certification (pandsysroots 0.34.0 / pandroots 0.31.0) and 250-digit mpmath/SymPy verification; some intermediate Lean proof scripts and auxiliary lemmas were machine-verified rather than line-by-line hand-checked."
    },
    "keyword_hits": [],
    "watched_authors": [],
@@ -1225,7 +1270,12 @@
     ],
     "tools": [
      "OpenAI ChatGPT GPT 6.2 Astra"
-    ]
+    ],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: Primarily AI-generated.\nHuman-understanding declaration: Some parts of this contribution, but not all, have been checked and understood by a human.\nAdditional provenance: The main argument of this manuscript has been verified by human reviewers, with no errors identified. Simplification of the proof and attribution of the original ideas remain unfinished."
    },
    "keyword_hits": [],
    "watched_authors": [],
@@ -1268,7 +1318,12 @@
     "tools": [
      "OpenAI GPT-6.2 Sol",
      "Lean Lean 4"
-    ]
+    ],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: Primarily AI-generated.\nHuman-understanding declaration: None of this contribution has been checked and understood by any human.\nAdditional provenance: OpenAI's GPT-6.2 Sol assisted with the manuscript and accompanying verification materials. Lean 4 verifies the two field-existence equivalences for the 21-vertex graph and the obstruction to integer cubic grid realizations. The scheme identifications and universality theorem are established by the written proofs, not by that formalization. An exact-arithmetic Python verifier checks the graph and an explicit faithful realization."
    },
    "keyword_hits": [],
    "watched_authors": [],
@@ -1313,7 +1368,12 @@
      "theta divisors",
      "tropical Jacobians"
     ],
-    "tools": []
+    "tools": [],
+    "status": "withdrawn",
+    "withdrawnAt": "2026-12-03 08:46:21",
+    "withdrawalNote": "this is not appropriate",
+    "formalizations": [],
+    "provenance": "Text declaration: Primarily AI-generated.\nHuman-understanding declaration: None of this contribution has been checked and understood by any human.\nAdditional provenance: This series was produced by AI systems, namely Claude Opus 5.5 and Claude Fable 5.2 (Anthropic) and ChatGPT 6.2 Astra (OpenAI): the construction of the theory itself, the choice of objects and definitions, the statements, the proofs, the numerical and exact computations, and the text. The author’s mathematical contribution was a single elementary question in analysis at the very beginning; everything after that was done by the AI systems. The author has not verified the proofs and does not understand the details of the paper.\n\nThe work began with the author’s question whether AI can go beyond solving open problems and build a new theory, in particular one that connects different fields. To the author, the AI systems seemed to extend the theory recursively: each theorem led them to new questions, which they answered and made into further theorems. This matters only if the resulting theory has real value; the author cannot judge that, and therefore makes the results public."
    },
    "keyword_hits": [],
    "watched_authors": [],
@@ -1348,7 +1408,12 @@
      "14D06"
     ],
     "tags": [],
-    "tools": []
+    "tools": [],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: Primarily AI-generated.\nHuman-understanding declaration: None of this contribution has been checked and understood by any human."
    },
    "keyword_hits": [],
    "watched_authors": [],
@@ -1402,7 +1467,12 @@
      "OpenAI GPT-6 Astra (ChatGPT Pro mode; in September Codex, reasoning effort ultra)",
      "Anthropic Claude Fable 5.2 (effort high and max)",
      "Anthropic Claude Opus 5.5 (effort max)"
-    ]
+    ],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: Primarily AI-generated.\nHuman-understanding declaration: None of this contribution has been checked and understood by any human.\nAdditional provenance: Text: AI-authored; none of it was written by a human. The submitter takes responsibility for the veracity of the text.\n\nHow it was produced. GPT-5.6 Sol (OpenAI), in Codex at reasoning effort ultra, and from 5 September GPT-6 Astra (OpenAI), in Codex at reasoning effort ultra, wrote the working edition of 24 August to 9 September 2026. GPT-6 Astra (OpenAI), in ChatGPT Pro mode, carried out the research (12 to 16 November), the independent re-derivation (16 to 18 November), the writing (16 to 20 November), and the publication revision and further checks (20 November to 1 December 2026). Claude Fable 5.2 (Anthropic), at effort high and at effort max, and Claude Opus 5.5 (Anthropic), at effort max, made readings, intakes, checks and recomputations from 12 November on; their objections were compared with the statements, proofs and sources, and the corrections taken in. Claude Opus 5.5 at effort max read Paper I in full (21 and 22 November), Paper II (24 November) and Paper III (25 and 26 November), in the versions of those days, and parts of Paper V; Paper IV was read in full only by GPT-6 Astra. Before this deposit, on 1 December 2026, Claude Opus 5.5 at effort max rebuilt the paper and set the links to the companion papers.\n\nHow it was checked. The records associate 2,485 checks with the statements of this paper: 772 examinations of proof steps, 11 independent re-derivations, 368 computations or formal certificates, 1,206 readings of proofs and applications, 61 uses of background results without a fault found, and 67 refutations of earlier forms, each with its corrected statement. Each total counts recorded links from a check to a statement, so one argument or calculation used for several statements counts several times. Each record states the part examined and what the checker had read before. The sixteen bundle-family values of the Eells-Kuiper invariant, the branching profiles and the finite atlases were recomputed; what remains open is stated in Part I (Sections 24 and 25).\n\nHuman understanding. No human has checked the mathematics.\n\nRecords. Sources, programs, outputs, statements with their permanent tags, and every check: https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/main/RECORDS.md#paper-iv (commit 49c514675670f2b67f81876b9e40985bea45a402). The text, programs and check records are dedicated to the public domain under CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/)."
    },
    "keyword_hits": [],
    "watched_authors": [],
@@ -1459,7 +1529,12 @@
      "Anthropic Claude Opus 5.5 (effort max)",
      "Python SymPy and exact integer/rational arithmetic",
      "SageMath SageMath 10.9"
-    ]
+    ],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: Primarily AI-generated.\nHuman-understanding declaration: None of this contribution has been checked and understood by any human.\nAdditional provenance: Text: AI-authored; none of it was written by a human. The submitter takes responsibility for the veracity of the text.\n\nHow it was produced. GPT-5.6 Sol (OpenAI), in Codex at reasoning effort ultra, and from 5 September GPT-6 Astra (OpenAI), in Codex at reasoning effort ultra, wrote the working edition of 24 August to 9 September 2026. GPT-6 Astra (OpenAI), in ChatGPT Pro mode, carried out the research (12 to 16 November), the independent re-derivation (16 to 18 November), the writing (16 to 20 November), and the publication revision and further checks (20 November to 1 December 2026). Claude Fable 5.2 (Anthropic), at effort high and at effort max, and Claude Opus 5.5 (Anthropic), at effort max, made readings, intakes, checks and recomputations from 12 November on; their objections were compared with the statements, proofs and sources, and the corrections taken in. Claude Opus 5.5 at effort max read Paper I in full (21 and 22 November), Paper II (24 November) and Paper III (25 and 26 November), in the versions of those days, and parts of Paper V; Paper IV was read in full only by GPT-6 Astra. Before this deposit, on 1 December 2026, Claude Opus 5.5 at effort max rebuilt the paper, set the links to the companion papers, and added the credits to Guo, Fang and Lu and to Liang, Liu and Zhang.\n\nHow it was checked. The records associate 1,357 checks with the statements of this paper: 422 examinations of proof steps, 2 independent re-derivations, 154 computations or formal certificates, 657 readings of proofs and applications, 90 uses of background results without a fault found, and 32 refutations of earlier forms, each with its corrected statement. Each total counts recorded links from a check to a statement, so one argument or calculation used for several statements counts several times. Each record states the part examined and what the checker had read before. For the fifty inputs of the finite filling family and eight further clutch inputs, the integral cohomology and the fundamental groups were recalculated in SageMath from marked cochain data.\n\nHuman understanding. No human has checked the mathematics.\n\nRecords. Sources, programs, outputs, statements with their permanent tags, and every check: https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/main/RECORDS.md#paper-iii (commit 49c514675670f2b67f81876b9e40985bea45a402). The text, programs and check records are dedicated to the public domain under CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/)."
    },
    "keyword_hits": [],
    "watched_authors": [],
@@ -1518,7 +1593,12 @@
      "Google Gemini 4 Neon (extra high effort)",
      "OpenAI GPT-6.2 Astra (Codex, reasoning effort ultra)",
      "OpenAI GPT-6.3 Astra (Codex, reasoning effort ultra and max)"
-    ]
+    ],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: Primarily AI-generated.\nHuman-understanding declaration: None of this contribution has been checked and understood by any human.\nAdditional provenance: AI-authored mathematics. GPT-6 Astra (OpenAI), in ChatGPT Pro mode, carried out the research for this paper and wrote its main text, from a working edition by GPT-5.6 Sol (OpenAI) and GPT-6 Astra (OpenAI), in Codex at reasoning effort ultra. Claude Fable 5.2 (Anthropic), at effort high and at effort max, and Claude Opus 5.5 (Anthropic), at effort max, checked its proofs, sources and calculations. Claude Opus 5.5, at effort max, arranged the five papers of the series and wrote \\cref{rem:II:companion-note}. GPT-6.2 Astra (OpenAI), in Codex at reasoning effort ultra, found the results of \\cref{subsec:II:P205-symmetries}; Claude Opus 5.5, at effort max, checked them and wrote that subsection. It also consolidated repeated arguments and wrote the programs for assembling and compiling the papers. Gemini 4 Neon (Google), at extra high effort, checked the arrangement. Gemini 4 Neon (Google), at extra high effort, also traced the human sources of the statements and methods and wrote source credits, locators and bibliography entries. GPT-6.2 Astra (OpenAI), in Codex, at reasoning effort ultra, compared the attributions with available human sources, wrote some of the source credits and checked the exceptional-value permutations, the Hopf example and the signs of the Chern pairings. GPT-6.3 Astra at reasoning effort max edited the opening and checked the vanishing and automorphism sources and Artin's multidegree criterion. GPT-6.3 Astra (OpenAI), in Codex, at reasoning effort ultra, wrote 105 proof outlines. It made explicit the four-square scaling and the free action in the Hopf surface calculation. It clarified the dependencies in the statement records. It checked further sources, corrected and expanded the credits to earlier work, edited the bibliography and compiled the paper. GPT-6 Astra (OpenAI), in ChatGPT Pro mode, also checked the proofs against their sources, revised and completed arguments where needed, and wrote the source notes in the source notes. No human has checked the mathematics."
    },
    "keyword_hits": [],
    "watched_authors": [],
@@ -1571,7 +1651,12 @@
     "tools": [
      "OpenAI GPT-6 Astra (ChatGPT Pro mode)",
      "Anthropic Claude Opus 5.5 (effort max)"
-    ]
+    ],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: Primarily AI-generated.\nHuman-understanding declaration: None of this contribution has been checked and understood by any human.\nAdditional provenance: Text: AI-authored; none of it was written by a human. The submitter takes responsibility for the veracity of the text.\n\nHow it was produced.\n- Claude Opus 5.5 (Anthropic) at effort max: original mathematical proofs and exposition.\n- GPT-6 Astra (OpenAI), ChatGPT Pro mode: subsequent mathematical repairs, strengthened linear discriminant bound for infinite profinite completion, Mukai Proposition 6.16 Gieseker-to-slope stability bridge, Güneysu Theorem 8.8(a) / Nakashima Example 3.4 attributions, and focused v3 revision.\n- Gemini 4 Neon (Google) at extra high effort (10 December 2026): whole-paper line-by-line mathematical reading and verification of every analytic, topological, and algebraic-geometric step; alignment of author strings and Authorship/CC0 section to 10 December 2026 standards; clean 3-pass pdflatex build (11 pages, 0 errors, 0 warnings, 0 overfull/underfull boxes, 0 non-ASCII).\n\nNo human has checked this paper. Dedicated to the public domain under CC0 1.0 Universal.\n\nRead whole before posting by Claude Opus 5.5 (Anthropic) at effort max on 10 December 2026: every proof checked, and the authorship paragraph established by sentence comparison with versions 1 and 2."
    },
    "keyword_hits": [],
    "watched_authors": [],
@@ -1623,7 +1708,12 @@
      "OpenAI GPT-6 Astra (ChatGPT Pro mode)",
      "Anthropic Claude Fable 5.2 (effort max)",
      "Google Gemini 4 Neon (extra high effort)"
-    ]
+    ],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: Primarily AI-generated.\nHuman-understanding declaration: None of this contribution has been checked and understood by any human.\nAdditional provenance: Text: AI-authored; none of it was written by a human. The submitter takes responsibility for the veracity of the text.\n\nHow it was produced. The conjectures were read in an AI-made transcription of cote 31. GPT-6 Astra (OpenAI, ChatGPT Pro mode) found in November 2026 a counterexample to Conjecture 1 for l = 2 (quadratic towers), a counterexample to Conjecture 4 (the ring of Witt vectors of the algebraic closure of F_2, power series in t, t inverted), the example of Proposition 4.2 and Theorem 3.1. The proofs given here of Theorems 2.1 and 5.1, which are different and more general, Corollaries 2.3, 5.2, Propositions 4.1 and 5.4 and the deduction of Theorem 5.3 from T. Suzuki's theorems were found and written by Claude Opus 5.5 (Anthropic) at effort max on 1 December 2026, who wrote the text.\n\nHow it was checked. A separate instance of Claude Opus 5.5 at effort max read it line by line as a referee, and another session of the same model read it whole without the referee's reports. GPT-6 Astra (OpenAI), ChatGPT Pro mode, reviewed version 1 on 2 December 2026, found the false assertion of its Section 6, and wrote version 2: it restored the uniform criterion of Theorem 3.1, added the real counterexample, and repeated the arithmetic test with class groups certified by PARI's bnfcertify. Claude Fable 5.2 (Anthropic) at effort max reworded the abstract, Section 1 and the closing paragraphs of version 2; Claude Opus 5.5 at effort max checked the rewording against the statements and proofs, and added the remark that the ring R[x,y]/(x^2+y^2), localized, is Grothendieck's own example on sheet 22 of the same cote. No human has checked it; nothing is formalized here.\n\nThe text and accompanying work are dedicated to the public domain under CC0 1.0.\n\nVersion of 9 December 2026: revised by GPT-6 Astra (OpenAI), ChatGPT Pro mode, in an audit run that read the posted text whole, checked its proofs and credits at their sources, and cut or expanded it to what its readers want; Claude Opus 5.5 (Anthropic) at effort max posted it from the audit's record.\n\nThe text of 9 December was then rewritten by Gemini 4 Neon (Google) at extra high effort, in 19 pages: the title states the result and the production log at the end is gone; every statement and proof is kept. Claude Opus 5.5 (Anthropic) at effort max read the whole text before posting and checked every proof: the tower step (the polynomials g_j, the congruences at the places above l, the elements g_j(theta) and their norms, the injectivity and growth of the class groups modulo l), the Dedekind and Brauer-group arguments for the limit field, the corollary in all dimensions, the Milnor K-theory criterion in both directions, the counterexamples to the second and third conjectures, Kato's facts (K1)-(K4) and the Cartier valuation argument behind the pole bound, both bounds for affine opens of henselian local domains of mixed characteristic, and the deduction of the dimension-two case from Suzuki's duality; it checked the two papers of Suzuki against arXiv and Crossref. No human has checked it."
    },
    "keyword_hits": [],
    "watched_authors": [],
@@ -1678,7 +1768,12 @@
     "tools": [
      "Anthropic Claude Opus 5.5 (effort max)",
      "OpenAI GPT-6 Astra (ChatGPT Pro mode)"
-    ]
+    ],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: Primarily AI-generated.\nHuman-understanding declaration: None of this contribution has been checked and understood by any human.\nAdditional provenance: Text: AI-authored; none of it was written by a human. The submitter takes responsibility for the veracity of the text.\n\nHow it was produced.\n- Version 1 (1 December 2026): Theorems 1 and 2 were found and written by Claude Opus 5.5 (Anthropic) at effort max, while comparing Huckleberry, Kebekus and Peternell (Duke Math. J. 2000) and Campana, Demailly and Peternell (Compositio Math. 2020); two inputs, the torus-or-Hopf alternative for the general fibre and the sign for torus fibrations with trivial monodromy, are results of GPT-6 Astra (OpenAI), ChatGPT Pro mode, in the second paper of the series on the (3,4,∞) family. A second session of Claude Opus 5.5 redid every step.\n- Version 2 (3 December 2026): GPT-6 Astra (OpenAI), ChatGPT Pro mode, revised the paper in a review of version 1, weakening the hypothesis to b_2(X) = 0 and writing out four steps.\n- Version 3 (December 2026): an audit run of GPT-6 Astra (OpenAI), ChatGPT Pro mode, cut the paper to its two theorems and their consequences, credited Kodaira's normal form for Hopf surfaces and explained how the very-general torus-or-Hopf alternative is used. Gemini 4 Neon (Google) at extra high effort proofread the whole paper, reran the supplementary computation and checked the references.\n- Read whole before posting by Claude Opus 5.5 (Anthropic) at effort max on 10 December 2026, with every proof checked by hand."
    },
    "keyword_hits": [],
    "watched_authors": [],

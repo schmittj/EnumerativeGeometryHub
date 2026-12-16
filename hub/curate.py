@@ -26,6 +26,7 @@ ENGINES = {
     "codex": ("gpt-6.3-astra", "GPT-6.3 Astra"),
 }
 TIMEOUT = 75 * 60
+PROMPT = "daily.md"
 
 
 def command(engine: str, job: Path) -> list[str]:
@@ -40,11 +41,8 @@ def command(engine: str, job: Path) -> list[str]:
 
 def update_stories(stories_meta: dict, issue: dict) -> None:
     """Register new stories (metadata only; items are derived from the daily issues)."""
-    for g in issue["groups"]:
-        if g["story"] not in stories_meta:
-            ns = g.get("new_story") or {}
-            stories_meta[g["story"]] = {"title": ns.get("title") or g["title"], "summary": ns.get("summary", ""),
-                                        "created": issue["date"]}
+    for slug, m in issue.get("new_stories", {}).items():
+        stories_meta.setdefault(slug, {"title": m["title"], "summary": m.get("summary", ""), "created": issue["date"]})
 
 
 def stories_for_agent(tree: Path, before: str, keep: int = 8) -> dict:
@@ -73,10 +71,10 @@ def run(date: str, engine: str, tree: Path, check_urls: bool = True, from_job: P
     for p in prev:
         d = read_json(p)
         slim = {"date": d["date"], "lede": d["lede"],
-                "items": [{"id": i["id"], "title": i["title"], "takeaway": i["takeaway"], "story": g["story"]}
+                "items": [{"id": i["id"], "title": i["title"], "takeaway": i["takeaway"], "story": i.get("story") or g.get("story")}
                           for g in d["groups"] for i in g["items"]]}
         write_json(job / "previous" / p.name, slim)
-    prompt = (ROOT / "prompts" / "daily.md").read_text().replace("{DATE}", date)
+    prompt = (ROOT / "prompts" / PROMPT).read_text().replace("{DATE}", date)
     (job / "PROMPT.md").write_text(prompt)
     log = job / "agent.log"
     t0 = time.time()
@@ -118,8 +116,11 @@ def main() -> None:
     ap.add_argument("--engine", choices=list(ENGINES), default="claude")
     ap.add_argument("--tree", default="data", help="where daily/ and stories.json live")
     ap.add_argument("--no-url-check", action="store_true")
+    ap.add_argument("--prompt", default="daily.md", help="prompt file in prompts/")
     ap.add_argument("--from-job", help="re-validate the output of an earlier job directory instead of running the agent")
     a = ap.parse_args()
+    global PROMPT
+    PROMPT = a.prompt
     for d in a.date:
         try:
             run(d, a.engine, ROOT / a.tree, check_urls=not a.no_url_check,

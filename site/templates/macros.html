@@ -15,6 +15,9 @@
 {%- elif it.authorship == 'ai-edited' -%}
 <span class="pill aie" title="AI used for writing/editing only. “{{ it.evidence }}”">AI-edited</span>
 {%- endif -%}
+{%- if it.withdrawn -%}
+<span class="pill wd" title="Withdrawn by the submitter">withdrawn</span>
+{%- endif -%}
 {%- if it.conditional_on -%}
 <span class="pill cond" title="Conditional on: {{ it.conditional_on|join('; ') }}">conditional</span>
 {%- endif -%}
@@ -30,17 +33,18 @@
 <article class="item" id="{{ it.id|replace(':', '-')|replace('/', '-') }}" data-ai="{{ 0 if it.authorship == 'undisclosed' else 1 }}">
   <h3><a href="{{ it.url }}">{{ it.title|inline }}</a></h3>
   <div class="meta">{{ authors(it.authors) }} · <a href="{{ it.url }}">{{ ident(it) }}</a>{% if it.source == 'arXiv' %} · <a href="https://arxiv.org/pdf/{{ it.id[6:] }}">pdf</a>{% endif %}{% for l in it.extra_links or [] %} · <a href="{{ l.url }}">{{ l.label }}</a>{% endfor %} {{ pills(it) }}</div>
-  <p class="take">{{ it.takeaway|inline }}</p>
+  <p class="take">{{ it.takeaway|inline }}{% if it.community_notes %} <span class="pill note" title="Has community notes (see more)">note</span>{% endif %}</p>
   <details class="more">
     <summary>more</summary>
-    {% if it.result or it.method or it.context %}
+    {% if it.result or it.method or it.context or it.community_notes %}
     <dl>
       {% if it.result %}<dt>Result</dt><dd>{{ it.result|inline }}</dd>{% endif %}
       {% if it.method %}<dt>Method</dt><dd>{{ it.method|inline }}</dd>{% endif %}
       {% if it.context %}<dt>Context</dt><dd>{{ it.context|inline }}</dd>{% endif %}
+      {% for n in it.community_notes or [] %}<dt>Note</dt><dd>{{ n.text|inline }} <span class="muted small">({{ n.by|inline }}{% if n.link %}, <a href="{{ n.link }}">source</a>{% endif %})</span></dd>{% endfor %}
     </dl>
     {% endif %}
-    <div class="actions small"><a href="{{ it.correct_link }}">Correct this</a> · <a href="{{ it.context_link }}">Add context</a></div>
+    <div class="actions small">{% if it.story_title %}<a href="{{ it.story_href }}">Story: {{ it.story_title|inline }}</a> · {% endif %}<a href="{{ it.correct_link }}">Correct this</a> · <a href="{{ it.context_link }}">Add context</a></div>
   </details>
 </article>
 {% endmacro %}

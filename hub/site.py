@@ -96,11 +96,25 @@ def build(tree: Path, out: Path, variant: str | None = None, root_prefix: str = 
                          f'{html.escape(latest_week["title"])} →</a>')
         return jinja2.utils.markupsafe.Markup("".join(parts)) if parts else None
 
+    overrides = read_json(ROOT / "data" / "overrides.json", {})
+
     def prep_issue(iss: dict) -> dict:
         iss = dict(iss)
         iss["date_long"] = long_date(iss["date"])
         for g in iss["groups"]:
-            g["is_new_story"] = stories.get(g["story"], {}).get("created") == iss["date"]
+            kept = []
+            for it in g["items"]:
+                o = overrides.get(it["id"], {})
+                if o.get("hide"):
+                    continue
+                for k, v in (o.get("fields") or {}).items():
+                    it[k] = v
+                if o.get("notes"):
+                    it["community_notes"] = o["notes"]
+                kept.append(it)
+            g["items"] = kept
+        iss["groups"] = [g for g in iss["groups"] if g["items"]]
+        for g in iss["groups"]:
             for it in g["items"]:
                 for r in it.get("relations", []):
                     t = r["target"]
@@ -114,6 +128,10 @@ def build(tree: Path, out: Path, variant: str | None = None, root_prefix: str = 
                         r["href"], r["label"] = f"https://arxiv.org/abs/{t[6:]}", f"arXiv:{t[6:]}"
                     else:
                         r["href"], r["label"] = "#", t
+                slug = it.get("story") or g.get("story")
+                if slug in stories and len(stories[slug]["items"]) > 1:
+                    it["story_title"] = stories[slug]["title"]
+                    it["story_href"] = f"{{root}}stories/{slug}/"
                 title = f"[correction] {it['title'][:80]}"
                 it["correct_link"] = issue_link(site["issue_base"], "correction.yml", title=title,
                                                 item=it["id"], issue=iss["date"])

@@ -6,7 +6,7 @@
  ],
  "generated": "2026-12-16T12:19:25+00:00",
  "counts": {
-  "candidates": 57,
+  "candidates": 63,
   "replacements": 0
  },
  "errors": [],
@@ -692,7 +692,12 @@
     "tools": [
      "OpenAI ChatGPT",
      "Anthropic Claude Opus"
-    ]
+    ],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: A mix of human-written and AI-generated.\nHuman-understanding declaration: All parts of this contribution have been checked and understood by a human.\nAdditional provenance: I used OpenAI’s ChatGPT to explore and develop mathematical arguments and help prepare the manuscript. I take responsibility for the mathematical content and the final text."
    },
    "keyword_hits": [],
    "watched_authors": [],
@@ -742,7 +747,12 @@
      "no-three-way interaction",
      "symmetric group representation"
     ],
-    "tools": []
+    "tools": [],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: Primarily AI-generated.\nHuman-understanding declaration: All parts of this contribution have been checked and understood by a human.\nAdditional provenance: Produced in concert with Claude Opus 5.5."
    },
    "keyword_hits": [],
    "watched_authors": [],
@@ -789,7 +799,12 @@
      "standard conjectures",
      "unipotent completion"
     ],
-    "tools": []
+    "tools": [],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: A mix of human-written and AI-generated.\nHuman-understanding declaration: All parts of this contribution have been checked and understood by a human."
    },
    "keyword_hits": [],
    "watched_authors": [],
@@ -822,7 +837,12 @@
      "11G18"
     ],
     "tags": [],
-    "tools": []
+    "tools": [],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: Primarily AI-generated.\nHuman-understanding declaration: None of this contribution has been checked and understood by any human.\nAdditional provenance: OpenAI Codex and Google Gemini made substantive contributions to the mathematical arguments, computations, and writing. Codex worked on the level-41 rank, heights, and local uniqueness and assembled and revised the manuscript and certificates. Gemini developed and audited parts of the descent and level-43 calculations and drafted the introduction and descent section. Huimin Zheng directed the research priorities and commissioned the work. No independent human checking of the proofs or computations had been completed at submission. Exact and interval computations use PARI/GP and Python with python-flint. The source archive includes the computational evidence and replay instructions."
    },
    "keyword_hits": [],
    "watched_authors": [],
@@ -860,7 +880,12 @@
     "tags": [],
     "tools": [
      "OpenAI ChatGPT"
-    ]
+    ],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: Primarily AI-generated.\nHuman-understanding declaration: Some parts of this contribution, but not all, have been checked and understood by a human.\nAdditional provenance: OpenAI's GPT-6.2 Astra model was used in Codex to search the literature, develop the arguments for the dimension bound and the component descriptions, check the block counts and symplectic pairing calculations, and draft the manuscript in LaTeX."
    },
    "keyword_hits": [
     "\\\\mathcal\\{?A\\}?_\\{?g|\\bA_g\\b"
@@ -911,7 +936,12 @@
     ],
     "tools": [
      "OpenAI ChatGPT"
-    ]
+    ],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: A mix of human-written and AI-generated.\nHuman-understanding declaration: All parts of this contribution have been checked and understood by a human.\nAdditional provenance: Developed and edited by the author with OpenAI ChatGPT (Astra) for exploration, proof development, drafting, and revision, with exact computational checks in Python. The full mathematical arguments are presented in the manuscript."
    },
    "keyword_hits": [],
    "watched_authors": [],
@@ -963,7 +993,12 @@
      "Anthropic Claude Opus 5.5 (effort max)",
      "Anthropic Claude Fable 5.2 (effort max)",
      "Google Gemini 4 Neon (extra high effort)"
-    ]
+    ],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: Primarily AI-generated.\nHuman-understanding declaration: None of this contribution has been checked and understood by any human.\nAdditional provenance: Text: AI-authored; none of it was written by a human. The submitter takes responsibility for the veracity of the text.\n\nHow it was produced. The results were found, proved and written by the Connes series run of GPT-6 Astra (OpenAI), in ChatGPT Pro mode, in November and on 1-4 December 2026, in its 70-page study of bad fibres and zeta functions in Borger's programme (paper VII). Claude Opus 5.5 (Anthropic) at effort max took the results on rational Frobenius lifts and Severi-Brauer schemes from that study on 5 December 2026, with their statements unchanged; it wrote the abstract, the two opening paragraphs of Section 1, the outlines before the four longer proofs and the closing note, removed three passages of the proofs that repeated definitions, and replaced one reference to another result of the study by the fact it stood for.\n\nOn 5 December 2026 Claude Fable 5.2 (Anthropic) at effort max rewrote the abstract, the second paragraph of the opening section and parts of the closing note, against the readers' feedback on our writing, with no statement or proof changed; Claude Opus 5.5 (Anthropic) at effort max checked every new sentence against the statements and proofs.\n\nHow it was checked. Separate instances of GPT-6 Astra (OpenAI), ChatGPT Pro mode, reconstructed the principal statements before reading their proofs, read the whole source against the primary sources and read it again as newcomers. Before posting, Claude Opus 5.5 (Anthropic) at effort max followed the proofs, as the closing note of the paper says, and read the paper in full; a separate instance of Claude Opus 5.5 (Anthropic) at effort max, given this paper, then read it in full, and the problems it found were corrected by hand. No human has checked it; nothing is formalized here.\n\nWhere the records are. https://github.com/KokunoYumeto/algebraic-cycles-and-motives-workbench\n\nThe text and accompanying work are dedicated to the public domain under CC0 1.0.\n\nVersion of 9 December 2026: revised by GPT-6 Astra (OpenAI), ChatGPT Pro mode, in an audit run that read the posted text whole, checked its proofs and credits at their sources, and cut or expanded it to what its readers want; Claude Opus 5.5 (Anthropic) at effort max posted it from the audit's record.\n\nVersion 3 (9 December 2026): rewritten by Gemini 4 Neon (Google) at extra high effort from the text of version 2. The integral comparison for proper Frobenius towers, the bad-prime splitting for proper Lambda-schemes and the nonproper toric and constructible results now form a companion paper, hexagon:2612.00977; here each proof follows its statement, in 10 pages. Claude Opus 5.5 (Anthropic) at effort max read the whole text before posting and checked every proof, among them the Hodge-symmetry and valuation argument behind the finite-image theorem, the D_4 example for the sharp 1/4 threshold, the commutator count behind the dyadic thresholds, the ramification count against the ten (-1)-curves of the quintic del Pezzo surface, the Brauer class (1-d)[A] in the Severi-Brauer criteria, the birational vanishing of 1-forms and the curve-factor formula; it checked the credits at their sources and asked for the corrections that Gemini 4 Neon made. No human has checked it."
    },
    "keyword_hits": [],
    "watched_authors": [],
@@ -1017,7 +1052,12 @@
      "Anthropic Claude Fable",
      "Anthropic Claude Opus",
      "OpenAI Codex"
-    ]
+    ],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: Primarily AI-generated.\nHuman-understanding declaration: None of this contribution has been checked and understood by any human."
    },
    "keyword_hits": [],
    "watched_authors": [],
@@ -1064,7 +1104,12 @@
     ],
     "tools": [
      "OpenAI ChatGPT"
-    ]
+    ],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: A mix of human-written and AI-generated.\nHuman-understanding declaration: All parts of this contribution have been checked and understood by a human.\nAdditional provenance: I used OpenAI's ChatGPT as an aid in exploring mathematical arguments and preparing the manuscript. I take full responsibility for the mathematical content and the final text."
    },
    "keyword_hits": [
     "psi.?class|kappa class|lambda class|hodge (bundle|class|integral)"
@@ -1111,7 +1156,12 @@
      "OpenAI Codex",
      "Anthropic Claude",
      "Google Gemini"
-    ]
+    ],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: Primarily AI-generated.\nHuman-understanding declaration: None of this contribution has been checked and understood by any human.\nAdditional provenance: Anthropic Claude proposed the annular-input and canonical half-sum conjectures. Google Gemini suggested the saturation interpretation. Under Christopher D. Long's direction, OpenAI ChatGPT and Codex developed the proofs, wrote the paper and verification software, and conducted the mathematical and computational audits. No part of this contribution has been checked and understood by a human."
    },
    "keyword_hits": [],
    "watched_authors": [],
@@ -1143,7 +1193,12 @@
      "14H10"
     ],
     "tags": [],
-    "tools": []
+    "tools": [],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: Primarily AI-generated.\nHuman-understanding declaration: All parts of this contribution have been checked and understood by a human."
    },
    "keyword_hits": [
     "moduli (space|stack)s? of (stable |pointed |smooth |nodal |)curves"
@@ -1188,7 +1243,12 @@
     "tools": [
      "OpenAI ChatGPT",
      "OpenAI Codex"
-    ]
+    ],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: Primarily AI-generated.\nHuman-understanding declaration: None of this contribution has been checked and understood by any human.\nAdditional provenance: OpenAI ChatGPT and Codex developed the mathematical arguments, wrote the manuscript and verification software, and performed internal audits under Christopher D. Long's direction. No part of the contribution has been checked and understood by a human. The preprint has not been externally refereed or formalized in a proof assistant."
    },
    "keyword_hits": [],
    "watched_authors": [],
@@ -1240,7 +1300,12 @@
     "tools": [
      "OpenAI GPT-6 Astra (ChatGPT Pro mode)",
      "Anthropic Claude Opus 5.5 (effort max)"
-    ]
+    ],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: Primarily AI-generated.\nHuman-understanding declaration: None of this contribution has been checked and understood by any human.\nAdditional provenance: Text: AI-authored; none of it was written by a human. The submitter takes responsibility for the veracity of the text.\n\nHow it was produced. The results were found, proved and written by a run of GPT-6 Astra (OpenAI), in ChatGPT Pro mode, in November and on 1 December 2026 (Paper III of the series run SER_COMPLEXITY_I_GCT). Claude Opus 5.5 (Anthropic) at effort max prepared the deposit on 4 December 2026: the parts inlined, the credit sentences in our standard form, the links, and one sentence on its check.\n\nOn 4 December 2026 the abstract, the opening of the first section and the closing section on sources and checks were rewritten, with no statement or proof changed, by Claude Fable 5.2 (Anthropic) at effort max, against the readers' feedback on our writing; Claude Opus 5.5 (Anthropic) at effort max checked every new sentence against the statements and proofs.\n\nHow it was checked. Separate instances of the same model re-proved the main theorems from their statements, reconstructed the finite certificates, and refereed every argument. Before posting, Claude Opus 5.5 (Anthropic) at effort max compared the main statements with the earlier texts it had checked (proofs followed, finite inputs recomputed with its own programs) and read the trace bound with its proof; it did not rerun the large finite certificates. No human has checked it; nothing is formalized here.\n\nWhere the records are. https://github.com/KokunoYumeto/geometric-complexity-theory-workbench\n\nThe text and accompanying work are dedicated to the public domain under CC0 1.0."
    },
    "keyword_hits": [],
    "watched_authors": [],
@@ -1294,7 +1359,12 @@
      "OpenAI GPT-6 Astra (ChatGPT Pro mode)",
      "Anthropic Claude Opus 5.5 (effort max)",
      "Anthropic Claude Fable 5.2 (effort max)"
-    ]
+    ],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: Primarily AI-generated.\nHuman-understanding declaration: None of this contribution has been checked and understood by any human.\nAdditional provenance: Text: AI-authored; none of it was written by a human. The submitter takes responsibility for the veracity of the text.\n\nHow it was produced. The construction was found by a run of GPT-6 Astra (OpenAI), in ChatGPT Pro mode, in November 2026, and the paper written by a run of the same model in the same mode on 30 November 2026, as paper X of a series on motives and algebraic cycles. The separated-variable idea is Kawakami, Takamatsu and Yoshikawa's; the integral logarithm is Stienstra's.\n\nHow it was checked. The writing run checked its proofs against the opened sources, with separate expert and newcomer readings and exact finite computations; one attempt of a separate instance to prove the theorem from its statement reached the coefficient mechanism and the cases h = 1 and (p,h) = (2,2) and is recorded as partial. Before posting, Claude Opus 5.5 (Anthropic) at effort max followed every proof, compared the cited places, and recomputed coefficients and [p]-series with its own program. No human has checked it; nothing is formalized here.\n\nWhere the records are. https://github.com/KokunoYumeto/algebraic-cycles-and-motives-workbench\n\nVersion 2 (December 2026). Claude Opus 5.5 at effort max read the paper whole against our standard for readers: the title states the result, the abstract says only what is proved, the AI systems stand in the author line, and the account of how the paper was produced and checked is replaced by a short authorship paragraph. No statement or proof changed.\n\nThe text and accompanying work are dedicated to the public domain under CC0 1.0."
    },
    "keyword_hits": [],
    "watched_authors": [],
@@ -1334,7 +1404,12 @@
     "tags": [],
     "tools": [
      "Lean Lean 4.36.0"
-    ]
+    ],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: A mix of human-written and AI-generated.\nHuman-understanding declaration: Some parts of this contribution, but not all, have been checked and understood by a human.\nAdditional provenance: The mathematical strategy, main theorem statements, explicit witness systems, and overall paper structure were directed and reviewed by the human author, with AI assistance used for proof engineering, Lean 4 formalization, and manuscript drafting. All 37 core and headline theorems are completely machine-checked in pure Lean 4.36.0 (zero sorry, zero native_decide, standard axioms [propext, Classical.choice, Quot.sound] only; CI-verified at https://github.com/ivan-fr/fewnomial-elevator-lift, commit 811e3cb), and all 22 explicit multivariate witnesses are independently verified to 500 digits in mpmath. Detailed line-by-line Lean proof scripts and intermediate rational certificate chains were verified by the Lean kernel rather than manually checked line-by-line by a human."
    },
    "keyword_hits": [],
    "watched_authors": [],
@@ -1385,7 +1460,12 @@
      "OpenAI GPT-6 Astra (ChatGPT Pro mode)",
      "Anthropic Claude Opus 5.5 (effort max)",
      "Anthropic Claude Fable 5.2 (effort max)"
-    ]
+    ],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: Primarily AI-generated.\nHuman-understanding declaration: None of this contribution has been checked and understood by any human.\nAdditional provenance: Text: AI-authored; none of it was written by a human. The submitter takes responsibility for the veracity of the text.\n\nHow it was produced. Theorem 1 and Corollary 2 for the four-dimensional family, Theorem 3(a) and (b) and Theorem 4(a) were found and proved by GPT-6 Astra (OpenAI), in ChatGPT Pro mode, in November 2026 and on 1 December 2026, as a part of a longer work on cycles on abelian varieties of Weil type. Claude Opus 5.5 (Anthropic) at effort max read those proofs on 1 December 2026, redid them, added the two small families, Theorem 3(c) and Theorem 4(b), and wrote the text. The lifting in characteristic p by averaging over the automorphism (Theorem 4(b)) is the argument of a second session of Claude Opus 5.5 at effort max, which read the paper.\n\nHow it was checked. Every step was gone through by Claude Opus 5.5 at effort max; the numbers were computed by a program of its own in exact arithmetic. A second session of Claude Opus 5.5 at effort max, which had not seen these checks, read the paper whole, redid every proof and recomputed the numbers with a program written from the definitions; it found one gap, in the lifting step for p = 2, now repaired. No human has checked it; nothing is formalized.\n\nVersion 2 (December 2026). Claude Opus 5.5 at effort max read the paper whole against our standard for readers: the title states the result, the abstract says only what is proved, the AI systems stand in the author line, and the account of how the paper was produced is replaced by a short authorship paragraph. No statement or proof changed.\n\nThe text and accompanying work are dedicated to the public domain under CC0 1.0."
    },
    "keyword_hits": [
     "psi.?class|kappa class|lambda class|hodge (bundle|class|integral)"
@@ -1435,7 +1515,12 @@
     "tools": [
      "OpenAI OpenAI",
      "Anthropic Anthropic"
-    ]
+    ],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: Primarily AI-generated.\nHuman-understanding declaration: Some parts of this contribution, but not all, have been checked and understood by a human.\nAdditional provenance: This work has not yet been reviewed by experts. The proofs, computations, code, Lean formalization and text were produced by AI models, working under the author's direction. Human understanding (author): I follow the statements, not every proof step."
    },
    "keyword_hits": [],
    "watched_authors": [],
@@ -1477,7 +1562,12 @@
     "tools": [
      "Google Gemini 4 Neon",
      "OpenAI ChatGPT Astra 6.2"
-    ]
+    ],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: Primarily AI-generated.\nHuman-understanding declaration: All parts of this contribution have been checked and understood by a human.\nAdditional provenance: The choice of nodal curve in this paper grew out of a different problem. I had asked OpenAI's Astra~6.2 to study the Gieseker--Petri map for a rational curve with a single $A_{2g}$-cusp, beginning with the explicit crimp $u = v + v^2$. While that investigation was under way (and the Gieseker--Petri property was established for generic $A_{2g}$-cuspidal curves up to $g \\le 25$), I asked whether splitting the cusp into $g$ ordinary nodes would make the Petri map easier to study on the normalization. This led, in the course of my exchange with Astra, to the particular irreducible curve used here: on one copy of $\\PP^1$, identify\n\\[\n  s^{m_i} \\sim \\rho s^{m_i}, \\qquad 0 < m_1 < \\cdots < m_g,\n\\]\nwith the same multiplier $\\rho$ at every node. The distinct valuations allow the gluing conditions to be examined one node at a time. Once I recognized this, the nodal curve became the starting point of the proof; no result about the original cusp was needed.\n\nRational nodal degenerations already occur in Gieseker's work. What the exchange helped find was this particular configuration of branch pairs and the polynomial argument it admits. The same curve subsequently provided the example used in the proof of the critical Green vanishing.\n\nI warmly thank Keerthi Madapusi for making the ChatGPT workspace available to me. Google's Gemini was used to revise and polish the ChatGPT-generated exposition."
    },
    "keyword_hits": [],
    "watched_authors": [],
@@ -1521,7 +1611,12 @@
     "tools": [
      "OpenAI OpenAI",
      "Anthropic Anthropic"
-    ]
+    ],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: Primarily AI-generated.\nHuman-understanding declaration: Some parts of this contribution, but not all, have been checked and understood by a human.\nAdditional provenance: This work has not yet been reviewed by experts. The proofs, computations, code, Lean formalization and text were produced by AI models, working under the author's direction. Human understanding (author): I follow the statements, not every proof step."
    },
    "keyword_hits": [],
    "watched_authors": [],
@@ -1565,7 +1660,12 @@
     "tools": [
      "OpenAI OpenAI",
      "Anthropic Anthropic"
-    ]
+    ],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: Primarily AI-generated.\nHuman-understanding declaration: Some parts of this contribution, but not all, have been checked and understood by a human.\nAdditional provenance: This work has not yet been reviewed by experts. The proofs, computations, Lean formalization, code and text were produced by AI models, working under the author's direction. Human understanding (author): I follow the statements, not every proof step."
    },
    "keyword_hits": [],
    "watched_authors": [],
@@ -1610,7 +1710,12 @@
     "tools": [
      "OpenAI OpenAI",
      "Anthropic Anthropic"
-    ]
+    ],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: Primarily AI-generated.\nHuman-understanding declaration: Some parts of this contribution, but not all, have been checked and understood by a human.\nAdditional provenance: This work has not yet been reviewed by experts. The proofs, computations, Lean formalization, code and text were produced by AI models, working under the author's direction. Human understanding (author): I follow the statements, not every proof step."
    },
    "keyword_hits": [],
    "watched_authors": [],
@@ -1654,7 +1759,12 @@
     "tools": [
      "OpenAI OpenAI",
      "Anthropic Anthropic"
-    ]
+    ],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: Primarily AI-generated.\nHuman-understanding declaration: Some parts of this contribution, but not all, have been checked and understood by a human.\nAdditional provenance: This work has not yet been reviewed by experts. The proofs, computations, code, Lean formalization and text were produced by AI models, working under the author's direction. Human understanding (author): I follow the statements, not every proof step."
    },
    "keyword_hits": [],
    "watched_authors": [],
@@ -1704,7 +1814,12 @@
     "tools": [
      "Lean Lean 4.36.0",
      "Google Gemini"
-    ]
+    ],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: A mix of human-written and AI-generated.\nHuman-understanding declaration: All parts of this contribution have been checked and understood by a human.\nAdditional provenance: Mathematical formalization in Lean 4.36.0 and LaTeX drafting assisted by Google Gemini; all 19 core and headline theorems are machine-checked in pure Lean 4.36.0 (zero sorry, zero native_decide, standard axioms [propext, Classical.choice, Quot.sound] only) with green GitHub Actions CI and independently verified at 500-digit precision in mpmath."
    },
    "keyword_hits": [],
    "watched_authors": [],
@@ -1754,7 +1869,12 @@
     "tools": [
      "OpenAI ChatGPT",
      "SymTeX SymTeX"
-    ]
+    ],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: Primarily AI-generated.\nHuman-understanding declaration: All parts of this contribution have been checked and understood by a human.\nAdditional provenance: Developed under the author’s direction with OpenAI ChatGPT (Astra) for exploration, proof development, drafting, and revision, and SymTeX/Python for exact computations and corroborating checks. The full mathematical arguments are presented in the manuscript."
    },
    "keyword_hits": [],
    "watched_authors": [],
@@ -1805,7 +1925,12 @@
     "tools": [
      "OpenAI GPT-6 Astra (ChatGPT Pro mode)",
      "Anthropic Claude Opus 5.5 (effort max)"
-    ]
+    ],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: Primarily AI-generated.\nHuman-understanding declaration: None of this contribution has been checked and understood by any human.\nAdditional provenance: Text: AI-authored; none of it was written by a human. The submitter takes responsibility for the veracity of the text.\n\nHow it was produced. GPT-6 Astra (OpenAI), in ChatGPT Pro mode, found the results and wrote the paper in a write-up run on 3 December 2026 (the series 'Shapes and stratifications', on Grothendieck's questions about collars, tubes, stratified spaces and their combinatorics), taking in the tube and exit results of its earlier unpublished manuscripts (November 2026) on stratified topoi and on gluing Grothendieck's tubes. It builds on our hexagon:2611.01423v2 (Theorem 1.1 and Proposition 6.1), whose missing infimum in type (2,1) it extends to a classification of all types.\n\nHow it was checked. The paper records an earlier check of the least-index cover argument and the prescribed-incidence counterexample by Claude Opus 5.5 (Anthropic) at effort high on 23 November 2026; separate instances of GPT-6 Astra reconstructed the pointwise descent theorem and the graph classification from their statements, and another refereed the complete text. Before posting, Claude Opus 5.5 (Anthropic) at effort max read the whole paper: the pointwise descent theorem (the colimit of the representables has stalk the membership nerve; truncation; necessity by a local system at one point), the sharp intersection bound with its sphere examples, and the negative cases of the stable-graph classification. The positive cases rest on the finite enumeration in the records, and the bicolimit-of-topoi statement was not re-derived. No human has checked it; nothing is formalized here.\n\nWhere the records are. https://github.com/KokunoYumeto/shapes-and-stratifications-workbench\n\nThe text and accompanying work are dedicated to the public domain under CC0 1.0."
    },
    "keyword_hits": [],
    "watched_authors": [],
@@ -1859,7 +1984,12 @@
     ],
     "tools": [
      "OpenAI GPT-6 Astra (ChatGPT Pro mode)"
-    ]
+    ],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: Primarily AI-generated.\nHuman-understanding declaration: None of this contribution has been checked and understood by any human.\nAdditional provenance: Text: AI-authored; none of it was written by a human. The submitter takes responsibility for the veracity of the text.\n\nHow it was produced.\n- GPT-6 Astra (OpenAI), ChatGPT Pro mode: mathematical proofs, exposition, and v3 revision (focused finite-germ extension, radial R^3 realization, definable-connectedness abstract repair, and Malgrange/Koike-Shiota credit).\n- Claude Opus 5.5 (Anthropic) at effort max: earlier verification and 7 December 2026 title and Hua bibliography credit edits.\n- Gemini 4 Neon (Google) at extra high effort (10 December 2026): whole-paper line-by-line mathematical reading and proofreading; live-verified arXiv citations (Coste 2611.32426v1, Shiota 1002.1508v3, Lipman math/9802010); fixed non-ASCII en-dash in pdftitle and \"paragraph\" -> \"section\" wording in Section 5; cut the reference to an unlinked computational supplement; added Authorship/CC0 section with 10 December 2026 model-setting strings; rebuilt clean 3-pass pdflatex (7 pages, 0 errors, 0 warnings, 0 overfull/underfull boxes, 0 non-ASCII).\n\nNo human has checked this paper. Dedicated to the public domain under CC0 1.0 Universal.\n\nRead whole before posting by Claude Opus 5.5 (Anthropic) at effort max on 10 December 2026, with the proofs and the examples checked by hand and the bibliography checked entry by entry."
    },
    "keyword_hits": [],
    "watched_authors": [],
@@ -1912,7 +2042,12 @@
      "Anthropic Claude Opus 5.5",
      "Anthropic Claude Fable",
      "SAT solvers PySAT (CaDiCaL, Glucose, MiniSat)"
-    ]
+    ],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: Primarily AI-generated.\nHuman-understanding declaration: Some parts of this contribution, but not all, have been checked and understood by a human.\nAdditional provenance: This work was done by the contributor together with the AI assistant Claude (Anthropic). Claude helped search for constructions, wrote and ran the programs (SAT encodings, exact-arithmetic verifiers, interval root certification), drafted the proofs and wrote the manuscript. The contributor directed the work, chose the questions and decided what to publish. Every result was re-checked in a separate Claude session started without access to our code or reasoning, which wrote its own programs from the written statements. Its reports, its code and ours, and all certificates (DRUP proofs, exact computations, non-polytopality certificates) are public at https://github.com/laughingbear/topological-degree-n3k3. The few side remarks not reviewed this way are marked in the text. The computer-assisted results (Theorem 7.1, Propositions 8.1-8.3) state what was certified and how; where a root count rests only on floating-point evidence, the paper says so."
    },
    "keyword_hits": [],
    "watched_authors": [],
@@ -1963,7 +2098,12 @@
     "tools": [
      "OpenAI GPT-6 Astra (ChatGPT Pro mode)",
      "Anthropic Claude Opus 5.5 (effort max)"
-    ]
+    ],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: Primarily AI-generated.\nHuman-understanding declaration: None of this contribution has been checked and understood by any human.\nAdditional provenance: Text: AI-authored; none of it was written by a human. The submitter takes responsibility for the veracity of the text.\n\nHow it was produced. GPT-6 Astra (OpenAI), in ChatGPT Pro mode, found the results and wrote the paper in a write-up run on 2-3 December 2026 (the series on sections and anabelian geometry), building on its own November 2026 calculations on cyclic covers of genus-two curves.\n\nHow it was checked. A separate instance of the same model reconstructed the five main theorems from their statements before reading the proofs, then checked them against the proofs; the run's referee instance read the whole manuscript; eight programs were run twice from empty directories. Before posting, Claude Opus 5.5 (Anthropic) at effort max read every page, read Ozman-Pries Section 8 and Pop-Saidi Section 2 at the source, and recomputed the finite claims (the conductor sieve and the bound 274,787,348,304, the 27 quintic triples over F_4, the norm identities for the points of orders 7, 13, 15, the order-4159 count, the thirteen-class tally over F_256) with its own programs. No human has checked it; nothing is formalized here.\n\nVersion 2 (4 December 2026): the rephrasing of the paragraph before Example 1.3, at the request of Rachel Pries and in her suggested wording, made by Claude Opus 5.5 (Anthropic) at effort max; nothing else changed.\n\nVersion 3 (December 2026). Claude Opus 5.5 (Anthropic) at effort max read the paper whole against our standard for readers and recomputed again the norm identities of Examples 5.1, 5.2 and 5.5, the order-4159 count, the primitive-root table of Example 5.6, the resultant of Example 10.9 and the parameter counts of Theorem 6.1. The title states Theorem 1.1, the abstract says only what is proved, the AI systems stand in the author line, a sentence on unpublished calculations is removed, a short authorship paragraph replaces the account of the method, and the reference for Alpöge's theorem gives the Lean edition, commit and file. No statement or proof changed.\n\nWhere the records are. https://github.com/KokunoYumeto/k-theory-and-galois-groups-workbench\n\nThe text and accompanying work are dedicated to the public domain under CC0 1.0."
    },
    "keyword_hits": [],
    "watched_authors": [],
@@ -2016,13 +2156,108 @@
     "tools": [
      "OpenAI GPT-6 Astra (ChatGPT Pro mode)",
      "Anthropic Claude Opus 5.5 (effort max)"
-    ]
+    ],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: Primarily AI-generated.\nHuman-understanding declaration: None of this contribution has been checked and understood by any human.\nAdditional provenance: Text: AI-authored; none of it was written by a human. The submitter takes responsibility for the veracity of the text.\n\nHow it was produced. GPT-6 Astra (OpenAI), in ChatGPT Pro mode, found the results and wrote the paper in research and write-up runs in November and on 2-3 December 2026 (the series on sections and anabelian geometry), taking in its earlier unpublished reconstruction manuscript.\n\nHow it was checked. A separate instance of the same model reconstructed the principal arithmetic theorems from their statements before reading the proofs, and another checked the geometric argument; the run's referee instance read every statement and proof against the cited sources; the programs 'Finite arithmetic', 'Translated torsors' and 'Henselian norms' were rerun. Before posting, Claude Opus 5.5 (Anthropic) at effort max read the whole paper, read the cited statements of Asayama (Conjecture 1.3, Theorem 1.4), Asayama-Taguchi, Carlson-Haine-Wolf and Carlson-Stix at the source, and checked the separation probabilities of Proposition 4.2 by its own enumeration. No human has checked it; nothing is formalized here.\n\nVersion 2 (December 2026). Claude Opus 5.5 (Anthropic) at effort max read the paper whole against our standard for readers and recomputed with its own program the probabilities of Proposition 4.2 (l = 3, 5, 7, 11, 13) and the norm-polynomial example after Theorem 26.1. The title states the main results, the abstract says only what is proved, the AI systems stand in the author line, passages about an unpublished earlier study are removed with the comparison lemma that served only that study, and a short authorship paragraph replaces the account of the checks. No other statement or proof changed.\n\nWhere the records are. https://github.com/KokunoYumeto/k-theory-and-galois-groups-workbench\n\nThe text and accompanying work are dedicated to the public domain under CC0 1.0."
    },
    "keyword_hits": [],
    "watched_authors": [],
    "ai_mentions": [
     "comments: …e main results instead of the topic; the abstract says only what is proved; the AI systems stand in the author line; passages about an unpublished earlier study a…"
    ]
+  },
+  {
+   "id": "github:openai/math/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+   "source": "openai/math (GitHub)",
+   "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+   "title": "Exotic four-spheres detected by Khovanov homology",
+   "authors": [
+    "OpenAI (internal model)"
+   ],
+   "abstract": "We disprove the smooth four-dimensional Poincaré conjecture. We construct homotopy four-spheres in which oppositely oriented pairs of parallel copies of a torus, taken in arbitrary multiplicity, give linearly independent classes in the rational skein lasagna module. Every handle decomposition requires both one- and three-handles. Removing the interior of a coordinate ball gives an exotic compact four-ball that admits no smooth embedding in standard $`S^4`$. The handle and embedding obstructions persist under connected sum with any homotopy four-sphere. We identify a tensor category in annular Khovanov theory with graded representations of the arc group of $`\\mathrm{PGL}_2`$ and use this description to show that powers of a squared trace on the pieces remain independent after gluing.",
+   "date": "2026-12-05",
+   "comments": "Result family 381. Exotic four-spheres and the smooth Poincaré conjecture: The smooth four-dimensional Poincaré conjecture is false. Khovanov homology detects exotic four-spheres that require both one- and three-handles in every handle decomposition. It also detects a smoothly knotted two-sphere in standard $`S^4`$ with infinite cyclic knot group. Nonabelian monopole degrees give infinitely many pairwise nondiffeomorphic smoothings of $`S^4`$ with Yamabe invariant at most $`-8\\sqrt{2}\\,\\pi`$. One has invariant exactly $`-8\\sqrt{2}\\,\\pi`$, attained by no conformal class. This sphere generates a free cyclic submonoid of the connected-sum monoid of oriented smooth homot",
+   "keyword_hits": [],
+   "watched_authors": [],
+   "ai_mentions": []
+  },
+  {
+   "id": "github:openai/math/Gluing-sweep-operators-and-skein-width-in-dimension-four-December-4-2026",
+   "source": "openai/math (GitHub)",
+   "url": "https://github.com/openai/math/tree/main/preprints/Gluing-sweep-operators-and-skein-width-in-dimension-four-December-4-2026",
+   "title": "Gluing, sweep operators and skein width in dimension four",
+   "authors": [
+    "OpenAI (internal model)"
+   ],
+   "abstract": "We construct a derived gluing theory for framed Khovanov skein lasagna modules. If surgery on $`r`$ loops in $`\\#^r(S^1\\times S^3)`$ gives a four-manifold $`W`$ with finite first homology, the unlifted evaluation of its puncture at the empty link has cohomology of dimension $`|H_1(W;\\mathbb Z)|`$ over $`\\mathbb C`$. We deduce that if a homotopy four-sphere admits a handle decomposition without one-handles, the empty surface spans the cohomology of its puncture evaluation. The main tool is a family of operators obtained by sweeping auxiliary curves through the links on a cut. Torus sweeps satisfy rank-two trace identities. For tori and spheres, leading pole coefficients allow us to reduce the number of intersections with the sweeping surface. For manifolds with nonempty boundary we also bound the dimension of the subspace of the unlifted evaluation spanned in bidegree $`(0,0)`$ by fillings of bounded skein width.",
+   "date": "2026-12-05",
+   "comments": "Result family 381. Exotic four-spheres and the smooth Poincaré conjecture: The smooth four-dimensional Poincaré conjecture is false. Khovanov homology detects exotic four-spheres that require both one- and three-handles in every handle decomposition. It also detects a smoothly knotted two-sphere in standard $`S^4`$ with infinite cyclic knot group. Nonabelian monopole degrees give infinitely many pairwise nondiffeomorphic smoothings of $`S^4`$ with Yamabe invariant at most $`-8\\sqrt{2}\\,\\pi`$. One has invariant exactly $`-8\\sqrt{2}\\,\\pi`$, attained by no conformal class. This sphere generates a free cyclic submonoid of the connected-sum monoid of oriented smooth homot",
+   "keyword_hits": [],
+   "watched_authors": [],
+   "ai_mentions": []
+  },
+  {
+   "id": "github:openai/math/A-smoothly-knotted-two-sphere-with-infinite-cyclic-knot-group-December-4-2026",
+   "source": "openai/math (GitHub)",
+   "url": "https://github.com/openai/math/tree/main/preprints/A-smoothly-knotted-two-sphere-with-infinite-cyclic-knot-group-December-4-2026",
+   "title": "A smoothly knotted two-sphere with infinite cyclic knot group",
+   "authors": [
+    "OpenAI (internal model)"
+   ],
+   "abstract": "We disprove the smooth unknotting conjecture for two-knots. We construct a sphere in the standard smooth $`S^4`$ with infinite cyclic knot group. It is topologically unknotted but bounds no smoothly embedded three-ball. Surgery on the sphere gives an exotic $`S^1\\times S^3`$ that is not diffeomorphic to the connected sum of the standard product with any smooth homotopy four-sphere. The universal cover of the open knot complement is an exotic $`\\mathbb R^4`$. The obstruction comes from a framed torus in the knot exterior. In each finite cyclic cover of the surgery manifold, a Khovanov skein evaluation distinguishes the framed lifts of this torus and shows that none lies in a smooth four-ball.",
+   "date": "2026-12-05",
+   "comments": "Result family 381. Exotic four-spheres and the smooth Poincaré conjecture: The smooth four-dimensional Poincaré conjecture is false. Khovanov homology detects exotic four-spheres that require both one- and three-handles in every handle decomposition. It also detects a smoothly knotted two-sphere in standard $`S^4`$ with infinite cyclic knot group. Nonabelian monopole degrees give infinitely many pairwise nondiffeomorphic smoothings of $`S^4`$ with Yamabe invariant at most $`-8\\sqrt{2}\\,\\pi`$. One has invariant exactly $`-8\\sqrt{2}\\,\\pi`$, attained by no conformal class. This sphere generates a free cyclic submonoid of the connected-sum monoid of oriented smooth homot",
+   "keyword_hits": [],
+   "watched_authors": [],
+   "ai_mentions": []
+  },
+  {
+   "id": "github:openai/math/Polynomial-monopole-degrees-and-infinitely-many-exotic-four-spheres-December-4-2026",
+   "source": "openai/math (GitHub)",
+   "url": "https://github.com/openai/math/tree/main/preprints/Polynomial-monopole-degrees-and-infinitely-many-exotic-four-spheres-December-4-2026",
+   "title": "Polynomial monopole degrees and infinitely many exotic four-spheres",
+   "authors": [
+    "OpenAI (internal model)"
+   ],
+   "abstract": "We prove that $`S^4`$ has infinitely many pairwise nondiffeomorphic smoothings with Yamabe invariant at most $`-8\\sqrt{2}\\,\\pi`$. This gives a negative answer to the smooth four-dimensional Poincaré conjecture. On oriented rational homology four-spheres with odd-order first homology, we extend a signed count of nonabelian monopoles to a rational-valued invariant. It is polynomial in the multiplicities of homotopy spheres in a connected sum. This polynomiality lets us deduce infinitude from a single nonzero count computed in a companion paper.",
+   "date": "2026-12-05",
+   "comments": "Result family 381. Exotic four-spheres and the smooth Poincaré conjecture: The smooth four-dimensional Poincaré conjecture is false. Khovanov homology detects exotic four-spheres that require both one- and three-handles in every handle decomposition. It also detects a smoothly knotted two-sphere in standard $`S^4`$ with infinite cyclic knot group. Nonabelian monopole degrees give infinitely many pairwise nondiffeomorphic smoothings of $`S^4`$ with Yamabe invariant at most $`-8\\sqrt{2}\\,\\pi`$. One has invariant exactly $`-8\\sqrt{2}\\,\\pi`$, attained by no conformal class. This sphere generates a free cyclic submonoid of the connected-sum monoid of oriented smooth homot",
+   "keyword_hits": [],
+   "watched_authors": [],
+   "ai_mentions": []
+  },
+  {
+   "id": "github:openai/math/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026",
+   "source": "openai/math (GitHub)",
+   "url": "https://github.com/openai/math/tree/main/preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026",
+   "title": "The exact Yamabe invariant of an exotic four-sphere",
+   "authors": [
+    "OpenAI (internal model)"
+   ],
+   "abstract": "We construct a smooth homotopy four-sphere with Yamabe invariant $`-8\\sqrt{2}\\,\\pi`$. Every conformal class has strictly smaller Yamabe constant. The sign distinguishes this sphere from the standard one, disproving the smooth four-dimensional Poincaré conjecture. For the upper bound we prove that a nonabelian monopole degree is nonzero modulo three and rule out equality in the resulting scalar curvature estimate by a holonomy argument. For the lower bound we construct metrics that agree on exhausting compact sets with a complete Kähler–Einstein metric on an open surface.",
+   "date": "2026-12-05",
+   "comments": "Result family 381. Exotic four-spheres and the smooth Poincaré conjecture: The smooth four-dimensional Poincaré conjecture is false. Khovanov homology detects exotic four-spheres that require both one- and three-handles in every handle decomposition. It also detects a smoothly knotted two-sphere in standard $`S^4`$ with infinite cyclic knot group. Nonabelian monopole degrees give infinitely many pairwise nondiffeomorphic smoothings of $`S^4`$ with Yamabe invariant at most $`-8\\sqrt{2}\\,\\pi`$. One has invariant exactly $`-8\\sqrt{2}\\,\\pi`$, attained by no conformal class. This sphere generates a free cyclic submonoid of the connected-sum monoid of oriented smooth homot",
+   "keyword_hits": [],
+   "watched_authors": [],
+   "ai_mentions": []
+  },
+  {
+   "id": "github:openai/math/The-connected-sum-monoid-of-smooth-homotopy-four-spheres-December-4-2026",
+   "source": "openai/math (GitHub)",
+   "url": "https://github.com/openai/math/tree/main/preprints/The-connected-sum-monoid-of-smooth-homotopy-four-spheres-December-4-2026",
+   "title": "The connected-sum monoid of smooth homotopy four-spheres",
+   "authors": [
+    "OpenAI (internal model)"
+   ],
+   "abstract": "The connected-sum monoid of oriented smooth homotopy four-spheres contains a free cyclic submonoid and is not finitely generated. We exhibit a sphere whose connected-sum powers are pairwise nondiffeomorphic, and an infinite family in which two sums with no index in common are nondiffeomorphic unless both are empty. Repetitions are allowed, and both distinctions persist after forgetting the orientations of the sums. The result on powers follows from polynomiality of a monopole degree. To distinguish sums, we use collisions of weights in Khovanov theory to recover arithmetic information from knot exteriors even when the decomposition of the manifold is forgotten.",
+   "date": "2026-12-05",
+   "comments": "Result family 381. Exotic four-spheres and the smooth Poincaré conjecture: The smooth four-dimensional Poincaré conjecture is false. Khovanov homology detects exotic four-spheres that require both one- and three-handles in every handle decomposition. It also detects a smoothly knotted two-sphere in standard $`S^4`$ with infinite cyclic knot group. Nonabelian monopole degrees give infinitely many pairwise nondiffeomorphic smoothings of $`S^4`$ with Yamabe invariant at most $`-8\\sqrt{2}\\,\\pi`$. One has invariant exactly $`-8\\sqrt{2}\\,\\pi`$, attained by no conformal class. This sphere generates a free cyclic submonoid of the connected-sum monoid of oriented smooth homot",
+   "keyword_hits": [],
+   "watched_authors": [],
+   "ai_mentions": []
   }
  ],
  "replacements": []

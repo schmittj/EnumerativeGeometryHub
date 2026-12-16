@@ -81,7 +81,7 @@ def run(week: str, engine: str, tree, check_urls: bool = True) -> dict:
             for it in g["items"]:
                 index.append({k: it.get(k) for k in ("id", "url", "title", "authors", "authorship", "evidence",
                                                      "conditional_on", "kind", "human_understanding")}
-                             | {"date": d["date"], "story": g["story"]})
+                             | {"date": d["date"], "story": it.get("story") or g.get("story")})
     w = {"week": week, "range": rng, "published": dt.date.today().isoformat(), "title": raw.get("title", week),
          "intro": raw.get("intro", ""), "sections": raw.get("sections", []), "index": index,
          "meta": {"model": ENGINES[engine][1], "seconds": round(time.time() - t0), "exit": code,

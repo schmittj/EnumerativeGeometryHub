@@ -1107,7 +1107,12 @@
     "tools": [
      "Anthropic Claude Opus 5.5",
      "Lean Lean 4"
-    ]
+    ],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: Primarily AI-generated.\nHuman-understanding declaration: Some parts of this contribution, but not all, have been checked and understood by a human.\nAdditional provenance: Drafted with Claude Opus 5.5 (Anthropic) under the author's direction: the models located the question in the recording of the Buffalo lecture, searched the literature, found the arguments, wrote the Lean file and a first draft of the text. The references were opened on their pages. The statements, the structure of the arguments and the affine case of full faithfulness were read by the author; the affine case is also checked in Lean 4 with Mathlib. The proof of effectivity for quasi-compact morphisms and the counterexample under the ultrafilter hypothesis (strong butterfly points) have not been checked by a specialist."
    },
    "keyword_hits": [],
    "watched_authors": [],
@@ -1150,7 +1155,12 @@
      "OpenAI Codex desktop harness; models gpt-6-astra, gpt-6-sol, gpt-6-luna",
      "Lean Lean 4.34.1 with Mathlib v4.34.1",
      "Anthropic Claude Sonnet 5.5"
-    ]
+    ],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: Primarily AI-generated.\nHuman-understanding declaration: None of this contribution has been checked and understood by any human.\nAdditional provenance: The text of this work is entirely AI-generated; no part of it was written by a human. Section 14 (Software and AI assistance) names the models and harnesses used for each pass, and Appendix A records token counts."
    },
    "keyword_hits": [],
    "watched_authors": [],
@@ -1205,7 +1215,12 @@
      "Anthropic Claude Opus 5.5 (effort max)",
      "Anthropic Claude Fable 5.2 (effort max)",
      "Anthropic Claude Sonnet 5.5 (title reader)"
-    ]
+    ],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: Primarily AI-generated.\nHuman-understanding declaration: None of this contribution has been checked and understood by any human.\nAdditional provenance: Text: AI-authored; none of it was written by a human. The submitter takes responsibility for the veracity of the text.\n\nHow it was produced. The mathematics and the text were produced by GPT-6 Astra (OpenAI), ChatGPT Pro mode in a research run of 7-8 December 2026 on consequences of the uniform statements announced by L. Alpöge and a collaborator, and in its continuation, which joined the planar and higher-dimensional proofs, reconstructed the quadric compactification in a statement-only review, reviewed the whole proof again and checked the computations. Before posting, Claude Opus 5.5 (Anthropic) at effort max read the text, ran the build, literature and format gates, and reworded one attribution sentence of Section 8 so that it names models rather than runs; nothing else was changed. Version 2: Claude Opus 5.5 (Anthropic) at effort max added the credits to Tao and Shaffaf and the published numbering of Corvaja-Turchet-Zannier after an agent of its own read the cited texts. Version 3: Claude Fable 5.2 (Anthropic) at effort max rewrote the paper whole and added the geometric results named in the comments, with their proofs, and the credits at their statements. Before posting, Claude Opus 5.5 (Anthropic), working apart from the writer, checked the credits at their sources, re-derived the key computation and checked the account of the nearest work; a fresh reader, Claude Sonnet 5.5 (Anthropic), given the title alone, said what it claims."
    },
    "keyword_hits": [],
    "watched_authors": [],
@@ -1246,7 +1261,12 @@
      "60J60"
     ],
     "tags": [],
-    "tools": []
+    "tools": [],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: Primarily AI-generated.\nHuman-understanding declaration: None of this contribution has been checked and understood by any human.\nAdditional provenance: GPT-6-Pro was used to work on the mathematical problems and to draft and polish each of the eight parts. Codex was used to assemble the eight parts into a single manuscript."
    },
    "keyword_hits": [
     "quantum (cohomology|k.?theory)"
@@ -1291,7 +1311,12 @@
      "partial transposition",
      "tensor swap"
     ],
-    "tools": []
+    "tools": [],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: A mix of human-written and AI-generated.\nHuman-understanding declaration: Some parts of this contribution, but not all, have been checked and understood by a human.\nAdditional provenance: Large language models (including GPT-6.2/6.3 Astra, Gemini 4, and Claude Fable 5.2) assisted with mathematical exploration, proof structuring, adversarial refereeing, exposition, verification scripts, and Lean 4.36.0 algebraic certificates. Every finite census, symbolic rank computation, and Lean certificate (12 exact-arithmetic Python verifiers and 6 zero-sorry Lean 4.36.0 modules totaling 86 theorems) is archived under concept DOI doi:10.5281/zenodo.24976756 (v2.0.0: doi:10.5281/zenodo.25147307)."
    },
    "keyword_hits": [],
    "watched_authors": [],
@@ -1337,7 +1362,12 @@
      "Anthropic Claude Fable 5.2",
      "Anthropic Claude Opus 5.5",
      "Lean Lean v4.37.0-rc1"
-    ]
+    ],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: A mix of human-written and AI-generated.\nHuman-understanding declaration: Some parts of this contribution, but not all, have been checked and understood by a human.\nAdditional provenance: The proofs, the computations, the Lean formalization and the text were produced with Claude Fable 5.2 and Claude Opus 5.5 (Anthropic), under the direction of the author, who chose the problems, the standards for publication and the checks. The whole manuscript was read by an independent AI reader. The arithmetic of the numerical data (the rules for determinants of weighted trees, the relations, and the enumeration behind Corollary 1.3) is proved in Lean 4 with Mathlib; the geometric facts enter the Lean files as the hypotheses of structures, listed in the appendix. The case N = 9 of Corollary 1.3 rests on published exclusions of the degrees (64,48), some of which are computer calculations."
    },
    "keyword_hits": [],
    "watched_authors": [],
@@ -1376,7 +1406,12 @@
     "tools": [
      "Google Gemini Neon",
      "Lean Lean 4.36.0"
-    ]
+    ],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: A mix of human-written and AI-generated.\nHuman-understanding declaration: Some parts of this contribution, but not all, have been checked and understood by a human.\nAdditional provenance: Developed in collaboration with Google Gemini Neon. All 5 exported theorems proving 792 minimally infinitesimally rigid real SE(3) embeddings of G_1664 and Omega(2.70987^|V|) are unconditionally verified in pure-kernel Lean 4.36.0 strictly on [propext, Classical.choice, Quot.sound] in public GitHub Actions CI, alongside independent 320-digit mpmath verification."
    },
    "keyword_hits": [],
    "watched_authors": [],
@@ -1420,7 +1455,12 @@
     "tools": [
      "OpenAI ChatGPT Sol 6.2",
      "Anthropic Claude Opus 5.5"
-    ]
+    ],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: Primarily AI-generated.\nHuman-understanding declaration: Some parts of this contribution, but not all, have been checked and understood by a human.\nAdditional provenance: The author has read the statements and followed the overall structure of the proofs, but has not checked the arguments line by line."
    },
    "keyword_hits": [],
    "watched_authors": [],
@@ -1462,7 +1502,12 @@
     "tools": [
      "OpenAI ChatGPT",
      "OpenAI Codex"
-    ]
+    ],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: Primarily AI-generated.\nHuman-understanding declaration: Some parts of this contribution, but not all, have been checked and understood by a human.\nAdditional provenance: Yiran Yao formulated the research objective, designed and directed the structured AI-assisted research workflow, provided strategic guidance, challenged proposed approaches, redirected the investigation, and organized the work for public dissemination.\n\nThe workflow emphasized top-down proof planning, explicit proof obligations, adversarial counterexample testing, AI-assisted cross-checks, and reproducible computational certificates.\n\nThe overwhelming majority of the mathematical exploration, proof development, literature searches, computational implementation, verification attempts, and manuscript preparation was performed by OpenAI ChatGPT and its research agents.\n\nThe reported checks do not constitute full independent human verification, external peer review, or kernel-level formal verification. The manuscript explicitly distinguishes completed conditional arguments, supporting mathematical results, and outstanding proof obligations. Yiran Yao is the sole named human contributor and retains responsibility for the manuscript and subsequent corrections."
    },
    "keyword_hits": [],
    "watched_authors": [],
@@ -1510,7 +1555,12 @@
      "SageMath SageMath",
      "Python Python 3 (NumPy)",
      "Singular Singular"
-    ]
+    ],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: Primarily AI-generated.\nHuman-understanding declaration: Some parts of this contribution, but not all, have been checked and understood by a human.\nAdditional provenance: The author, Rafael Amichis Luengo, does not write mathematics. He chose the problem, directed the work, gave ideas in plain words, decided what to pursue and what to publish, and named the theorem. Five of his images served: two gave a mechanism or its place (knocking on a wall with a knuckle named, before any computation, the piece of the degree-20 fourfold at 2 that the surface Z_9 of Theorem G fills; a two-component chemical wall anchor led to the construction in which the surface Z_+ of Theorem H was found), and three gave the organisation of a search whose mechanism came from elsewhere (the lifts and pipes of a tall building for the degree 15; the sevillanas for the degree 35 at 7; the yenka for the family of degrees 5l).\n\nThe proofs, the programs and the text were written by instances of Claude (Anthropic), working in separate roles from written missions: constructors that proposed proofs, built surfaces and wrote programs; a scribe that audited each report, re-ran key computations and assembled the paper; and cold readers with no part in the work. Theorem A was computed twice for m = 6, 10, 12, 14 by two independent readers with different programs, and once for m = 8, 9; Theorems B and D were re-derived by an independent reader, Theorem C by a second one, Theorem F by a cold reader who found the lattice criterion. For Theorems G and H every surface was read by its constructor and by a cold reader with its own programs. Before release of version 4, two further cold readers with new programs re-checked the new parts: the inclusions and degrees of all seven surfaces, the inventories of the open pieces at 2 and 5, the readings of the seven classes (by periods, or by intersection numbers with a feasibility argument that uses no Cohen-Macaulay hypothesis), and the sections on the degrees 15, 35 and 5l (one vital gap, the proof of Lemma Y, supplied; all minor problems corrected). Theorem 5l rests on links read by one or two readers each, as the paper states link by link.\n\nNothing in this paper is checked in a proof assistant. The programs and their logs are in the Zenodo record (four archives). No human expert has refereed this work.\n\nPaper and data: Zenodo, all versions https://doi.org/10.5281/zenodo.23419699 (version 4: https://doi.org/10.5281/zenodo.24948920). This TeX source is the source of the published PDF (30 pages)."
    },
    "keyword_hits": [
     "psi.?class|kappa class|lambda class|hodge (bundle|class|integral)"
@@ -1558,7 +1608,12 @@
     "tools": [
      "OpenAI ChatGPT",
      "Anthropic Claude"
-    ]
+    ],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: Primarily AI-generated.\nHuman-understanding declaration: Some parts of this contribution, but not all, have been checked and understood by a human.\nAdditional provenance: I used OpenAI's ChatGPT to explore mathematical arguments and prepare the manuscript, and Anthropic's Claude to review the manuscript and check selected calculations. I take responsibility for the mathematical content and the final text."
    },
    "keyword_hits": [],
    "watched_authors": [],
@@ -1593,7 +1648,12 @@
      "32S55"
     ],
     "tags": [],
-    "tools": []
+    "tools": [],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: Primarily AI-generated.\nHuman-understanding declaration: Some parts of this contribution, but not all, have been checked and understood by a human.\nAdditional provenance: GPT was used to assist with the research for this paper."
    },
    "keyword_hits": [],
    "watched_authors": [],
@@ -1634,7 +1694,12 @@
      "rational torsion",
      "uniform boundedness"
     ],
-    "tools": []
+    "tools": [],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: Primarily AI-generated.\nHuman-understanding declaration: Some parts of this contribution, but not all, have been checked and understood by a human.\nAdditional provenance: This work was developed through AI-assisted mathematical research using OpenAI models through Codex under the contributor's direction. Claude was used to rewrite and improve the exposition. AI-assisted checks and successful compilation are not independent peer review or formal verification."
    },
    "keyword_hits": [],
    "watched_authors": [],
@@ -1677,7 +1742,12 @@
     ],
     "tools": [
      "OpenAI ChatGPT GPT 6.2"
-    ]
+    ],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: A mix of human-written and AI-generated.\nHuman-understanding declaration: All parts of this contribution have been checked and understood by a human.\nAdditional provenance: This work originated within the author's broader mathematical investigation of the combinatorial and information-theoretic properties of the face lattice of the permutohedron.\n\nThe author originated the research idea, directed the investigation, critically assessed its successive developments and determined which investigative paths to pursue.\n\nChatGPT (OpenAI) served as a mathematical interlocutor throughout the investigation, assisting with mathematical exploration, the development and critical examination of candidate proofs, computation and manuscript preparation.\n\nCodex (OpenAI) contributed to computational implementation, exact enumeration, independent algorithmic verification, selected proof developments including the partition-diagram counting argument, adversarial proof audits and the preparation of reproducibility materials.\n\nThe manuscript underwent successive mathematical and computational audits, including attempts to identify counterexamples, invalid inferences and unsupported bibliographical claims. Independent enumeration algorithms were used to verify the numerical results.\n\nThe principal mathematical theorems are established analytically and do not depend on computational verification.\n\nThe computational source code, numerical datasets, provenance documentation and reproduction instructions are publicly available through Zenodo:\n\nhttps://doi.org/10.5281/zenodo.24958391\n\nAI-assisted proof audits do not constitute independent human peer review. The author retains full responsibility for the scientific content of the work and for any remaining errors."
    },
    "keyword_hits": [],
    "watched_authors": [],
@@ -1722,7 +1792,12 @@
     "tools": [
      "Anthropic Claude Fable 5.2",
      "OpenAI ChatGPT Astra 6.2"
-    ]
+    ],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: Primarily AI-generated.\nHuman-understanding declaration: None of this contribution has been checked and understood by any human.\nAdditional provenance: The document was primarily created with Claude Fable 5.2.\nProofreading was done by Astra 6.2."
    },
    "keyword_hits": [],
    "watched_authors": [],
@@ -1761,7 +1836,12 @@
     "tags": [
      "big Witt vectors， Fermat class，Milnor K-theory，norm residue isomorphism"
     ],
-    "tools": []
+    "tools": [],
+    "status": "published",
+    "withdrawnAt": null,
+    "withdrawalNote": null,
+    "formalizations": [],
+    "provenance": "Text declaration: Primarily human-written.\nHuman-understanding declaration: All parts of this contribution have been checked and understood by a human."
    },
    "keyword_hits": [],
    "watched_authors": [],

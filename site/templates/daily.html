@@ -12,7 +12,7 @@
 
 {% for g in issue.groups %}
 <section class="group">
-  <h2><a href="{{ root }}stories/{{ g.story }}/" title="This story over time">{{ g.title|inline }}</a></h2>
+  <h2>{% if g.story %}<a href="{{ root }}stories/{{ g.story }}/" title="This story over time">{{ g.title|inline }}</a>{% else %}{{ g.title|inline }}{% endif %}</h2>
   {% if g.connection %}<p class="conn">{{ g.connection|inline }}</p>{% endif %}
   {% for it in g['items'] %}{{ m.item(it) }}{% endfor %}
 </section>
