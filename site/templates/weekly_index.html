@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% block main %}
+<h1>Weekly</h1>
+<p class="muted">Every Saturday: the week's developments, read more deeply. <a href="{{ root }}feed.xml">RSS</a></p>
+<ul class="archive">
+{% for w in weeks %}<li><a href="{{ root }}weekly/{{ w.week }}/">{{ w.title }}</a> <span class="small muted">{{ w.range }}</span></li>{% else %}<li class="muted">No newsletter yet.</li>{% endfor %}
+</ul>
+{% endblock %}

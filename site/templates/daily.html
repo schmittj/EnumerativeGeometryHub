@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% import "macros.html" as m %}
+{% block main %}
+<div class="dayhead">
+  <h1>{{ issue.date_long }}</h1>
+  <div class="daynav small">
+    {% if prev_date %}<a href="{{ root }}daily/{{ prev_date }}/">← {{ prev_short }}</a>{% endif %}
+    {% if next_date %}<a href="{{ root }}daily/{{ next_date }}/">{{ next_short }} →</a>{% endif %}
+  </div>
+</div>
+<p class="lede">{{ issue.lede|inline }}</p>
+
+{% for g in issue.groups %}
+<section class="group">
+  <h2><a href="{{ root }}stories/{{ g.story }}/" title="All items in this story">{{ g.title|inline }}</a>{% if g.is_new_story %} <span class="new">new story</span>{% endif %}</h2>
+  {% if g.connection %}<p class="conn">{{ g.connection|inline }}</p>{% endif %}
+  {% for it in g['items'] %}{{ m.item(it, site, issue.date, story_titles) }}{% endfor %}
+</section>
+{% else %}
+<p class="muted">Nothing in scope today.</p>
+{% endfor %}
+
+{% if issue.adjacent %}
+<details class="fold">
+  <summary>Also of interest <span class="count">{{ issue.adjacent|length }}</span></summary>
+  <ul class="lines">
+  {% for a in issue.adjacent %}<li><a href="{{ a.url }}">{{ a.title|inline }}</a> <span class="muted">({{ m.authors(a.authors, 2) }})</span>. {{ a.line|inline }}</li>{% endfor %}
+  </ul>
+</details>
+{% endif %}
+{% if issue.revisions %}
+<details class="fold">
+  <summary>Revised versions <span class="count">{{ issue.revisions|length }}</span></summary>
+  <ul class="lines">
+  {% for a in issue.revisions %}<li><a href="{{ a.url }}">{{ a.title|inline }}</a> <span class="muted">({{ m.authors(a.authors, 2) }})</span>. {{ a.line|inline }}</li>{% endfor %}
+  </ul>
+</details>
+{% endif %}
+{% endblock %}

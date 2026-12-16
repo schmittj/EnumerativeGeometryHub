@@ -1,0 +1,7 @@
+{% extends "base.html" %}
+{% block main %}
+<h1>Archive</h1>
+<ul class="archive">
+{% for d in days %}<li><a href="{{ root }}daily/{{ d.date }}/">{{ d.date_long }}</a> <span class="count">{{ d.n }}</span> <span class="small muted">{{ d.lede|inline }}</span></li>{% endfor %}
+</ul>
+{% endblock %}

@@ -1,0 +1,160 @@
+# What the hub covers. Read by the collectors (prefilter) and shown to the curating agent.
+# Edit by pull request; the agent never changes this file.
+
+title: "Enumerative Geometry & Moduli Digest"
+tagline: "Daily AI-curated news on enumerative geometry and moduli spaces: arXiv, Hexagon, GitHub and more"
+repo: "schmittj/EnumerativeGeometryHub"          # owner/name on GitHub (placeholder until the repo exists)
+site_url: "https://schmittj.github.io/EnumerativeGeometryHub/"
+timezone: "Europe/Zurich"
+
+description: |
+  Core: enumerative geometry and the geometry of moduli spaces, in the sense followed by researchers in
+  Gromov-Witten / Donaldson-Thomas theory and moduli of curves. In particular:
+  tautological rings and cycle classes on moduli of curves (Mbar_{g,n}, M_g, strata of differentials),
+  Pixton's / Faber-Zagier / r-spin relations, double ramification cycles, Hurwitz theory and Hurwitz spaces
+  (enumerative side), psi/kappa/lambda intersection numbers, topological recursion as applied to such numbers,
+  Gromov-Witten, quasimap, Donaldson-Thomas, Pandharipande-Thomas, Gopakumar-Vafa, BPS and Vafa-Witten
+  invariants, sheaf counting on CY3/CY4, Hilbert and Quot schemes of points (enumerative/intersection theory),
+  orbifold and log/relative GW theory, tropical enumerative geometry, mirror symmetry as it bears on counts,
+  quantum cohomology and quantum K-theory, Virasoro constraints, moduli of abelian varieties (tautological /
+  Chow / cohomology), moduli of sheaves and K3 surfaces when enumerative, Brill-Noether theory and Kodaira
+  dimension / birational geometry of moduli of curves (Farkas-type questions), cohomology and Chow rings of
+  moduli spaces (Canning-Larson-type questions), Severi degrees, Welschinger and real enumerative invariants.
+  Adjacent (shown collapsed): moduli of bundles/Higgs bundles, stability conditions without counts, general
+  intersection theory/Chow of other varieties, Hodge theory of moduli, mathematical physics topological
+  strings without a rigorous enumerative statement, combinatorics related to the above.
+  Out: everything else in algebraic geometry (e.g. MMP in general, arithmetic geometry, singularities)
+  unless the paper itself makes an enumerative or moduli-theoretic statement of the above kind.
+
+arxiv:
+  # every new paper and cross-list in these categories is a candidate
+  full: [math.AG]
+  # only papers matching a keyword or a watched author
+  filtered: [math.CO, math.SG, math.GT, math.AT, math.RT, math.NT, math.QA, math.DG, math-ph, hep-th, math.KT]
+  replacements: watched   # report replaced (v2+) versions only for watched authors / followed papers
+
+keywords:   # case-insensitive regular expressions, matched in title + abstract
+  - "moduli (space|stack)s? of (stable |pointed |smooth |nodal |)curves"
+  - '\\(overline|bar)\{?(\\mathcal\{?)?M'
+  - "gromov.?witten"
+  - "donaldson.?thomas"
+  - "pandharipande.?thomas|stable pairs"
+  - "gopakumar.?vafa|\\bBPS (invariant|state|count)"
+  - "vafa.?witten"
+  - "tautological (ring|class|relation|cycle)"
+  - "pixton|faber.?zagier|\\br.?spin"
+  - "double ramification"
+  - "hurwitz (number|space|theory|cycle)"
+  - 'psi.?class|kappa class|lambda class|hodge (bundle|class|integral)'
+  - "intersection numbers? on|witten.?kontsevich|kontsevich.?witten"
+  - "enumerative"
+  - "curve counting|counting curves|counts? of (rational )?curves"
+  - "quasimap"
+  - "quantum (cohomology|k.?theory)"
+  - "mirror symmetry"
+  - "topological recursion"
+  - "virasoro constraint"
+  - "hilbert schemes? of points|quot schemes?"
+  - "calabi.?yau (3|three|4|four).?folds?"
+  - "tropical (curve|enumerat|moduli|hurwitz)"
+  - "brill.?noether"
+  - "severi (degree|variet)"
+  - "welschinger"
+  - "stable maps?"
+  - "moduli of (abelian varieties|principally polarized|k3|sheaves|stable sheaves)"
+  - '\\mathcal\{?A\}?_\{?g|\bA_g\b'
+  - "chow ring|cohomology ring of (the )?moduli"
+  - "strata of (abelian |quadratic |)differentials|k.?differentials"
+  - "log (gromov|calabi|geometry)|relative gromov"
+  - "orbifold (gromov|quantum)"
+
+# Watched authors: used only to guarantee recall in filtered categories and to report revisions;
+# inclusion is still decided by relevance. Full names; matched on first initial + surname, so that
+# common surnames (Li, Chen, Lee, ...) only match with the right first initial AND first name start.
+watch_authors:
+  - Rahul Pandharipande
+  - Aaron Pixton
+  - Samir Canning
+  - Hannah Larson
+  - Gavril Farkas
+  - Hsian-Hua Tseng
+  - Renzo Cavalieri
+  - Johannes Schmitt
+  - Bochao Kong
+  - Dan Petersen
+  - Carel Faber
+  - Felix Janda
+  - Georg Oberdieck
+  - Andrei Okounkov
+  - Davesh Maulik
+  - Richard Thomas
+  - Younghan Bae
+  - Carl Lian
+  - Aitor Iribar Lopez
+  - David Holmes
+  - Sam Molcho
+  - Dhruv Ranganathan
+  - Dawei Chen
+  - Martin Möller
+  - Tom Graber
+  - Dimitri Zvonkine
+  - Alexandr Buryak
+  - Sergey Shadrin
+  - Alessandro Giacchetto
+  - Danilo Lewański
+  - Paul Norbury
+  - Alessandro Chiodo
+  - Yongbin Ruan
+  - Tom Coates
+  - Hiroshi Iritani
+  - Alexander Givental
+  - Denis Nesterov
+  - Yannik Schüler
+  - Thomas Blomme
+  - Mark Gross
+  - Bernd Siebert
+  - Yukinobu Toda
+  - Jim Bryan
+  - Martijn Kool
+  - Chiu-Chu Melissa Liu
+  - Aleksey Zinger
+  - John Pardon
+  - Yalong Cao
+  - Samuel Grushevsky
+  - Klaus Hulek
+  - Aaron Bertram
+  - Young-Hoon Kiem
+  - Jun Li
+  - Dominic Joyce
+  - Miguel Moreira
+  - Woonam Lim
+  - Pierrick Bousseau
+  - Michel van Garrel
+  - Navid Nabijou
+  - Luca Battistella
+  - Andrea Brini
+  - Honglu Fan
+  - Yuan-Pin Lee
+  - Jonathan Wise
+  - Dan Abramovich
+  - Martin Ulirsch
+  - Hannah Markwig
+  - Elise Goujard
+  - Adrien Sauvaget
+  - Gilberto Bini
+  - Joe Harris
+  - David Jensen
+  - Sam Payne
+  - Melody Chan
+  - Søren Galatius
+  - Siddarth Kannan
+  - Robert Lazarsfeld
+  - Marian Aprodu
+
+# Non-arXiv sources polled by the collectors
+hexagon:
+  subjects: [math.AG]   # every work with this subject or cross-list; others only on a keyword match
+github:
+  repos: [openai/math, mathcommunity/oai-math-revised]
+# Personal pages / project pages whose new links are reported (diffed between runs)
+watch_pages: []

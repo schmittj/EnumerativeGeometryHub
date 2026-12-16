@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% import "macros.html" as m %}
+{% block main %}
+<h1>{{ story.title|inline }}</h1>
+{% if story.summary %}<p class="lede">{{ story.summary|inline }}</p>{% endif %}
+{% if story.state %}<div class="state">{{ story.state }}</div>{% endif %}
+<ol class="timeline" reversed>
+{% for it in story['items']|reverse %}
+<li><span class="muted small"><a href="{{ root }}daily/{{ it.date }}/#{{ it.id|replace(':', '-')|replace('/', '-') }}">{{ it.date }}</a></span>
+  {% if it.authorship == 'ai-generated' %}<span class="pill ai" title="AI-generated">AI</span>{% elif it.authorship == 'ai-assisted' %}<span class="pill aia" title="AI-assisted">AI-assisted</span>{% endif %}
+  <a href="{{ it.url }}">{{ it.title|inline }}</a>
+  <div class="small">{{ it.takeaway|inline }}</div></li>
+{% endfor %}
+</ol>
+{% endblock %}

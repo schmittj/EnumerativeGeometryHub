@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page_title %}{{ page_title }} · {% endif %}{{ site.title }}</title>
+<meta name="description" content="{{ site.tagline }}">
+<link rel="stylesheet" href="{{ root }}static/style.css">
+<link rel="stylesheet" href="{{ root }}static/katex/katex.min.css">
+<link rel="alternate" type="application/atom+xml" title="{{ site.title }}" href="{{ root }}feed.xml">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="{{ root }}">{{ site.short }}</a>
+  <nav>
+    <a href="{{ root }}"{% if nav == 'today' %} aria-current="page"{% endif %}>Today</a>
+    <a href="{{ root }}weekly/"{% if nav == 'weekly' %} aria-current="page"{% endif %}>Weekly</a>
+    <a href="{{ root }}stories/"{% if nav == 'stories' %} aria-current="page"{% endif %}>Stories</a>
+    <a href="{{ root }}archive/"{% if nav == 'archive' %} aria-current="page"{% endif %}>Archive</a>
+    <a href="{{ root }}about/"{% if nav == 'about' %} aria-current="page"{% endif %}>About</a>
+  </nav>
+</header>
+{% if banner %}<div class="banner">{{ banner }}</div>{% endif %}
+<main>
+{% block main %}{% endblock %}
+</main>
+<footer>
+  <a href="{{ site.issue_base }}?template=suggest.yml">Suggest a paper</a> ·
+  <a href="{{ site.issue_base }}?template=feedback.yml">Feedback</a> ·
+  <a href="{{ root }}feed.xml">RSS</a> ·
+  <a href="{{ root }}about/">About &amp; disclaimers</a>
+  {% if footer_note %}<div class="muted small">{{ footer_note }}</div>{% endif %}
+</footer>
+<script defer src="{{ root }}static/katex/katex.min.js"></script>
+<script defer src="{{ root }}static/katex/contrib/auto-render.min.js"></script>
+<script defer src="{{ root }}static/site.js"></script>
+</body>
+</html>

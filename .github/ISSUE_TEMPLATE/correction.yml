@@ -1,0 +1,23 @@
+name: Correct a summary
+description: Something in an item is wrong (a hypothesis, attribution, provenance label, link, ...).
+title: "[correction] "
+labels: ["correction"]
+body:
+  - type: input
+    id: item
+    attributes:
+      label: Item
+      description: Filled in automatically when you come from the site.
+    validations:
+      required: true
+  - type: input
+    id: issue
+    attributes:
+      label: Issue date
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong, and what is right?
+      description: A source (paper, theorem number, link) helps.
+    validations:
+      required: true

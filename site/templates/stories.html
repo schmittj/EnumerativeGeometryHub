@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block main %}
+<h1>Stories</h1>
+<p class="muted">Lines of work followed across days, most recently active first.</p>
+<ul class="stories">
+{% for s in stories %}
+<li><a href="{{ root }}stories/{{ s.slug }}/">{{ s.title|inline }}</a> <span class="count">{{ s['items']|length }}</span> <span class="muted small">· {{ s.updated }}</span>
+  {% if s.summary %}<div class="small">{{ s.summary|inline }}</div>{% endif %}</li>
+{% endfor %}
+</ul>
+{% endblock %}

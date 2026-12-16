@@ -1,0 +1,1772 @@
+{
+ "date": "2026-12-09",
+ "window": [
+  "2026-12-08",
+  "2026-12-09"
+ ],
+ "generated": "2026-12-16T12:22:10+00:00",
+ "counts": {
+  "candidates": 60,
+  "replacements": 0
+ },
+ "errors": [],
+ "candidates": [
+  {
+   "id": "arxiv:2612.11775",
+   "source": "arXiv",
+   "arxiv_id": "2612.11775",
+   "url": "https://arxiv.org/abs/2612.11775",
+   "title": "The integral Hodge conjecture for one-cycles on rationally connected varieties",
+   "authors": [
+    "Wenchuan Hu",
+    "Peihan Wu"
+   ],
+   "abstract": "We prove the integral Hodge conjecture for one-cycles on smooth projective rationally connected complex varieties in every dimension,including torsion classes.",
+   "categories": [
+    "math.AG"
+   ],
+   "comments": "13 this http URL welcome",
+   "journal_ref": "",
+   "announce_type": "new",
+   "date": "2026-12-09",
+   "keyword_hits": [],
+   "watched_authors": [],
+   "ai_mentions": []
+  },
+  {
+   "id": "arxiv:2612.11829",
+   "source": "arXiv",
+   "arxiv_id": "2612.11829",
+   "url": "https://arxiv.org/abs/2612.11829",
+   "title": "One-Parameter Subgroup Weight Filters and Extension Criteria for Differential Forms on the Nilpotent Cone",
+   "authors": [
+    "Greg L. A. Weiler"
+   ],
+   "abstract": "For the nilpotent cone $\\mathcal{N} \\subset \\mathfrak{sl}(k,\\mathbb{C})$ ($k \\ge 3$) with regular orbit $\\mathcal{O}_{\\mathrm{reg}}$ and Springer resolution $\\widetilde{\\mathcal{N}} \\to \\mathcal{N}$, pulling back positive-degree closed left-$\\mathrm{SU}(k)$-invariant forms from $\\mathrm{SU}(k)/T$ along the Springer--Iwasawa map makes them exact on $\\mathcal{O}_{\\mathrm{reg}}$, yet no interior primitive of a non-trivial class in $\\mathrm{H}^*(\\mathrm{SU}(k)/T;\\mathbb{C})$ extends smoothly to $\\mathcal{N}$ or lifts smoothly to $\\widetilde{\\mathcal{N}}$. Simultaneously, intersection-cohomological acyclicity forces local $L^2$-acyclicity near $\\partial\\mathcal{O}_{\\mathrm{reg}}$. We analyze and classify these smooth and $L^2$ boundary obstructions algebraically via explicit differential forms. Localizing along the open dense subregular stratum via a Slodowy slice reduces the leading boundary analysis to the punctured Kleinian surface $X_0^\\circ \\cong (\\mathbb{C}^2 \\setminus \\{0\\})/\\mu_k$ with Slodowy's contracting $\\mathbb{C}^\\times$-action $\\rho(t)$ and a conical quotient metric. This action yields raywise Laurent expansions for flag pullbacks and a radial weight filter giving sharp criteria for pointwise boundedness and local $L^2$-integrability of uniformly radially expandable forms, necessary weight bounds for smooth extension, and an explicit radial Euler homotopy realizing local $L^2$-acyclicity on $\\rho(t)$-finite forms in degrees $p \\ge 2$. We evaluate the filter explicitly for $\\mathfrak{sl}(3,\\mathbb{C})$ ($p = 2, 3, 4$) and extend it, along with the $L^2$-threshold, uniformly to all simple complex Lie algebras.",
+   "categories": [
+    "math.AG",
+    "math.DG",
+    "math.RT"
+   ],
+   "comments": "89 pages",
+   "journal_ref": "",
+   "announce_type": "new",
+   "date": "2026-12-09",
+   "keyword_hits": [],
+   "watched_authors": [],
+   "ai_mentions": []
+  },
+  {
+   "id": "arxiv:2612.12027",
+   "source": "arXiv",
+   "arxiv_id": "2612.12027",
+   "url": "https://arxiv.org/abs/2612.12027",
+   "title": "Morin's Theorem on linear spaces",
+   "authors": [
+    "Izzet Coskun",
+    "Eric Riedl"
+   ],
+   "abstract": "In this paper, we study families of k-planes in P^n such that any two members intersect in a linear space of dimension at least j. We construct examples of such families and give an account of the celebrated theorem of Morin which classifies all maximal families of incident planes in P^n. We provide several generalizations of Morin's theorem to higher-dimensional linear spaces, and obtain structural and numerical constraints on maximal intersecting families.",
+   "categories": [
+    "math.AG"
+   ],
+   "comments": "",
+   "journal_ref": "",
+   "announce_type": "new",
+   "date": "2026-12-09",
+   "keyword_hits": [],
+   "watched_authors": [],
+   "ai_mentions": []
+  },
+  {
+   "id": "arxiv:2612.12123",
+   "source": "arXiv",
+   "arxiv_id": "2612.12123",
+   "url": "https://arxiv.org/abs/2612.12123",
+   "title": "K3 surfaces of BHK type with purely nonsymplectic automorphisms",
+   "authors": [
+    "Kyle Markham",
+    "Joseph E. Marrow",
+    "Nathan Priddis"
+   ],
+   "abstract": "In a recent article, Brandhorst classified the K3 surfaces that are uniquely determined by a purely non-symplectic automorphism, namely those admitting a purely non-symplectic automorphism of order $n$ whose transcendental lattice has rank $\\varphi(n)$. On the other hand, K3 surfaces of BHK type play a central role in the study of mirror symmetry for K3 surfaces, and many of them carry natural purely non-symplectic automorphisms. It is therefore natural to ask which of the uniquely determined K3 surfaces are of BHK type. In this article we show that the two classes coincide: every K3 surface uniquely determined by a purely non-symplectic automorphism is of BHK type, and conversely, every invertible polynomial for one of the 95 weight systems of Reid and Yonemura yields such a surface.",
+   "categories": [
+    "math.AG"
+   ],
+   "comments": "39 pages, some figures, 11 Tables",
+   "journal_ref": "",
+   "announce_type": "new",
+   "date": "2026-12-09",
+   "keyword_hits": [
+    "mirror symmetry"
+   ],
+   "watched_authors": [],
+   "ai_mentions": []
+  },
+  {
+   "id": "arxiv:2612.12165",
+   "source": "arXiv",
+   "arxiv_id": "2612.12165",
+   "url": "https://arxiv.org/abs/2612.12165",
+   "title": "Whitehouse representations and canonical forms",
+   "authors": [
+    "Colin Crowley",
+    "Nicholas Proudfoot"
+   ],
+   "abstract": "We introduce the $\\Delta$-algebra of a hyperplane arrangement and prove that it is isomorphic to the dual internal zonotopal algebra. We refer to the top-degree piece as the Whitehouse representation of the automorphism group of the arrangement, as it generalizes the Whitehouse representation of $S_n$. We construct inclusions of the Whitehouse representation into both the Orlik--Terao algebra and the Orlik--Solomon algebra. As an application, we show that the restriction of the Whitehouse representation to the stabilizer of a hyperplane is a permutation representation with basis given by canonical forms of chambers. This generalizes the statement that the Whitehouse representation of $S_n$ restricts to the regular representation of $S_{n-2}$.",
+   "categories": [
+    "math.CO",
+    "math.AG"
+   ],
+   "comments": "27 pages. Comments welcome!",
+   "journal_ref": "",
+   "announce_type": "new",
+   "date": "2026-12-09",
+   "keyword_hits": [],
+   "watched_authors": [],
+   "ai_mentions": []
+  },
+  {
+   "id": "arxiv:2612.12205",
+   "source": "arXiv",
+   "arxiv_id": "2612.12205",
+   "url": "https://arxiv.org/abs/2612.12205",
+   "title": "Global stability of compact leaves of holomorphic foliations",
+   "authors": [
+    "Javier Ribón"
+   ],
+   "abstract": "Consider a codimension $2$ holomorphic foliation $\\mathcal{F}$ in a complex manifold $M$ whose leaves are compact sets. We show that there exists a $\\mathcal{F}$-invariant compact analytic subset $V$ of $M$ of codimension at most $1$ such that the restriction $\\mathcal{F}_{V}$ is stable, i.e. every leaf has a neighborhood base of invariant sets. This a positive result in the study of the periodic orbit conjecture since its thesis is satisfied for the non-trivial $\\mathcal{F}$-invariant compact analytic set $V$. Moreover, we describe the set of compact leaves of a regular holomorphic foliation in a compact Kähler manifold for any codimension. It is a countable union $\\cup V_j$ of compact analytic sets such that $\\mathcal{F}_{V_j}$ is stable for any of them. We show stronger results for closed leaves foliations and in particular for compact foliations. The main concept introduced in the paper is the torsion locus of a compact leaf $\\mathcal{L}$. It is a semi-local concept that we globalize by studying its dependence with respect to the base leaf $\\mathcal{L}$ and its variation along continuous families.",
+   "categories": [
+    "math.CV",
+    "math.AG",
+    "math.CA",
+    "math.DS"
+   ],
+   "comments": "35 pages",
+   "journal_ref": "",
+   "announce_type": "new",
+   "date": "2026-12-09",
+   "keyword_hits": [],
+   "watched_authors": [],
+   "ai_mentions": []
+  },
+  {
+   "id": "arxiv:2612.12261",
+   "source": "arXiv",
+   "arxiv_id": "2612.12261",
+   "url": "https://arxiv.org/abs/2612.12261",
+   "title": "The unimodular degree and the $w$-index of a Kac-Moody root system",
+   "authors": [
+    "Edward Richmond",
+    "Kirill Zainoulline"
+   ],
+   "abstract": "We extend the unimodular degree, a combinatorial analogue of the canonical dimension, to arbitrary generalized Cartan matrices and prove that it is always finite. For each element $w$ of the Weyl group we introduce a $w$-index, which in finite type recovers the Grothendieck torsion index when $w$ is the longest element. Using the $1$-chain and $2$-chain methods, previously developed for finite root systems, we obtain explicit lower bounds for the unimodular degree in all affine types. We also obtain modular upper bounds in terms of the top degree of the associated coinvariant algebra over $\\mathbb{F}_p$; these extend the finite-type bounds given by canonical $p$-dimensions. In rank two we compute the unimodular degree and express every $w$-index as a product of dihedral polynomials and a power of the gcd of the off-diagonal Cartan entries.",
+   "categories": [
+    "math.RT",
+    "math.AG"
+   ],
+   "comments": "23 pages, 2 tables, 1 script",
+   "journal_ref": "",
+   "announce_type": "new",
+   "date": "2026-12-09",
+   "keyword_hits": [],
+   "watched_authors": [],
+   "ai_mentions": []
+  },
+  {
+   "id": "arxiv:2612.12265",
+   "source": "arXiv",
+   "arxiv_id": "2612.12265",
+   "url": "https://arxiv.org/abs/2612.12265",
+   "title": "G-cellular motivic spaces",
+   "authors": [
+    "Joshua Ham",
+    "Mircea Voineagu"
+   ],
+   "abstract": "In this paper we study a notion of stably $G-$motivic cellularity for a finite abelian group $G$ over a field $k$ with $char(k)\\nmid |G|$. We give examples of $G-$smooth schemes that are stably $G-$cellular and we show that the $G-$spectrum that defines $G-$equivariant algebraic K-theory is a stably $G-$cellular spectrum for a finite abelian group $G$ over a field $k$ with $char(k)\\nmid |G|$ and $k$ contains a $|G|^{th}$ primitive root of unity. In the end, we use $C_2-$cellularity and methods of Dugger-Isaksen to deduce Künneth theorems for a $C_2-$motivic ring spectrum and obtain new computations.",
+   "categories": [
+    "math.KT",
+    "math.AG",
+    "math.AT"
+   ],
+   "comments": "24 pages; to appear in Homology, Homotopy Appl",
+   "journal_ref": "",
+   "announce_type": "new",
+   "date": "2026-12-09",
+   "keyword_hits": [],
+   "watched_authors": [],
+   "ai_mentions": []
+  },
+  {
+   "id": "arxiv:2612.12301",
+   "source": "arXiv",
+   "arxiv_id": "2612.12301",
+   "url": "https://arxiv.org/abs/2612.12301",
+   "title": "The dimension growth conjecture in degree three",
+   "authors": [
+    "Junbin Huang",
+    "Chunhui Liu"
+   ],
+   "abstract": "In this article, we will prove the dimension growth conjecture of degree three over a number field, which gives a completed response to this conjecture proposed by Heath-Brown and Serre.",
+   "categories": [
+    "math.NT",
+    "math.AG"
+   ],
+   "comments": "257 pages in total. The proof presented in this paper was developed with the assistance of ChatGPT 6.2. The main results of this paper have been formally verified in Lean~4; the corresponding source files are available at \\url{ this https URL }. Any comments are welcome",
+   "journal_ref": "",
+   "announce_type": "new",
+   "date": "2026-12-09",
+   "keyword_hits": [],
+   "watched_authors": [
+    "Chunhui Liu"
+   ],
+   "ai_mentions": [
+    "comments: …n total. The proof presented in this paper was developed with the assistance of ChatGPT 6.2. The main results of this paper have been formally verified in Lean~4; the …"
+   ]
+  },
+  {
+   "id": "arxiv:2612.12309",
+   "source": "arXiv",
+   "arxiv_id": "2612.12309",
+   "url": "https://arxiv.org/abs/2612.12309",
+   "title": "The ADHM construction as an equivalence of derived categories",
+   "authors": [
+    "Søren Gammelgaard"
+   ],
+   "abstract": "We define the category of freely framable sheaves on $\\mathbb P^2$, and show that this category is derived equivalent to the category of modules of the ADHM quiver algebra. We also show that this derived equivalence is realised through HRS-tilting with respect to explicit torsion theories in either category.",
+   "categories": [
+    "math.AG",
+    "math.RT"
+   ],
+   "comments": "30 pages, comments welcome v2: corrected mistaken cross-references, several other small fixes",
+   "journal_ref": "",
+   "announce_type": "new",
+   "date": "2026-12-09",
+   "keyword_hits": [],
+   "watched_authors": [],
+   "ai_mentions": []
+  },
+  {
+   "id": "arxiv:2612.12348",
+   "source": "arXiv",
+   "arxiv_id": "2612.12348",
+   "url": "https://arxiv.org/abs/2612.12348",
+   "title": "Hyperbolicity thresholds for hypersurfaces in rational homogeneous spaces of Picard number one",
+   "authors": [
+    "Minseong Kwon",
+    "Haesong Seo"
+   ],
+   "abstract": "Let $X$ be a rational homogeneous space of Picard number one with $\\dim X \\ge 5$. Denote by $F_{1}(X)$ the Hilbert scheme of lines on $X$ in the minimal embedding. We prove that very general hypersurfaces of degree $d$ in $X$ are Demailly hyperbolic if and only if $d \\ge \\dim F_{1}(X)$, provided that $X = \\operatorname{Aut}^{0}(X)/P$ where $P$ is a maximal parabolic subgroup associated to a long simple root. The same result holds for the Lang hyperbolicity. This applies to all $X$ but $\\operatorname{Sp}_{2r}/P_{i}$ ($2 \\le i \\le r-1$) and $F_{4}/P_{i}$ ($i=3,\\,4$).",
+   "categories": [
+    "math.AG"
+   ],
+   "comments": "20 pages, 2 tables",
+   "journal_ref": "",
+   "announce_type": "new",
+   "date": "2026-12-09",
+   "keyword_hits": [],
+   "watched_authors": [],
+   "ai_mentions": []
+  },
+  {
+   "id": "arxiv:2612.12428",
+   "source": "arXiv",
+   "arxiv_id": "2612.12428",
+   "url": "https://arxiv.org/abs/2612.12428",
+   "title": "Fillings of complete Kähler-Einstein metrics",
+   "authors": [
+    "Ching-Hsien Lee",
+    "Chi Li",
+    "Wenfei Liu"
+   ],
+   "abstract": "We give a metric interpretation of Alexeev-Liu's construction of the volume accumulation phenomenon. Let $X$ be a normal projective log canonical surface and $B$ be a reduced simple normal crossings divisor in the smooth locus of $X$ such that $K_X + B$ is ample. Under explicit hypotheses on boundary blow-ups and contractions, the canonical Kähler-Einstein metrics on the resulting models with ample canonical divisors, pulled back to the complement of $B$ and the non-klt points of $X$, converge smoothly on compact subsets to its complete Kähler--Einstein metric of Poincaré type along $B$. Such metric convergence is the Kähler-Einstein analogue of Thurston's Dehn filling construction for complete hyperbolic manifolds.",
+   "categories": [
+    "math.DG",
+    "math.AG"
+   ],
+   "comments": "",
+   "journal_ref": "",
+   "announce_type": "new",
+   "date": "2026-12-09",
+   "keyword_hits": [],
+   "watched_authors": [],
+   "ai_mentions": []
+  },
+  {
+   "id": "arxiv:2612.12479",
+   "source": "arXiv",
+   "arxiv_id": "2612.12479",
+   "url": "https://arxiv.org/abs/2612.12479",
+   "title": "Lifting representations of fundamental groups",
+   "authors": [
+    "Luke Wiljanen"
+   ],
+   "abstract": "We prove a lifting theorem for residual representations of geometric étale fundamental groups of geometrically connected varieties over characteristic zero fields. We also show a Galois reduction theorem for representations of the étale fundamental groups of a Godeaux-Serre variety with split fundamental exact sequence for all but finitely many residual characteristics.",
+   "categories": [
+    "math.NT",
+    "math.AG"
+   ],
+   "comments": "27 pages",
+   "journal_ref": "",
+   "announce_type": "new",
+   "date": "2026-12-09",
+   "keyword_hits": [],
+   "watched_authors": [],
+   "ai_mentions": []
+  },
+  {
+   "id": "arxiv:2612.12634",
+   "source": "arXiv",
+   "arxiv_id": "2612.12634",
+   "url": "https://arxiv.org/abs/2612.12634",
+   "title": "Nagata's conjecture and multipoint Seshadri constants via Newton--Okounkov bodies",
+   "authors": [
+    "Atsushi Ito"
+   ],
+   "abstract": "We give an exposition of OpenAI's papers on multipoint Seshadri constants from the viewpoint of Newton--Okounkov bodies. In arbitrary dimension and characteristic, we give an explicit bound $r_0$ such that the $r$-point Seshadri constant attains the volume bound for every $r\\geq r_0$. In particular, we deduce Nagata's conjecture in every characteristic.",
+   "categories": [
+    "math.AG"
+   ],
+   "comments": "35 pages. v2: Added a reference to Jihao Liu's independent work on Nagata's conjecture in arbitrary characteristic",
+   "journal_ref": "",
+   "announce_type": "new",
+   "date": "2026-12-09",
+   "keyword_hits": [],
+   "watched_authors": [],
+   "ai_mentions": [
+    "abstract: …We give an exposition of OpenAI's papers on multipoint Seshadri constants from the viewpoint of Newton--Okounko…"
+   ]
+  },
+  {
+   "id": "arxiv:2612.12644",
+   "source": "arXiv",
+   "arxiv_id": "2612.12644",
+   "url": "https://arxiv.org/abs/2612.12644",
+   "title": "Spectra of centered adjacency tensors of Erdős--Rényi random uniform hypergraphs",
+   "authors": [
+    "Chunmeng Liu",
+    "Changjiang Bu"
+   ],
+   "abstract": "Let $r\\ge 2$ be a fixed even integer, and let $G\\sim G^{(r)}(n,p)$ be an Erdős--Rényi random $r$-uniform hypergraph with fixed $p\\in(0,1)$. We prove a high-probability two-sided bound of the largest $H$-eigenvalue, the smallest $H$-eigenvalue, and the spectral radius of the centered adjacency tensor $\\mathcal W=\\mathcal A_G-p\\mathcal K_n^{(r)}$. We also study a planted-clique model on $n$ vertices: for a deterministic set $Q\\subset\\{1,\\ldots,n\\}$ with $|Q|=k$, every $r$-subset of $Q$ is an edge and every other $r$-subset is present independently with probability $p$. Let $\\mathcal T_Q$ be its centered adjacency tensor. We establish stability estimates for vectors $\\mathbf x$ with $\\|\\mathbf x\\|_r=1$ that nearly attain $R(\\mathcal T_Q)=\\max_{\\|\\mathbf y\\|_r=1}|\\mathcal T_Q\\mathbf y^r|$, that is, $|\\mathcal T_Q\\mathbf x^r|\\ge R(\\mathcal T_Q)-\\eta$ for some $\\eta\\ge0$. When $k/\\sqrt n\\to\\infty$ and $\\eta=o(k^{r-1})$, with high probability, every such vector satisfies \\[ \\bigl\\||\\mathbf x|-k^{-1/r}\\mathbf 1_Q\\bigr\\|_r\\to0, \\] where $\\mathbf 1_Q\\in\\mathbb R^n$ denotes the indicator vector of $Q$. Moreover, the $k$ vertices corresponding to the largest coordinates of $|\\mathbf x|$ recover most of $Q$.",
+   "categories": [
+    "math.CO",
+    "math.SP"
+   ],
+   "comments": "32 pages",
+   "journal_ref": "",
+   "announce_type": "new",
+   "date": "2026-12-09",
+   "keyword_hits": [
+    "\\\\mathcal\\{?A\\}?_\\{?g|\\bA_g\\b"
+   ],
+   "watched_authors": [
+    "Chunmeng Liu"
+   ],
+   "ai_mentions": []
+  },
+  {
+   "id": "arxiv:2612.12647",
+   "source": "arXiv",
+   "arxiv_id": "2612.12647",
+   "url": "https://arxiv.org/abs/2612.12647",
+   "title": "Uniqueness of tangent currents for positive plurisubharmonic currents",
+   "authors": [
+    "Zhangchi Chen",
+    "Viet-Anh Nguyen",
+    "Guokuan Shao"
+   ],
+   "abstract": "Let $X$ be a complex manifold of dimension $k,$ and let $V\\subset X$ be a Kähler submanifold of dimension $l,$ and let $B\\subset V$ be a piecewise $\\Cc^2$-smooth domain. Let $T$ be a positive plurisubharmonic current of bidegree $(p,p)$ in $X$ such that $ T$ satisfies a mild reasonable assumption in a neighborhood of $\\partial B$ in $X$ and that the $j$-th average mean $\\nu_j( T, B,r)$ for every $j$ with $\\max(0,l-p)\\leq j\\leq \\min(l,k-p) $ converges sufficiently fast to the $j$-th generalized Lelong number $\\nu_j(T, B )$ as $r$ tends to $0$ so that $r^{-1}(\\nu_j(T, B,r)-\\nu_j( T,B))$ is locally integrable near $r=0.$ Then we show that $T$ admits a unique tangent current along $B.$ Our result may be viewed as a natural generalization of Dabbek-Ghiloufi-Hbil's criterion from the case $l=0$ to the case $l>0.$ It may also be regarded as a very strong and effective generalization of a criterion (only) for positive closed currents which the second named author obtained jointly with Truong in February 2025. As an application, we provide a sufficient condition to define the intersection of any positive closed currents (of arbitrary bidegree) with a positive pluriharmonic current on a compact Kähler manifold in the sense of the theory of tangent and density currents.",
+   "categories": [
+    "math.CV",
+    "math.AG",
+    "math.DG"
+   ],
+   "comments": "86 pages",
+   "journal_ref": "",
+   "announce_type": "new",
+   "date": "2026-12-09",
+   "keyword_hits": [],
+   "watched_authors": [],
+   "ai_mentions": []
+  },
+  {
+   "id": "arxiv:2612.12782",
+   "source": "arXiv",
+   "arxiv_id": "2612.12782",
+   "url": "https://arxiv.org/abs/2612.12782",
+   "title": "Intersections of two quadrics in $\\mathbf P^5$ and $\\mathbf P^6$",
+   "authors": [
+    "Dasheng Wei"
+   ],
+   "abstract": "Let $k$ be a number field. We prove the Hasse principle and weak approximation for smooth proper models of geometrically integral, non-conical complete intersections of two quadrics in $mathbf P^6_k$. We also prove weak approximation with the Brauer--Manin obstruction for smooth proper models of \\emph{singular}, geometrically integral, non-conical complete intersections of two quadrics in $mathbf P^5_k$.",
+   "categories": [
+    "math.NT",
+    "math.AG"
+   ],
+   "comments": "23 pages",
+   "journal_ref": "",
+   "announce_type": "new",
+   "date": "2026-12-09",
+   "keyword_hits": [],
+   "watched_authors": [],
+   "ai_mentions": []
+  },
+  {
+   "id": "arxiv:2612.13018",
+   "source": "arXiv",
+   "arxiv_id": "2612.13018",
+   "url": "https://arxiv.org/abs/2612.13018",
+   "title": "Fan symmetries and exceptional collections on toric Fano varieties",
+   "authors": [
+    "Bernd Johannes Wuebben"
+   ],
+   "abstract": "Every smooth projective complex toric Fano variety $X$ admits a full exceptional collection in $D^b\\mathrm{Coh}(X)$ permuted by the automorphism group of its fan. Each object admits a linearization under its stabilizer, answering the question of Castravet and Tevelev for actions induced by fan automorphisms on $X$. We construct a fixed semisimple point of big quantum cohomology where, for each admissible lifted phase, the individual classes of such a collection form the integral Gamma asymptotic basis indexed by the primitive idempotents. Distinct objects with the same Euler eigenvalue are mutually orthogonal in every degree. We compare two mirror equivalences on the same Lefschetz thimbles. One identifies the fan action with toric pullback, and the other determines the individual classes by tests against disks associated with ample polytopes. The objects have models on the split variety over $\\mathbb Q$. On each characteristic-zero form their Galois orbits give a semiorthogonal decomposition into categories of perfect modules over division algebras. Where the number of distinct Euler eigenvalues on the nonarchimedean fixed quantum base is maximal, the reduced Euler cover is the quotient of the primitive-idempotent cover by the fan group. Monodromy orbits in a fibre of this quotient index the local equivariant Hodge atoms.",
+   "categories": [
+    "math.AG"
+   ],
+   "comments": "64 pages, 1 figure",
+   "journal_ref": "",
+   "announce_type": "new",
+   "date": "2026-12-09",
+   "keyword_hits": [
+    "quantum (cohomology|k.?theory)"
+   ],
+   "watched_authors": [],
+   "ai_mentions": []
+  },
+  {
+   "id": "arxiv:2612.13019",
+   "source": "arXiv",
+   "arxiv_id": "2612.13019",
+   "url": "https://arxiv.org/abs/2612.13019",
+   "title": "Circle exchange for stable pairs on balanced local curves",
+   "authors": [
+    "Bernd Johannes Wuebben"
+   ],
+   "abstract": "Let $C$ be a smooth projective complex curve of genus $g\\ge1$ and let $L$ vary in $B=\\mathrm{Pic}^{g-1}(C)$. We prove that the modified stable-pair indices of $\\mathrm{Tot}_C(L\\oplus(K_C\\otimes L^{-1}))$ and $C\\times\\mathbb{A}^2$ agree in every curve degree $m\\ge1$. The two threefolds are the fixed loci of two circles in a common family of Calabi-Yau fivefolds. The Euler characteristic variable on each side becomes a torus character on the other, with the Euler grading on $C\\times\\mathbb{A}^2$ shifted by $m(g-1)$. If $\\kappa$ is the product of the two fiber weights on the local curve, multiplying the common index by $\\kappa^{m(g-1)/2}$ gives coefficients in $K^0(B)[\\kappa^{\\pm1}]$, where $K^0(B)$ is the integral Grothendieck ring of vector bundles on $B$. With opposite fiber weights, the same local curves define the positive-genus factors in an earlier product formula for universal curve counting on projective Calabi-Yau threefolds. On a formal disk we prove a symmetry of the normalized one-legged stable-pair vertex for each Young diagram, exchanging length with fiber weight and interchanging the two deformation parameters. The slope factorization of the quantum toroidal $R$-matrix gives a single operator intertwining the horizontal and vertical steps of the diagram boundary.",
+   "categories": [
+    "math.AG"
+   ],
+   "comments": "21 pages. Revised introduction on universal curve counting and updated references. Theorems and proofs unchanged",
+   "journal_ref": "",
+   "announce_type": "new",
+   "date": "2026-12-09",
+   "keyword_hits": [
+    "calabi.?yau (3|three|4|four).?folds?",
+    "curve counting|counting curves|counts? of (rational )?curves",
+    "pandharipande.?thomas|stable pairs"
+   ],
+   "watched_authors": [],
+   "ai_mentions": []
+  },
+  {
+   "id": "arxiv:2612.13041",
+   "source": "arXiv",
+   "arxiv_id": "2612.13041",
+   "url": "https://arxiv.org/abs/2612.13041",
+   "title": "Equations for the Universal Abelian Surface",
+   "authors": [
+    "Benjamin Hollering",
+    "Felix Lotter",
+    "Dmitrii Pavlov",
+    "Bernd Sturmfels"
+   ],
+   "abstract": "A $(3,3)$-polarized abelian surface comes with an embedding into $\\mathbb{P}^8$. When the coordinates are adapted to the action of the Heisenberg group, the embedded surface is in Heisenberg normal form. We resolve conjectures of Gruson-Sam and Ren-Sam-Sturmfels by identifying $303$ minimal ideal generators for the universal family of abelian surfaces in Heisenberg normal form. We give a self-contained introduction to these projective varieties and present an implementation of their group law in the computer algebra system Macaulay2.",
+   "categories": [
+    "math.AG",
+    "math.AC"
+   ],
+   "comments": "12 pages, comments welcome!",
+   "journal_ref": "",
+   "announce_type": "new",
+   "date": "2026-12-09",
+   "keyword_hits": [],
+   "watched_authors": [],
+   "ai_mentions": []
+  },
+  {
+   "id": "arxiv:2612.13084",
+   "source": "arXiv",
+   "arxiv_id": "2612.13084",
+   "url": "https://arxiv.org/abs/2612.13084",
+   "title": "On the SYZ Mirror of a Compact Calabi-Yau Threefold",
+   "authors": [
+    "Mohamed Elmi"
+   ],
+   "abstract": "We study the mirror of a generic intersection of four quadrics in $\\mathbb{CP}^7$. This is a compact Calabi-Yau threefold. It can be constructed from a fibred product of elliptic surfaces $\\mathcal{E}\\times_{\\mathbb{CP}^1}\\widetilde{\\mathcal{E}}$ via a $(\\mathbb{Z}/2\\mathbb{Z})^3$ quotient and a birational map. We use a singular Ricci-flat Kähler form to construct an equivariant special Lagrangian $T^3$ fibration of an open subset of $\\mathcal{E}\\times_{\\mathbb{CP}^1}\\widetilde{\\mathcal{E}}$. This fibration has many of the hallmarks of the fibration predicted by Strominger, Yau, and Zaslow (SYZ). Outside of this open subset, we find that the $T^3$ fibres are continued by families of special Lagrangian chains. This spoils the fibration. Nevertheless, the special Lagrangian chains have the same periods as the $T^3$ fibres and, together, they cover a dense open subset of $\\mathcal{E}\\times_{\\mathbb{CP}^1}\\widetilde{\\mathcal{E}}$. We dualise the $T^3$ fibres and propose a similar procedure for the special Lagrangian chains. This leads to special Lagrangian $T^3$ fibrations of three open sets, each equipped with a semi-flat Kähler form and holomorphic $3$-form. If and how these open sets can be glued remains to be understood.",
+   "categories": [
+    "math.DG",
+    "hep-th",
+    "math.AG",
+    "math.SG"
+   ],
+   "comments": "65 pages, 6 figures",
+   "journal_ref": "",
+   "announce_type": "new",
+   "date": "2026-12-09",
+   "keyword_hits": [
+    "calabi.?yau (3|three|4|four).?folds?"
+   ],
+   "watched_authors": [],
+   "ai_mentions": []
+  },
+  {
+   "id": "arxiv:2612.13163",
+   "source": "arXiv",
+   "arxiv_id": "2612.13163",
+   "url": "https://arxiv.org/abs/2612.13163",
+   "title": "Boundary and Singularities of Shallow Monomial Networks",
+   "authors": [
+    "Thomas G. Grill",
+    "Kathlén Kohn",
+    "Giovanni Luca Marchetti"
+   ],
+   "abstract": "The neuromanifold of a neural network is the set of all functions the network can parametrize. Despite its name, the neuromanifold typically has singular and boundary points. We investigate the neuromanifolds of shallow, single-output multilayer perceptrons with monomial activation functions. In particular, we show that those neuromanifolds are typically not Euclidean closed, which is the underlying geometric reason for parameter explosion during training. We fully characterize both the boundary and singular points of the neuromanifolds, for sufficiently large degree of the monomial activation. Each neuromanifold is a semi-algebraic set that is the union of proper $k$-secants of a Veronese variety. We show that its only singular points are those coming from $(k-1)$-secants, and we provide our boundary description in terms of osculating spaces of the Veronese variety. The boundary points inside the neuromanifold agree with its singular points. Interpreting the points on the neuromanifolds as rank-$k$ tensors, the singular points correspond to tensors of rank less than $k$, while the boundary points outside the neuromanifold are precisely the tensors of border rank at most $k$ and rank greater than $k$. Moreover, we propose a general framework to study whether neural networks prefer their boundary or singular points. We carry out such an analysis on a width-two MLP as a case study and show that it indeed prefers its boundary parts.",
+   "categories": [
+    "math.AG"
+   ],
+   "comments": "",
+   "journal_ref": "",
+   "announce_type": "new",
+   "date": "2026-12-09",
+   "keyword_hits": [],
+   "watched_authors": [],
+   "ai_mentions": []
+  },
+  {
+   "id": "arxiv:2612.13185",
+   "source": "arXiv",
+   "arxiv_id": "2612.13185",
+   "url": "https://arxiv.org/abs/2612.13185",
+   "title": "The Künneth formula for preprojective stacks and integral slope factorization for the twisted Hall product",
+   "authors": [
+    "Yehao Zhou",
+    "Tianqing Zhu"
+   ],
+   "abstract": "For a finite quiver $Q=(I,E)$ with full coefficient torus $T$, we prove an integral Künneth isomorphism $$ K_T(\\mathcal{Y}_{v_1}^{\\overline{Q}}) \\otimes_{R(T)} K_T(\\mathcal{Y}_{v_2}^{\\overline{Q}}) \\xrightarrow{\\;\\sim\\;} K_T(\\mathcal{Y}_{v_1}^{\\overline{Q}} \\times \\mathcal{Y}_{v_2}^{\\overline{Q}})$$ for derived preprojective stacks with the diagonal $T$-action. Via dimensional reduction, this reduces to a universal spectrum-level Künneth equivalence for the classical incidence stack $\\mathcal{Z}_v^{Q^l}$, which we establish by refined Jordan stratification and equivariant localization. For every continuous curve $\\mu:\\mathbb{R}\\to\\mathbb{R}^I$ whose coordinates increase strictly from $-\\infty$ to $+\\infty$, we construct a semiorthogonal decomposition of $D^b\\mathrm{Coh}_T(\\mathcal{Y}_v^{\\overline{Q}})$ by twisted Hall images of external slope windows. Combining this with the Künneth isomorphism yields an integral ordered factorization $$ \\overrightarrow{\\bigotimes}_{t\\in\\mathbb{R}} \\mathcal{B}_{\\mu(t)}^{\\mathrm{win}} \\xrightarrow{\\;\\sim\\;} \\mathcal{A}_Q^{+,\\mathrm{twist}}$$ of the twisted preprojective $K$-theoretic Hall algebra over $R(T)$. Over $\\operatorname{Frac} R(T)$, the window subalgebras identify with Neguţ's shuffle slope spaces, and the twisted Hall product $*_{\\mathrm{int}}$ matches the shuffle product $*$ up to an explicit non-symmetric unit bicharacter $C(u,v)\\in R(T)^\\times$.",
+   "categories": [
+    "math.AG",
+    "math.RT"
+   ],
+   "comments": "35 pages. Lean 4 formalization available at this https URL . Comments are welcome!",
+   "journal_ref": "",
+   "announce_type": "new",
+   "date": "2026-12-09",
+   "keyword_hits": [],
+   "watched_authors": [],
+   "ai_mentions": []
+  },
+  {
+   "id": "arxiv:2612.13191",
+   "source": "arXiv",
+   "arxiv_id": "2612.13191",
+   "url": "https://arxiv.org/abs/2612.13191",
+   "title": "Rings of hyperelliptic and Siegel modular forms of genus three",
+   "authors": [
+    "Fabien Cléry",
+    "Gerard van der Geer"
+   ],
+   "abstract": "We determine the ring of scalar-valued modular forms on the moduli space of hyperelliptic curves of genus three. We give 26 generators and show that this ring is a Cohen-Macaulay ring. It can be used to determine the ring of Siegel modular forms of degree three.",
+   "categories": [
+    "math.AG",
+    "math.NT"
+   ],
+   "comments": "32 pages with ancillary files",
+   "journal_ref": "",
+   "announce_type": "new",
+   "date": "2026-12-09",
+   "keyword_hits": [],
+   "watched_authors": [],
+   "ai_mentions": []
+  },
+  {
+   "id": "arxiv:2612.13195",
+   "source": "arXiv",
+   "arxiv_id": "2612.13195",
+   "url": "https://arxiv.org/abs/2612.13195",
+   "title": "A lower bound on the Ulrich complexity of some complete intersections",
+   "authors": [
+    "Angelo Felice Lopez",
+    "Yuta Takahashi"
+   ],
+   "abstract": "We obtain divisibility bounds for the ranks of Ulrich bundles on smooth complete intersections and deduce lower bounds on their Ulrich complexity. We also treat complete intersections of three quadrics.",
+   "categories": [
+    "math.AG"
+   ],
+   "comments": "12pages",
+   "journal_ref": "",
+   "announce_type": "new",
+   "date": "2026-12-09",
+   "keyword_hits": [],
+   "watched_authors": [],
+   "ai_mentions": []
+  },
+  {
+   "id": "arxiv:2612.13315",
+   "source": "arXiv",
+   "arxiv_id": "2612.13315",
+   "url": "https://arxiv.org/abs/2612.13315",
+   "title": "2-Colored Noncrossing Set Partitions and 1234-Avoiding Permutations",
+   "authors": [
+    "Seongjune Han",
+    "Anna Pun",
+    "Catherine Yan",
+    "Chenchen Zhao"
+   ],
+   "abstract": "We prove that $1234$-avoiding permutations of length $n+3$ containing $123$ as a subsequence are equinumerous with $2$-colored noncrossing set partitions of $[n+1]$ by showing that both classes are enumerated by the binomial transform of the Baxter numbers. We provide two proofs of this result, one bijective and one analytic. We also present several combinatorial extensions and enumerative results for related sequences.",
+   "categories": [
+    "math.CO"
+   ],
+   "comments": "28 pages",
+   "journal_ref": "",
+   "announce_type": "new",
+   "date": "2026-12-09",
+   "keyword_hits": [
+    "enumerative"
+   ],
+   "watched_authors": [],
+   "ai_mentions": []
+  },
+  {
+   "id": "arxiv:2612.13382",
+   "source": "arXiv",
+   "arxiv_id": "2612.13382",
+   "url": "https://arxiv.org/abs/2612.13382",
+   "title": "Analogue of Nori fundamental group scheme over perfect fields",
+   "authors": [
+    "Manish Kumar",
+    "Raushan Toor Nair"
+   ],
+   "abstract": "We define an analogue of Nori fundamental group-scheme of a geometrically connected variety over a perfect field and show that it admits a fundamental exact sequence similar to that of the étale fundamental group. We also define tame analogues of the fundamental group-scheme and deduce a fundamental exact sequence for the tame fundamental group-schemes. As a consequence we also obtain a Lefschetz type theorem for these fundamental group-schemes.",
+   "categories": [
+    "math.AG"
+   ],
+   "comments": "",
+   "journal_ref": "",
+   "announce_type": "new",
+   "date": "2026-12-09",
+   "keyword_hits": [],
+   "watched_authors": [],
+   "ai_mentions": []
+  },
+  {
+   "id": "arxiv:2612.13430",
+   "source": "arXiv",
+   "arxiv_id": "2612.13430",
+   "url": "https://arxiv.org/abs/2612.13430",
+   "title": "The spectral bound is sharp for the chromatic number of $E_8$",
+   "authors": [
+    "Tobias Metzlaff"
+   ],
+   "abstract": "The Weyl group of a crystallographic root system has a multiplicative action on the compact torus. The orbit space of this action is a compact basic semi-algebraic set. We extend the unified and explicit polynomial description in terms of Hermite quadratic forms to the Weyl groups associated to root systems of type $F_4$, $E_6$, $E_7$, and $E_8$. This enables a proof for sharpness of the spectral bound for the chromatic number of the $E_8$ lattice.",
+   "categories": [
+    "math.CO",
+    "math.AG"
+   ],
+   "comments": "",
+   "journal_ref": "",
+   "announce_type": "new",
+   "date": "2026-12-09",
+   "keyword_hits": [],
+   "watched_authors": [],
+   "ai_mentions": []
+  },
+  {
+   "id": "arxiv:2612.13481",
+   "source": "arXiv",
+   "arxiv_id": "2612.13481",
+   "url": "https://arxiv.org/abs/2612.13481",
+   "title": "Darboux integrating factors from below: the linear relation of a planar vector field as a residual scheme",
+   "authors": [
+    "L.G.S. Duarte",
+    "I.M. Fagundes",
+    "S. Martins",
+    "L.A.C.P. da Mota"
+   ],
+   "abstract": "For a planar polynomial vector field $D_0=N_0\\partial_x+M_0\\partial_y$ with a Darbouxian integrating factor, the method of Duarte and da Mota (J. Differential Equations 300, 2021) introduces an associated field $D_1$ and a polynomial $\\mathcal{I}$ through the linear relation $M_0N_1-M_1N_0=\\mathcal{I}\\,\\mathrm{div}(D_0)$. We study this relation on its own, degree by degree. Its solution space in degree $m$ is the space of plane curves of degree $m$ through a zero-dimensional subscheme $Z'$ of $\\mathbb{P}^2$, the residual, with respect to the divergence, of the complete intersection of the homogenised components of the field; its dimension is a Hilbert function, and liaison gives a complementary count. Every polynomial inverse integrating factor lies in it, the curves of a Darboux integrating factor contain $Z'$, and an exponential factor delays them by a computable amount. Using an index formula of Brunella we compute the length of $Z'$ absorbed by a smooth invariant curve, and we show that the affine part of $Z'$ lies on the curves of any Darboux integrating factor. For logarithmic fields with a unique curve of maximal degree the first non-zero space is one-dimensional and spanned by the product of the other curves. These results give a procedure based on linear algebra in increasing degree, a small extraction step and exact certification. On the eight benchmark fields of the 2021 paper whose integrating factor involves invariant curves it finds them in degrees between $2$ and $11$, in seconds except for one field that needs two minutes, and it is complementary to the extactic algorithm of Chèze and Combot. We also show that $\\mathcal{I}$ satisfies two cofactor prescriptions, one of which places it out of reach of the linear Prelle--Singer method.",
+   "categories": [
+    "math.AG",
+    "math.DS"
+   ],
+   "comments": "28 pages, 8 tables. SymPy/Singular and Maple 17 scripts and the logs of all runs are provided as ancillary files",
+   "journal_ref": "",
+   "announce_type": "new",
+   "date": "2026-12-09",
+   "keyword_hits": [],
+   "watched_authors": [],
+   "ai_mentions": []
+  },
+  {
+   "id": "arxiv:2612.13485",
+   "source": "arXiv",
+   "arxiv_id": "2612.13485",
+   "url": "https://arxiv.org/abs/2612.13485",
+   "title": "Quasi-torsor covers of local splinters are tame",
+   "authors": [
+    "Charles Vial"
+   ],
+   "abstract": "Let $G$ be a finite locally free group scheme over a scheme $S$, acting on an $S$-scheme $Y$ with affine quotient map $Y\\to X$. We show that the action is tame in the sense of Chinburg-Erez-Pappas-Taylor and Carvajal-Rojas, i.e. has surjective trace locally on $S$, if and only if the quotient stack $[Y/G]$ is tame in the sense of Abramovich-Olsson-Vistoli,i.e. pushforward to~$X$ is exact on quasi-coherent sheaves. As a consequence, quasi-torsor covers of schemes whose local rings are splinters have linearly reductive stabilizers. Together with the local structure of tame stacks over an algebraically closed field $k$, we answer a question of Carvajal-Rojas by showing that a strongly $F$-regular henselian local $k$-algebra $R$ with residue field $k$ has a strongly $F$-regular finite local extension $R^\\star$ such that every finite torsor over a big open of $\\Spec R^\\star$ extends to a finite torsor over $\\Spec R^\\star$.",
+   "categories": [
+    "math.AG",
+    "math.AC"
+   ],
+   "comments": "13 pages",
+   "journal_ref": "",
+   "announce_type": "new",
+   "date": "2026-12-09",
+   "keyword_hits": [],
+   "watched_authors": [],
+   "ai_mentions": []
+  },
+  {
+   "id": "arxiv:2612.13488",
+   "source": "arXiv",
+   "arxiv_id": "2612.13488",
+   "url": "https://arxiv.org/abs/2612.13488",
+   "title": "Kobayashi Hyperbolicity Conjecture",
+   "authors": [
+    "Bin Guo",
+    "Lei Hou",
+    "Song-Yan Xie"
+   ],
+   "abstract": "For sufficiently large $n$, almost every degree-$d$ hypersurface in $\\mathbb P^n$ is Kobayashi hyperbolic for $d\\ge2n-2$, and its complement is Kobayashi hyperbolic for $d\\ge2n+1$. Here ``almost every'' refers to Fubini--Study volume on the space of equations at each fixed degree. Both degree thresholds are sharp. The corresponding exceptional loci have real Hausdorff codimensions $2(d-2n+3)$ and $2(d-2n)$, respectively, both in the full parameter space and in the smooth hypersurface locus. The proof compares analytic upper and algebraic lower bounds for the same projective height by varying the defining equation, without requiring the entire curves to vary smoothly.",
+   "categories": [
+    "math.CV",
+    "math.AG"
+   ],
+   "comments": "61 pages",
+   "journal_ref": "",
+   "announce_type": "new",
+   "date": "2026-12-09",
+   "keyword_hits": [],
+   "watched_authors": [],
+   "ai_mentions": []
+  },
+  {
+   "id": "arxiv:2612.13494",
+   "source": "arXiv",
+   "arxiv_id": "2612.13494",
+   "url": "https://arxiv.org/abs/2612.13494",
+   "title": "Complete asymptotics of the Kähler-Ricci flow on K-semistable Fano manifolds",
+   "authors": [
+    "Shing Tak Lam"
+   ],
+   "abstract": "We prove that the asymptotics of the Kähler-Ricci flow on a K-semistable Fano manifold with smooth K-polystable degeneration are determined by a sequence of test configurations, induced from the iterated balancing filtration of Haiden-Katzarkov-Kontsevich-Pandit and Ibáñez Núñez. This proves an algebro-geometric refinement of a conjecture of La Nave-Tian in this setting. We prove the analogous result for the inverse Monge-Ampère flow, introduced by Collins-Hisamoto-Takahashi, using the moment map interpretation of the Ding functional due to Donaldson. The result for the Kähler-Ricci flow follows from a comparison between the two flows on K-semistable Fano manifolds, using Perelman's estimates for the Kähler-Ricci flow and an inequality due to Donaldson relating the Ding functional and the $H$-functional. As an application, we describe the asymptotics of the Kähler-Ricci flow on certain deformations of the Mukai-Umemura threefold studied by Tian.",
+   "categories": [
+    "math.DG",
+    "math.AG"
+   ],
+   "comments": "33 pages, comments welcome",
+   "journal_ref": "",
+   "announce_type": "new",
+   "date": "2026-12-09",
+   "keyword_hits": [],
+   "watched_authors": [],
+   "ai_mentions": []
+  },
+  {
+   "id": "arxiv:2612.13506",
+   "source": "arXiv",
+   "arxiv_id": "2612.13506",
+   "url": "https://arxiv.org/abs/2612.13506",
+   "title": "On log canonical locally free foliations: local characterisation and relative resolution",
+   "authors": [
+    "André Belotto da Silva",
+    "Calum Spicer"
+   ],
+   "abstract": "We provide a characterisation of log canonical and locally free foliation singularities, generalising a well-known criterion due to McQuillan-Panazzolo. We also establish some partial results on reduction of singularities of foliations to simple singularities and to log canonical and locally free foliation singularities.",
+   "categories": [
+    "math.AG"
+   ],
+   "comments": "47 pages",
+   "journal_ref": "",
+   "announce_type": "new",
+   "date": "2026-12-09",
+   "keyword_hits": [],
+   "watched_authors": [],
+   "ai_mentions": []
+  },
+  {
+   "id": "arxiv:2612.13509",
+   "source": "arXiv",
+   "arxiv_id": "2612.13509",
+   "url": "https://arxiv.org/abs/2612.13509",
+   "title": "On biregular cancellation: reconsidering the theorem economy",
+   "authors": [
+    "Aravind Asok",
+    "Adrien Dubouloz",
+    "Matthias Wendt",
+    "Thor Wittich"
+   ],
+   "abstract": "In characteristic zero, several families of smooth affine varieties have long been regarded as candidate counterexamples to cancellation. We organize these candidates and ask what the classical invariants built from additive group actions, the Makar-Limanov and Derksen invariants, say about them. For Asanuma varieties attached to closed embeddings of affine spaces of codimension at least two, including Shastri's knotted embeddings, and for cylinders over Koras--Russell threefolds, these invariants are blind: the varieties are flexible. By contrast, we interpret, systematize and significantly generalize the counterexample to (biregular) cancellation proposed by OpenAI, which these invariants do detect: from a single example, we obtain counterexamples in every dimension at least four, in families with arbitrarily many parameters. We analyze the links between these examples and related questions in the literature, including the Dolgachev--Weisfeiler and stable variable conjectures. Alongside the results, we record the failed arguments, computations, and exchanges that changed what we were trying to prove, and we close with an account of how this work was produced, including its use of language models and its cost, broadly construed.",
+   "categories": [
+    "math.AG",
+    "math.AC",
+    "math.HO"
+   ],
+   "comments": "96 pages; comments welcome!",
+   "journal_ref": "",
+   "announce_type": "new",
+   "date": "2026-12-09",
+   "keyword_hits": [],
+   "watched_authors": [],
+   "ai_mentions": [
+    "abstract: …ificantly generalize the counterexample to (biregular) cancellation proposed by OpenAI, which these invariants do detect: from a single example, we obtain counterexam…",
+    "abstract: …nd we close with an account of how this work was produced, including its use of language models and its cost, broadly construed.…"
+   ]
+  },
+  {
+   "id": "arxiv:2612.13529",
+   "source": "arXiv",
+   "arxiv_id": "2612.13529",
+   "url": "https://arxiv.org/abs/2612.13529",
+   "title": "Equivalent Algebraic Characterizations of Local Smoothing Estimates",
+   "authors": [
+    "Bin Deng",
+    "Jiahuan Li",
+    "Yilu Liu"
+   ],
+   "abstract": "We classify homogeneous characteristic polynomials of positive temporal degree in two spatial variables by the existence of a semialgebraic root selection satisfying local smoothing estimates. For real frequencies and positive real time, a selected angular root $g=a-ib$ works precisely when $b\\ge0$ and $a$ is bounded on every bounded-damping set $\\{b\\le B\\}$. The polynomial existence criterion is $\\pi_P(\\mathcal G_P)=X_P$, where $X_P$ is the cut frequency circle and $\\mathcal G_P$ records the allowed limits of stable roots. For the unit-modulus complex spacetime propagator, the polynomial criterion is $\\gcd(c_1,\\ldots,c_m)=1$ after primitive reduction. A prescribed complex root works precisely when it is essentially bounded relative to frequency and agrees almost everywhere on each chamber of a finite real hyperplane arrangement with a holomorphic root. For a complex selection, an $L^4$ bound for one cutoff equal to one near an entire frequency sphere already forces both requirements.",
+   "categories": [
+    "math.AP",
+    "math.AG",
+    "math.CA"
+   ],
+   "comments": "",
+   "journal_ref": "",
+   "announce_type": "new",
+   "date": "2026-12-09",
+   "keyword_hits": [],
+   "watched_authors": [
+    "Jiahuan Li"
+   ],
+   "ai_mentions": []
+  },
+  {
+   "id": "arxiv:2612.13530",
+   "source": "arXiv",
+   "arxiv_id": "2612.13530",
+   "url": "https://arxiv.org/abs/2612.13530",
+   "title": "$H^* M_1^1$ via Devinatz-Hopkins",
+   "authors": [
+    "Eric C. Peterson",
+    "Paul VanKoughnett"
+   ],
+   "abstract": "We reproduce the calculation by Shimomura et al. of $H^* M_1^1$ using Devinatz and Hopkins's analysis of the Morava stabilizer group's crystalline representation.",
+   "categories": [
+    "math.AT",
+    "math.AG"
+   ],
+   "comments": "Supplemental figure: this https URL",
+   "journal_ref": "",
+   "announce_type": "new",
+   "date": "2026-12-09",
+   "keyword_hits": [],
+   "watched_authors": [],
+   "ai_mentions": []
+  },
+  {
+   "id": "arxiv:2612.13538",
+   "source": "arXiv",
+   "arxiv_id": "2612.13538",
+   "url": "https://arxiv.org/abs/2612.13538",
+   "title": "Polar Cylinders of Conic Bundle Type on Smooth Del Pezzo Surfaces of Degree Two",
+   "authors": [
+    "Sungwook Jang",
+    "Jaehyun Kim",
+    "Alexander Perepechko"
+   ],
+   "abstract": "We study polar cylinders for polarizations of conic bundle type and length zero on smooth del Pezzo surfaces of degree two. By resolving the base points of the pencils induced by cylinder projections, we compare the resulting fibrations with the fixed conic bundle. We show that the conic bundle pencil is the only base-point-free pencil that can arise. It occurs precisely when the coefficient of the fiber class in the normalized polarization exceeds three, and for each such polarization we construct a polar cylinder isomorphic to the affine plane. When the fiber coefficient exceeds one, our constructions from tacnodal or oscnodal pairs of sections yield pencils with ample general members as well as pencils with non-ample general members. When the coefficient is positive and at most one, we prove that a polar cylinder whose pencil has a non-ample general member exists if and only if the conic bundle admits a tacnodal pair. We establish the same criterion for cylinders whose pencils have an ample general member of fiber degree at most six.",
+   "categories": [
+    "math.AG"
+   ],
+   "comments": "19 pages, 2 figures",
+   "journal_ref": "",
+   "announce_type": "new",
+   "date": "2026-12-09",
+   "keyword_hits": [],
+   "watched_authors": [],
+   "ai_mentions": []
+  },
+  {
+   "id": "arxiv:2612.13540",
+   "source": "arXiv",
+   "arxiv_id": "2612.13540",
+   "url": "https://arxiv.org/abs/2612.13540",
+   "title": "A rationally connected variety with non-trivial Griffiths group",
+   "authors": [
+    "Jan Lange"
+   ],
+   "abstract": "We construct a smooth complex projective rationally connected fivefold, which is a Mori fibre space over $\\mathbb{P}^4$, with non-trivial Griffiths group in codimension 3 modulo 2. A key ingredient is a refined specialization map, which is inspired by work of Pavic--Schreieder.",
+   "categories": [
+    "math.AG"
+   ],
+   "comments": "27 pages",
+   "journal_ref": "",
+   "announce_type": "new",
+   "date": "2026-12-09",
+   "keyword_hits": [],
+   "watched_authors": [],
+   "ai_mentions": []
+  },
+  {
+   "id": "arxiv:2612.13558",
+   "source": "arXiv",
+   "arxiv_id": "2612.13558",
+   "url": "https://arxiv.org/abs/2612.13558",
+   "title": "Legendrian Varieties of Codegree Four, the Curvature Quartic and Freudenthal Triple Systems",
+   "authors": [
+    "Yun-Gang Ye"
+   ],
+   "abstract": "We show that a single number characterizes the subadjoint varieties: they are exactly the irreducible Legendrian varieties $X\\subset\\mathbb{P}^{2n+1}$ whose dual variety is a quartic hypersurface. Neither smoothness nor homogeneity of $X$ is assumed, and four is the smallest possible degree. This settles, for Legendrian varieties, a question of Zak on the varieties of codegree four. The proof rebuilds the symmetry from the equation: codegree four forces the quartic to satisfy Freudenthal's identity, and the resulting triple system produces a simple Lie algebra of which $X$ is the subadjoint variety. Hence these Legendrian varieties correspond one-to-one to the Wolf spaces other than quaternionic projective spaces and Grassmannians of $2$-planes, and the quartic is the quaternionic Weyl curvature of the Wolf space. Our second main result is an inequality: the codegree of a smooth, irreducible Legendrian variety other than a linear space is at most four times its number of apparent double points. So the subadjoint varieties are also exactly the smooth Legendrian varieties with one apparent double point. As a consequence, a contact Fano manifold with $b_{2}=1$, other than a projective space, whose variety of minimal rational tangents is irreducible, is homogeneous if and only if that variety has codegree four. This turns the conclusion of the LeBrun--Salamon conjecture into a numerical property of one Legendrian variety.",
+   "categories": [
+    "math.AG",
+    "math.DG"
+   ],
+   "comments": "34 pages, 1 figure",
+   "journal_ref": "",
+   "announce_type": "new",
+   "date": "2026-12-09",
+   "keyword_hits": [],
+   "watched_authors": [],
+   "ai_mentions": []
+  },
+  {
+   "id": "arxiv:2612.13561",
+   "source": "arXiv",
+   "arxiv_id": "2612.13561",
+   "url": "https://arxiv.org/abs/2612.13561",
+   "title": "Lines, cubic forms and the codegree of Legendrian varieties",
+   "authors": [
+    "Yun-Gang Ye"
+   ],
+   "abstract": "The lines through a general point of a Legendrian variety $X\\subset\\mathbb{P}^{2n+1}$ have as directions the common zeros of the partial derivatives of a cubic form $F$. For the subadjoint varieties of $\\mathfrak f_{4},\\mathfrak e_{6},\\mathfrak e_{7},\\mathfrak e_{8}$, which come from Wolf spaces, these lines form the four Severi varieties. We show how strongly the lines constrain the codegree of $X$, the degree of its dual variety. If $X$ is irreducible and not covered by lines, its codegree is at least $3\\cdot2^{n}-2$, exponentially large in the dimension. At the other extreme, the smallest codegree of a smooth, irreducible $X$ other than a linear space is four; when $F$ is irreducible, it is attained exactly when the lines form a Severi variety. The key is the polar map $[\\nabla F]$, of degree $\\delta$. For the osculating model $X_{F}$ of $X$, we prove that the number of apparent double points is $\\delta$ and the codegree is $6\\delta-2+2\\varepsilon$, where $\\varepsilon\\ge0$ is an invariant of the multiplicative Legendre transform of $F$. As applications, we recover, through cubic forms, the author's recent classification of smooth Legendrian varieties of codegree four. We also obtain from the Segre cubic a Legendrian variety with rational singularities that violates the inequality between codegree and apparent double points satisfied by smooth ones.",
+   "categories": [
+    "math.AG",
+    "math.DG"
+   ],
+   "comments": "17 pages",
+   "journal_ref": "",
+   "announce_type": "new",
+   "date": "2026-12-09",
+   "keyword_hits": [
+    "severi (degree|variet)"
+   ],
+   "watched_authors": [],
+   "ai_mentions": []
+  },
+  {
+   "id": "arxiv:2612.13662",
+   "source": "arXiv",
+   "arxiv_id": "2612.13662",
+   "url": "https://arxiv.org/abs/2612.13662",
+   "title": "K-unstable varieties with large alpha-invariants",
+   "authors": [
+    "Jihao Liu",
+    "Xian Wu"
+   ],
+   "abstract": "We answer a question of Liu and Zhuang on the sharpness of Tian's criterion for K-stability: for any integer $n\\geq 2$, there exists a K-unstable $\\mathbb{Q}$-Fano hypersurface $X$ of dimension $n$ in a weighted projective space such that $\\alpha(X)\\in \\left( \\frac{n-1}{n},\\frac{n}{n+1}\\right) $.",
+   "categories": [
+    "math.AG"
+   ],
+   "comments": "23 pages. Comments welcome",
+   "journal_ref": "",
+   "announce_type": "new",
+   "date": "2026-12-09",
+   "keyword_hits": [],
+   "watched_authors": [],
+   "ai_mentions": []
+  },
+  {
+   "id": "arxiv:2612.12686",
+   "source": "arXiv",
+   "arxiv_id": "2612.12686",
+   "url": "https://arxiv.org/abs/2612.12686",
+   "title": "Laplacian Moment Features for Graph Neural Networks with Applications to Telecommunications Fraud Detection",
+   "authors": [
+    "Satoshi Kanno",
+    "Hiroki Goto",
+    "Yoshi-aki Shimada",
+    "Adam Connolly",
+    "Ahmed Bhayat",
+    "Cahit Kargı",
+    "Colin Krawchuk",
+    "Ifan Williams",
+    "Ismail Akhalwaya",
+    "Kevin Xie",
+    "Kentaro Yamamoto",
+    "Nikhil Khatri",
+    "Pranav Kalidindi",
+    "Stephen Clark"
+   ],
+   "abstract": "Graph neural networks (GNNs) have achieved strong performance on graph-structured data, but standard message-passing architectures can struggle to distinguish structures with similar local neighborhoods. We introduce finite-power Laplacian moments derived from the Hodge Laplacian as multiscale, higher-order structural features for augmenting GNN representations. Unlike Betti numbers, which describe global topology, finite-power Laplacian moments retain information from low-eigenvalue spectral components and can therefore capture structural characteristics at intermediate scales. As the power increases, they converge to normalized Betti numbers, linking finite-scale spectral information with global topological invariants. From a diffusion-like perspective, the simplicial order determines the structural dimension being observed, while the power controls the observation scale. We compute these features on node-centered ego-graphs and concatenate them with conventional node features before GNN training. Experiments on stochastic block models show that Laplacian moments capture mesoscale community structure. Synthetic experiments using motifs that are indistinguishable by the one-dimensional Weisfeiler-Leman test demonstrate that the proposed features provide structural information that standard message passing cannot readily capture. On a telecommunications fraud-detection benchmark, adding Laplacian moments consistently improves GNN performance across multiple evaluation metrics. These results demonstrate that finite-power Laplacian moments are practical spectral-topological features for graph-based learning and motivate their future use in quantum-assisted feature generation for high-order and polynomially increasing scale problems.",
+   "categories": [
+    "cs.LG",
+    "cs.CG",
+    "math.AG",
+    "quant-ph"
+   ],
+   "comments": "",
+   "journal_ref": "",
+   "announce_type": "cross",
+   "date": "2026-12-09",
+   "keyword_hits": [],
+   "watched_authors": [],
+   "ai_mentions": []
+  },
+  {
+   "id": "arxiv:2612.11948",
+   "source": "arXiv",
+   "arxiv_id": "2612.11948",
+   "url": "https://arxiv.org/abs/2612.11948",
+   "title": "Non-perturbative constraints on BPS lifting in $\\mathcal{N}=4$ super Yang-Mills theory",
+   "authors": [
+    "Tanay Kibe",
+    "Sam van Leuven",
+    "Kayleigh Mathieson"
+   ],
+   "abstract": "We study which $1/16$-BPS states can lift together in four-dimensional $\\mathcal{N}=4$ super Yang--Mills theory with a classical gauge group of finite rank. We show that, to all orders in perturbation theory, a lifting pair in the multi-trace sector must have a fortuitous source and a non-Coulomb target. Our main result is that, under suitable assumptions on the weak-coupling limit, these restrictions extend to the classical limits of non-perturbative lifting pairs. To establish this result, we study the BPS cohomology directly at finite coupling. Using the operator product expansion, we construct a quantum product that gives a closed continuation of every classical multi-graviton. We further prove that multiplying any closed multi-trace operator by a sufficiently high power of a scalar discriminant makes it cohomologous to a multi-graviton. This allows us to construct a quantum Cartan restriction and show that every lifting target is non-Coulomb at any finite coupling, independently of whether it admits a classical limit. In particular, Coulomb-visible multi-gravitons remain protected at every finite coupling. Combining our restrictions with existing classical cohomology computations, we establish non-perturbative protection near weak coupling of the threshold $SU(2)$ fortuitous class and a non-Coulomb $SU(3)$ BMN monotone. Under an additional analyticity assumption, this protection extends to every finite coupling.",
+   "categories": [
+    "hep-th"
+   ],
+   "comments": "36 pages + appendices",
+   "journal_ref": "",
+   "announce_type": "new",
+   "date": "2026-12-09",
+   "keyword_hits": [
+    "gopakumar.?vafa|\\bBPS (invariant|state|count)"
+   ],
+   "watched_authors": [],
+   "ai_mentions": []
+  },
+  {
+   "id": "arxiv:2612.12480",
+   "source": "arXiv",
+   "arxiv_id": "2612.12480",
+   "url": "https://arxiv.org/abs/2612.12480",
+   "title": "A Top-Down Approach to Quark and Lepton Masses in Heterotic String Theory",
+   "authors": [
+    "Yuri Chervonyi",
+    "Fabian Ruehle"
+   ],
+   "abstract": "The quarks and leptons of the Standard Model span more than twelve orders of magnitude in mass, accompanied by hierarchical quark mixing, large leptonic mixing, and weak CP violation. We show that all of these observables can arise in smooth heterotic Calabi-Yau compactifications within the weakly coupled supergravity regime, with direct computational control over the Yukawa couplings. Extending our earlier search [ arXiv:2611.21751 ] to favorable complete intersection Calabi-Yau threefolds with up to seven Kahler moduli, we find a unique smooth quotient admitting full-rank tree-level Yukawa matrices for all charged fermions. Combining exact algebraic integration of the superpotential couplings with neural network approximations of the Ricci-flat metric, Hermitian Yang-Mills bundle metrics, and harmonic forms, we obtain realistic hierarchies for all nine charged-fermion masses, the CKM matrix, and quark CP violation after two-loop running, while neutrinos remain massless at the renormalizable level as in the Standard Model. Quartic couplings with bundle moduli yield exact Dirac neutrino masses, the PMNS matrix, and leptonic CP violation. Combined with generic instanton prefactors, they also drive a natural seesaw mechanism producing normal-ordered meV neutrinos. In addition, a massive extra U(1) symmetry enforces matter R-parity, forbidding dimension-four and suppressing dimension-five proton decay. Thus, forty years after the first heterotic Calabi-Yau compactifications, this provides the first quantitative, first-principles demonstration that the full fermion sector of the MSSM can be realized directly from string theory.",
+   "categories": [
+    "hep-th",
+    "cs.AI"
+   ],
+   "comments": "24+13 pages, 6 figures, 10 tables",
+   "journal_ref": "",
+   "announce_type": "new",
+   "date": "2026-12-09",
+   "keyword_hits": [
+    "calabi.?yau (3|three|4|four).?folds?"
+   ],
+   "watched_authors": [],
+   "ai_mentions": []
+  },
+  {
+   "id": "hexagon:2612.00854",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.00854v2",
+   "title": "Descent of quasi-coherent sheaves along universal effective epimorphisms of schemes",
+   "authors": [
+    "Michel Hua"
+   ],
+   "abstract": "In a lecture given at Buffalo in 1973, Grothendieck asked whether quasi-coherent sheaves descend along universal effective epimorphisms of schemes, the single-arrow coverings of the canonical topology, and whether pulling them back is at least faithful; he thought this might be provable, and doubted that the other properties of faithfully flat quasi-compact morphisms carry over to them. We show that pulling back is fully faithful along every universal effective epimorphism, with no quasi-compactness assumption. Along a quasi-compact one, descent is effective; this is due to Mesablishvili, and we give a short independent proof that reduces to the affine case, where universal effective epimorphisms are the pure ring maps. Without quasi-compactness effectivity can fail. Suppose that some nonprincipal ultrafilter on the primes is generated by $\\aleph_1$ sets, as every one is under the continuum hypothesis. Then the universal effective epimorphism that the Stacks Project uses to show that $\\operatorname{Spec}\\mathbb{Z}$ is not quasi-compact in the canonical topology carries a descent datum, an extension of the structure sheaf by $\\bigoplus_p\\mathbb{Z}/p$, that is not effective. So, under that hypothesis, quasi-coherent sheaves form a separated prestack that is not a stack for the canonical topology, on schemes and already on affine schemes. Along this covering, effectivity is equivalent to the triviality of certain coherent families, a condition on the point of $\\beta\\mathbf{N}\\setminus\\mathbf{N}$ defined by the ultrafilter. For $\\{0,1\\}$-valued families it says that the point is not a strong butterfly point in the sense of Fine and Gillman. In the model of van Douwen, Kunen and van Mill no point is one, and the question in ZFC remains open. The affine core of full faithfulness is checked in Lean.",
+   "categories": [
+    "math.AG",
+    "math.AC",
+    "math.CT",
+    "math.GN",
+    "math.LO"
+   ],
+   "comments": "The passage of the Buffalo lecture is now checked by ear on the recording (6:27:40–6:28:15). Grothendieck thought descent along universal effective epimorphisms might be provable; his doubt bears on the other properties of faithfully flat quasi-compact morphisms, not on descent. The abstract and introduction say so, and the citation range is extended to 6:26:20–6:28:15. The argument for a covering family is given for a family of affine schemes (an infinite coproduct of affine schemes is not affine), also in Theorem C. The proof of effectivity is described as independent of Mesablishvili's 2004 papers. New address line.",
+   "date": "2026-12-08",
+   "version": 2,
+   "hexagon": {
+    "authorshipMode": "no-human-author-claimed",
+    "humanUnderstanding": "some",
+    "sponsorName": "Michel Hua",
+    "pageCount": 9,
+    "arxivId": null,
+    "doi": null,
+    "mscCodes": [
+     "14A15",
+     "18F10"
+    ],
+    "tags": [
+     "Grothendieck",
+     "Stone-Čech remainder",
+     "butterfly points",
+     "canonical topology",
+     "descent",
+     "pure morphisms",
+     "quasi-coherent sheaves",
+     "universal effective epimorphisms"
+    ],
+    "tools": [
+     "Anthropic Claude Opus 5.5",
+     "Lean Lean 4"
+    ]
+   },
+   "keyword_hits": [],
+   "watched_authors": [],
+   "ai_mentions": [
+    "abstract: …fectivity can fail. Suppose that some nonprincipal ultrafilter on the primes is generated by $\\aleph_1$ sets, as every one is under the continuum hypothesis. Then the unive…"
+   ]
+  },
+  {
+   "id": "hexagon:2612.00845",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.00845v1",
+   "title": "The Approach to the Riemann Hypothesis via Hilbert–Pólya Operators and Deninger Cohomology Theories",
+   "authors": [
+    "Taylor Dupuy"
+   ],
+   "abstract": "These notes formulate one Deninger cohomology theory with a flow, products, duality, and a compatible positive star. A realization whose spectral divisor is the completed zeta function would imply the Riemann hypothesis by Deninger's formal argument after Serre. We propose two conjectural comparisons with that theory: Flach–Morin Weil–Arakelov cohomology on eligible objects as its derived integer-twist fibres, and a multiplicity-preserving spectral probe of the trivial norm-one sector of CCM adelic cyclic homology as its degree-one part over number fields. Neither comparison nor the common positive theory is constructed here. Finite-field examples calibrate the axioms, while counterexamples show that integer-twist fibres alone miss noninteger eigenvalues, scalar trace spaces can lose zero multiplicities, and a naive arithmetic tensor square need not have discrete spectral blocks. The use of AI assistance is described in Section 14. This manuscript has not been checked by a human. Readers use it at their own risk and are responsible for independently verifying any claim, proof, computation, or citation they rely on.",
+   "categories": [
+    "math.NT",
+    "math.AG"
+   ],
+   "comments": "These AI-generated notes are deposited as an artifact of their time: a record of where an AI-assisted survey of the Hilbert–Pólya and Deninger approach to the Riemann hypothesis stood in autumn 2026. Their mathematics was settled by 1 November 2026, before Levent Alpöge announced a Lean proof of the Riemann hypothesis on 20 November 2026 (https://alpo.ge/remark.pdf). The notes do not discuss that proof, and the conditional route surveyed here is not it. Changes since then are small. On 20 November a Lean review found that the definition of the regularized determinant did not fix its domain of continuation, and the definition was corrected. On 21 November and 1 December the notes were retitled and local file paths were removed. On 8 December the AI statement, the token appendix and the formalization section were brought up to date with the provenance records; the mathematics was not changed. No human has checked these notes, and the October reorganization has had targeted agent reviews and Lean checks but no full independent review. Sources and the Lean formalization (no axioms or sorries; some results conditional on stated black-box hypotheses): https://github.com/tdupu/riemann-public. The full AI provenance and token records are available upon request.",
+   "date": "2026-12-08",
+   "version": 1,
+   "hexagon": {
+    "authorshipMode": "no-human-author-claimed",
+    "humanUnderstanding": "none",
+    "sponsorName": "Taylor Dupuy",
+    "pageCount": 155,
+    "arxivId": null,
+    "doi": null,
+    "mscCodes": [
+     "11M26",
+     "14F20"
+    ],
+    "tags": [],
+    "tools": [
+     "Anthropic Claude Fable 5.1",
+     "Anthropic Claude Opus 5.5",
+     "Anthropic Claude Code",
+     "OpenAI Codex desktop harness; models gpt-6-astra, gpt-6-sol, gpt-6-luna",
+     "Lean Lean 4.34.1 with Mathlib v4.34.1",
+     "Anthropic Claude Sonnet 5.5"
+    ]
+   },
+   "keyword_hits": [],
+   "watched_authors": [],
+   "ai_mentions": [
+    "comments: …These AI-generated notes are deposited as an artifact of their time: a record of where a…",
+    "comments: …enerated notes are deposited as an artifact of their time: a record of where an AI-assisted survey of the Hilbert–Pólya and Deninger approach to the Riemann hypot…",
+    "comments: …er the notes were retitled and local file paths were removed. On 8 December the AI statement, the token appendix and the formalization section were brought up to …"
+   ]
+  },
+  {
+   "id": "hexagon:2612.00825",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.00825v3",
+   "title": "Alpöge's uniform Bombieri–Lang theorem resolves the Erdős–Ulam problem in every dimension: sets of points with rational pairwise distances lie in hypersurfaces of explicitly bounded degree",
+   "authors": [
+    "Floris Alderliefste"
+   ],
+   "abstract": "For every $n\\ge 2$, no set of points of $\\R^n$ with rational pairwise distances is dense: every such set lies in a hypersurface of degree at most $2^{2n}\\ack(23,3n+1)$, with $\\ack$ the Ackermann function. This resolves the Erdős–Ulam problem, posed for the plane, in every dimension. The proof rests on the uniform Bombieri–Lang theorem announced by L. Alpöge and an anonymous collaborator on 7 December 2026 as a Lean statement, whose proof has not appeared. In the plane this completes, with explicit bounds, the reductions of Tao and of Shaffaf to the Bombieri–Lang conjecture and, using also the announced uniform Mordell bound, the cardinality bound of Ascher, Braune and Turchet for sets in general position. What we add is geometric: compactified over the quadric of Möbius geometry, the variety of points at rational distance from $2n$ points in general position has only ordinary double points and ample canonical class, and the distance hypersurface of $m$ such points, about which Shaffaf asked, is of general type exactly when $m\\ge 2n+1$.",
+   "categories": [
+    "math.NT",
+    "math.AG",
+    "math.MG"
+   ],
+   "comments": "Version 3 (8 December 2026), rewritten by Claude Fable 5.2 (Anthropic) at effort max. The title and the abstract name the problem the paper resolves (Erdős–Ulam), the theorem it rests on (the uniform Bombieri–Lang statement announced by L. Alpöge and an anonymous collaborator) and the reductions it completes (Tao; Shaffaf; Ascher, Braune and Turchet). New: the compactification over the quadric of Möbius geometry, with only ordinary double points and ample canonical class; the distance hypersurface of m points in general position is of general type exactly when m ≥ 2n+1, which answers Shaffaf's question for points in general position; an explicit bound for Erdős Problem #213; every credit at its statement and page. Every statement of version 2 is kept. 17 pages.",
+   "date": "2026-12-08",
+   "version": 3,
+   "hexagon": {
+    "authorshipMode": "no-human-author-claimed",
+    "humanUnderstanding": "none",
+    "sponsorName": "Floris Alderliefste",
+    "pageCount": 17,
+    "arxivId": null,
+    "doi": null,
+    "mscCodes": [
+     "52C10",
+     "14G05",
+     "11G35",
+     "11D09"
+    ],
+    "tags": [
+     "AI-generated mathematics",
+     "Bombieri-Lang conjecture",
+     "Erdos-Ulam problem",
+     "distance covers",
+     "rational distance sets",
+     "rational points",
+     "uniform Bombieri-Lang",
+     "varieties of general type"
+    ],
+    "tools": [
+     "OpenAI GPT-6 Astra (ChatGPT Pro mode)",
+     "Anthropic Claude Opus 5.5 (effort max)",
+     "Anthropic Claude Fable 5.2 (effort max)",
+     "Anthropic Claude Sonnet 5.5 (title reader)"
+    ]
+   },
+   "keyword_hits": [],
+   "watched_authors": [],
+   "ai_mentions": [
+    "comments: …Version 3 (8 December 2026), rewritten by Claude Fable 5.2 (Anthropic) at effort max. The title and the abstract name the proble…",
+    "comments: …Version 3 (8 December 2026), rewritten by Claude Fable 5.2 (Anthropic) at effort max. The title and the abstract name the problem the paper resolves …"
+   ]
+  },
+  {
+   "id": "hexagon:2612.00818",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.00818v1",
+   "title": "New Cluster Phenomena and Cluster Structures (II): Quantum K-Theory, Novikov Peakons, Quantum Electrical Invariants, Curve Singularities, Positive Geometries, Deep Ideals, Heat Kernels, and Cluster Diffusions",
+   "authors": [
+    "Qiyue Tang"
+   ],
+   "abstract": "We compute integral $K$-groups for the quantum parameter fields of principal-coefficient ADE cluster algebras and their cyclic covers. We give type-$A$ cluster coordinates and a compatible Poisson bracket for localized Novikov peakon observables. At non-roots of unity, we construct electrical invariant vectors in finite ADE type and characterize generation by the half-spin columns in type $D_n$ for $n\\geq 4$. We construct positive intersection-cohomology bases for stable extension algebras of balanced maximal Cohen--Macaulay modules over split $E_6$, $E_7$, and $D_n$ curve singularities in sufficiently large characteristic. We compute canonical forms of directed $M$-matrix positive geometries and integral closures of powers of deep ideals in principal-coefficient ADE cluster algebras. For fixed time and ordered endpoints, we realize small positive multiples of strictly totally positive matrices by Brownian heat kernels with one smooth nonnegative killing potential. On positive frozen ADE Coxeter-square fibers, we construct reversible diffusions and obtain spectral-gap bounds and Weyl asymptotics.",
+   "categories": [
+    "math.RA",
+    "math.AG",
+    "math.QA"
+   ],
+   "comments": "This is the second paper in the series. On this scale, it assessed the work in this paper as being roughly at levels L6 and L7. I am posting this manuscript to share the mathematical results themselves, in the hope that they will lead to new mathematical discoveries and further theoretical developments.",
+   "date": "2026-12-08",
+   "version": 1,
+   "hexagon": {
+    "authorshipMode": "no-human-author-claimed",
+    "humanUnderstanding": "none",
+    "sponsorName": "Qiyue Tang",
+    "pageCount": 206,
+    "arxivId": null,
+    "doi": null,
+    "mscCodes": [
+     "13F60",
+     "14F43",
+     "17B37",
+     "46L80",
+     "60J60"
+    ],
+    "tags": [],
+    "tools": []
+   },
+   "keyword_hits": [
+    "quantum (cohomology|k.?theory)"
+   ],
+   "watched_authors": [],
+   "ai_mentions": []
+  },
+  {
+   "id": "hexagon:2612.00814",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.00814v2",
+   "title": "Rank Costs of the Tensor Swap and Its Secant Loci",
+   "authors": [
+    "Cristian Bulgaru"
+   ],
+   "abstract": "The tensor swap has two natural matrix cuts. We minimize the sum of the geometric means of the two ranks in a decomposition of the identity. Over every field the exact cost lies between $2N\\ln N-O(N)$ and $O(N^{\\sqrt2}(\\log N)^{2\\sqrt2+1/2})$. The same lower order holds under geometric degeneration. For the lower bounds we integrate rank constraints over aspect ratios and evaluate an integral Grassmannian intersection number by a unitary integral. For the upper bound we construct two integral factorizations of a crossing on the Hall lattice. In order five the first six residual ranks are $10,10,10,7,7,6$. A perturbed commutator identity controls the singular cases. The cost exceeds $81/4$ in every characteristic, by a census and two projection obstructions. We also determine the cost in order four and the codimensions of two multiplier failure loci. For geometric border $(3,5)$ the limiting crossed nets lie in a locus of dimension at most 44. In characteristic zero we prove that the integral boson construction has cost exponent exactly $\\sqrt2$, even under grouping of sublinear diameter.",
+   "categories": [
+    "math.AG",
+    "math.CO",
+    "math.RA",
+    "cs.CC"
+   ],
+   "comments": "Version 2 (68 pages): uniform field-independent bounds, exact order-five table f_5(1..6) = (10,10,10,7,7,6), all-characteristic D_K(5) > 81/4, limiting border (3,5) locus dimension <= 44, and sharp characteristic-zero integral boson exponent sqrt(2). Verification archive v2.0.0: doi:10.5281/zenodo.25147307 (concept DOI: doi:10.5281/zenodo.24976756).",
+   "date": "2026-12-08",
+   "version": 2,
+   "hexagon": {
+    "authorshipMode": "mixed",
+    "humanUnderstanding": "some",
+    "sponsorName": "Cristian Bulgaru",
+    "pageCount": 68,
+    "arxivId": null,
+    "doi": null,
+    "mscCodes": [
+     "15A69"
+    ],
+    "tags": [
+     "Grassmannian",
+     "border rank",
+     "matrix pencils",
+     "multigraded Hilbert numerator",
+     "operator Schmidt rank",
+     "partial transposition",
+     "tensor swap"
+    ],
+    "tools": []
+   },
+   "keyword_hits": [],
+   "watched_authors": [],
+   "ai_mentions": []
+  },
+  {
+   "id": "hexagon:2612.00809",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.00809v3",
+   "title": "Orevkov maps: the boundary of a possible counterexample to the plane Jacobian conjecture",
+   "authors": [
+    "Ryosuke Adachi"
+   ],
+   "abstract": "Orevkov maps are possible counterexamples to the plane Jacobian conjecture of the kind that Orevkov considered. An Orevkov map is a Keller map $F=(P,Q)$ with one dicritical component, with a branch curve that has one place at infinity and two characteristic pairs there, and with one further property. Orevkov states without proof the shape of the boundary of a compactified domain and derives relations between numerical data. We prove the shape and the relations for a compactification determined by the map, locate the line at infinity, and compute $\\deg P$ and $\\deg Q$. The relations have one solution of topological degree at most $9$, which earlier results on the degrees exclude. Hence every Orevkov map has topological degree at least $10$. The enumeration of the solutions of topological degree at most $9$ is formalized in Lean 4.",
+   "categories": [
+    "math.AG",
+    "math.AC"
+   ],
+   "comments": "Version 3 cites the companion papers II-IV by their identifiers (hexagon:2612.01005, hexagon:2612.01330, hexagon:2612.01169) and the Lean files as a reference, at commit cda4eb4 of https://github.com/callitanything/orevkov-maps-lean. Section 1.2 adds the observations of Domrina-Orevkov and of Orevkov that the known methods first stop at solutions of Orevkov's relations.",
+   "date": "2026-12-08",
+   "version": 3,
+   "hexagon": {
+    "authorshipMode": "mixed",
+    "humanUnderstanding": "some",
+    "sponsorName": "Ryosuke Adachi",
+    "pageCount": 64,
+    "arxivId": null,
+    "doi": null,
+    "mscCodes": [
+     "14R15",
+     "14E05",
+     "14H50",
+     "14E15"
+    ],
+    "tags": [
+     "Jacobian conjecture",
+     "Keller map",
+     "Lean",
+     "Orevkov",
+     "compactification;"
+    ],
+    "tools": [
+     "Anthropic Claude Fable 5.2",
+     "Anthropic Claude Opus 5.5",
+     "Lean Lean v4.37.0-rc1"
+    ]
+   },
+   "keyword_hits": [],
+   "watched_authors": [],
+   "ai_mentions": []
+  },
+  {
+   "id": "hexagon:2612.00798",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.00798v1",
+   "title": "792 Minimally Infinitesimally Rigid Real Embeddings of G_1664 in R^3 and a Formally Verified Omega(2.70987^|V|) Spatial Lower Bound",
+   "authors": [
+    "Ivan Besevic"
+   ],
+   "abstract": "We construct an exact small-integer spatial bar-and-joint framework for the 10-vertex, 24-edge minimally rigid spatial graph G_1664 (canonical graph encoding 4894450217603, complex embedding count c_3(G_1664) = 1664) that admits at least 792 pairwise distinct, minimally infinitesimally rigid real embeddings in R^3 modulo SE(3) (396 per orientation of its K_4 base, or 47.60% of the complex bound). This strictly improves the previous world record of 780 real embeddings (390 per K_4) on G_1664. Gluing k copies along their shared rigid base tetrahedron K_4 yields a (6k+4)-vertex, (18k+6)-edge minimally rigid spatial graph family Fan_1664(k) with at least 2 * 396^k pairwise distinct minimally infinitesimally rigid SE(3)-normalized real embeddings, establishing a new world-record asymptotic lower bound Omega(396^(|V|/6)) = Omega(2.70987^|V|) on the maximum number of real embeddings of minimally rigid graphs in R^3, strictly improving all prior bounds (132^(1/5) ~ 2.65532, 144^(1/5) ~ 2.70192, and 390^(1/6) ~ 2.70299). Every claim is unconditionally proved in pure-kernel Lean 4.36.0 using exact integer quadratic Krawczyk certificates with zero sorry, zero native_decide, and only the standard axioms [propext, Classical.choice, Quot.sound], alongside independent 320-digit arbitrary-precision verification (< 10^-320 residual).",
+   "categories": [
+    "math.MG",
+    "math.AG",
+    "math.CO",
+    "math.LO"
+   ],
+   "comments": "Unconditional pure-kernel Lean 4.36.0 proof + 320-digit Python verification (100% green CI). Code & certificates: https://github.com/ivan-fr/spatial-g1664-records-v2 | Zenodo DOI: 10.5281/zenodo.24970812",
+   "date": "2026-12-08",
+   "version": 1,
+   "hexagon": {
+    "authorshipMode": "mixed",
+    "humanUnderstanding": "some",
+    "sponsorName": "Ivan BESEVIC",
+    "pageCount": 5,
+    "arxivId": null,
+    "doi": null,
+    "mscCodes": [
+     "52C25",
+     "05C62"
+    ],
+    "tags": [],
+    "tools": [
+     "Google Gemini Neon",
+     "Lean Lean 4.36.0"
+    ]
+   },
+   "keyword_hits": [],
+   "watched_authors": [],
+   "ai_mentions": []
+  },
+  {
+   "id": "hexagon:2612.00794",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.00794v1",
+   "title": "ABC implies Serre's uniformity conjecture",
+   "authors": [
+    "Lucas Hamada"
+   ],
+   "abstract": "Let \\(E\\) be an elliptic curve over \\(\\mathbb{Q}\\) without complex multiplication. Write \\(A/B\\) for its \\(j\\)-invariant in lowest terms, and let \\(p\\) be a prime for which the Galois representation on \\(E[p]\\) is not surjective. We show that the radical of (1728AB(A-1728B)\\) is at most \\(\\max(|A|,B)^{c+o(1)}\\) as \\(p\\to\\infty\\), uniformly in \\(E\\), where \\(c=5/6+\\sqrt2/9<1\\). For \\(p\\ge10^{10}\\) the exponent \\(499/500\\) suffices. Hence any abc inequality with exponent \\(1+\\epsilon\\), where \\(\\epsilon<c^{-1}-1\\), implies that the representation on \\(E[p]\\) is surjective for every such \\(E\\) and every \\(p\\) larger than an explicit bound. The proof rests on three facts. First, at the primes where the radical is large, inertia acts on \\(E[p]\\) through elements of order three or four of the normalizer of a nonsplit Cartan subgroup. Second, at such a prime \\(E\\) is congruent to a curve with complex multiplication, so the graph in \\(E\\times E\\) of the inertia element lies, modulo a power of the prime, on the graph of an automorphism of that curve. Third, since \\(E\\) has no complex multiplication, such graphs impose independent conditions on the sections of line bundles on \\(E\\times E\\). The product formula, applied to one evaluation determinant, then gives the bound.",
+   "categories": [
+    "math.NT",
+    "math.AG"
+   ],
+   "comments": "29 pages",
+   "date": "2026-12-08",
+   "version": 1,
+   "hexagon": {
+    "authorshipMode": "no-human-author-claimed",
+    "humanUnderstanding": "some",
+    "sponsorName": "Lucas Hamada",
+    "pageCount": 29,
+    "arxivId": null,
+    "doi": null,
+    "mscCodes": [
+     "11G05",
+     "11F80",
+     "11G18",
+     "11G50",
+     "14G40"
+    ],
+    "tags": [
+     "Serre’s uniformity conjecture",
+     "abc conjecture",
+     "nonsplit Cartan subgroup"
+    ],
+    "tools": [
+     "OpenAI ChatGPT Sol 6.2",
+     "Anthropic Claude Opus 5.5"
+    ]
+   },
+   "keyword_hits": [],
+   "watched_authors": [],
+   "ai_mentions": []
+  },
+  {
+   "id": "hexagon:2612.00786",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.00786v1",
+   "title": "A Conditional Proof of Beal's Conjecture, with Geometric and Arithmetic Reductions",
+   "authors": [
+    "Yiran Yao"
+   ],
+   "abstract": "We prove Beal's conjecture under the explicit hypothesis $c\\le3300\\operatorname{rad}(abc)^{9/7}$ for coprime positive integers $a+b=c$. The proof combines published signature exclusions with an exact reduction to 2548 signatures and a complete finite search of 1464290732 base pairs. More precisely, any primitive Beal counterexample must strictly violate this radical bound. We then develop geometric and arithmetic reductions aimed at removing the hypothesis. For the actual primitive factor of a four-point cyclic Jacobian we prove $h_F(A)/\\dim A\\ge H/48-4\\log(4N)$, uniformly in the reduced exponents. Published logarithmic estimates yield effective finiteness in explicit ranges of the varying prime support, and a joint multiplicity argument gives the radical constant $\\Gamma=0.558068\\ldots$. Six marked CM elliptic curves admit a common untwisting extension of degree dividing $144$ over $\\mathbb Q(\\zeta_{12})$; their first-level class-group obstructions control the full valuation mass outside a precisely defined exceptional set. Mixed Hodge signatures impose growing coefficient-field requirements on a possible descent. Each result is placed in a route from a hypothetical Beal counterexample to a height bound or contradiction. We state the remaining upper-height, exceptional-support and finite exclusion obligations explicitly. The displayed radical hypothesis remains unproved, so the unconditional Beal problem remains open in this work.",
+   "categories": [
+    "math.NT",
+    "math.AG"
+   ],
+   "comments": "I had previously set the Baker-dependent route aside because I regarded Baker’s explicit factorial-form abc inequality as too strong an unproved hypothesis to be a promising starting point for an unconditional proof of Beal’s conjecture. I therefore did not pursue further verification of that conditional argument at the time, and redirected the investigation toward alternative approaches. On the morning of 8 December 2026 (Singapore time), I read Levent Alpöge’s announcement of claimed results on the abc conjecture, obtained with a colleague using Claude extensively. At the time of writing, I have not examined a complete proof of those claims, and the announcement does not establish the particular numerical inequality (1.1) required here. Nevertheless, if the announced results eventually yield that inequality, or another bound strong enough to imply it on primitive three-power sums, the conditional theorem in this paper would give Beal’s conjecture. This possibility prompted me to make the existing work public now. In reviewing recent work that morning, I also encountered two closely related preprints by Younso and Różański. In particular, Younso’s revised version gives a numerical abc-to-Beal implication using a closely related finite-search strategy. The mathematical overlap is discussed in the manuscript; I make no claim to public priority based on earlier private research. I have retained the results from the other attempted routes, including precise obstructions and the steps that remain open, in the hope that they will be useful in further work on Beal’s conjecture or related Diophantine problems. Perhaps the next researcher to put these results to use will be human, although, given the origins of this project, another AI system may be the more likely candidate. Either outcome would be welcome. This first public manuscript was assembled on a compressed schedule; its organization and exposition may benefit from further revision. Corrections and independent",
+   "date": "2026-12-08",
+   "version": 1,
+   "hexagon": {
+    "authorshipMode": "no-human-author-claimed",
+    "humanUnderstanding": "some",
+    "sponsorName": "Yiran Yao",
+    "pageCount": 42,
+    "arxivId": null,
+    "doi": null,
+    "mscCodes": [
+     "11D41",
+     "11G05",
+     "11G10",
+     "11J86",
+     "14H40"
+    ],
+    "tags": [
+     "Beal's conjecture"
+    ],
+    "tools": [
+     "OpenAI ChatGPT",
+     "OpenAI Codex"
+    ]
+   },
+   "keyword_hits": [],
+   "watched_authors": [],
+   "ai_mentions": [
+    "comments: …ement of claimed results on the abc conjecture, obtained with a colleague using Claude extensively. At the time of writing, I have not examined a complete proof of th…",
+    "comments: …ults to use will be human, although, given the origins of this project, another AI system may be the more likely candidate. Either outcome would be welcome. This …",
+    "abstract: …violate this radical bound. We then develop geometric and arithmetic reductions aimed at removing the hypothesis. For the actual primitive factor of a four-point cyc…"
+   ]
+  },
+  {
+   "id": "hexagon:2612.00772",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.00772v1",
+   "title": "The Heavy Sack Theorem: the integral Hodge conjecture for the Fermat fourfolds of degree 6, 8, 9, 10, 12, 14, 15, 20 and 5ℓ for every prime ℓ ≥ 7, of degree 44 away from the prime 11, and the free primes in every even dimension",
+   "authors": [
+    "Rafael Amichis Luengo"
+   ],
+   "abstract": "Let $X^4_m=\\{z_0^m+\\dots+z_5^m=0\\}\\subset\\mathbb{P}^5$ be the Fermat fourfold of degree $m$. The integral Hodge conjecture asks whether every class in $H^{2,2}(X^4_m)\\cap H^4(X^4_m,\\mathbb{Z})$ is a $\\mathbb{Z}$-linear combination of classes of algebraic surfaces. It was known for $m\\le5$ (for cubic fourfolds by Voisin, and for $m=4,5$ by Aljovin, Movasati and Villaflor with linear cycles), and for $m=6$ it was known with coefficients in $\\mathbb{Z}[1/6]$ (Braun, Fortin, López García and Villaflor, who write that the integral case is open). We prove the integral Hodge conjecture for $X^4_m$, $m=6,8,9,10,12,14,15,20$, for $X^4_{5\\ell}$ for every prime $\\ell\\ge7$, and for $X^4_{44}$ with coefficients in $\\mathbb{Z}[1/11]$. The proof is computer-assisted at the primes dividing $m$, and pencil elsewhere. The algebraic surfaces are images of products of curves of the Fermat surface $X^2_m$ under Shioda's inductive structure, where every integral Hodge class is algebraic by Lefschetz's $(1,1)$ theorem; for $m=12$ we also use half-pushes, halves of such images that are integral algebraic cycles. Three results are proved by pencil for every $m$ and used on the way: the integral transfer formula of Shioda's map $X^r\\times X^s\\dashrightarrow X^{r+s}$ in the Pham basis, whose fee is $1/(1-\\zeta^t)$ in every even dimension (Theorem B); the lemma that makes $1/d$-pushes integral and algebraic (Theorem C); and the descent through a pair of slots, an algebraic correspondence with an integer kernel (Theorem D). On the sextic surface we find $\\mathrm{NS}(X^2_6)/\\langle\\text{lines, Aoki–Shioda curves}\\rangle\\cong(\\mathbb{Z}/3)^{18}$ (Theorem E). In every even dimension $n$ and every degree $m$ we prove (Theorem F) that if every Hodge character is reached from the surface by Shioda's glue splits, permutations and the descent through a pair, then $\\mathrm{Hdg}/\\mathrm{Alg}(X^n_m)$ is a finite group whose order has only prime factors dividing $m$; a lattice criterion, run with two independent engines, shows that this holds in every even dimension for every $m\\le64$ except $25,33,35,39,40,44,45,49,50,51,52,55,56,57,63$, in dimension $4$ for $m=44,52$, and in dimension $\\le6$ for $m=51,57$. For the lattice of linear cycles the statement is due to Degtyarev and Shimada; it is new where linear cycles do not span the Hodge classes. So $\\mathrm{Hdg}/\\mathrm{Alg}(X^4_{44})$ is a $\\{2,11\\}$-group. Where products leave open pieces at the primes dividing $m$ we use explicit surfaces that are not products: tropes built on Kummer's quartic identity and, at $5$ for $m=20$, a surface built on Newton's identity (Theorems G and H). So $\\mathrm{Hdg}/\\mathrm{Alg}(X^4_{44})$ is a finite $11$-group. At the primes dividing $15$, $35$ and $5\\ell$ we use Aoki's cycles and, at the prime $\\ell$ of $X^4_{5\\ell}$, $\\ell\\ge7$, a new cycle: the pull-back of a divisor on a quotient of the Fermat surface $X^2_{5\\ell}$ (Theorems 35 and 5$\\ell$). The primes that do not divide $m$ are treated for every degree, without the hypothesis of Theorem F, in The Piggy Bank Theorem (hexagon:2612.00291). This work has not been refereed by a human expert.",
+   "categories": [
+    "math.AG",
+    "math.NT"
+   ],
+   "comments": "Corresponds to version 4 of the Zenodo record https://doi.org/10.5281/zenodo.24948920.",
+   "date": "2026-12-08",
+   "version": 1,
+   "hexagon": {
+    "authorshipMode": "no-human-author-claimed",
+    "humanUnderstanding": "some",
+    "sponsorName": "Rafael Amichis Luengo",
+    "pageCount": 30,
+    "arxivId": null,
+    "doi": null,
+    "mscCodes": [
+     "14C25",
+     "14C30",
+     "14J70"
+    ],
+    "tags": [
+     "Fermat varieties",
+     "algebraic cycles",
+     "integral Hodge conjecture"
+    ],
+    "tools": [
+     "Anthropic Claude Code",
+     "SageMath SageMath",
+     "Python Python 3 (NumPy)",
+     "Singular Singular"
+    ]
+   },
+   "keyword_hits": [
+    "psi.?class|kappa class|lambda class|hodge (bundle|class|integral)"
+   ],
+   "watched_authors": [],
+   "ai_mentions": []
+  },
+  {
+   "id": "hexagon:2612.00764",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.00764v1",
+   "title": "Locally symmetric fake quadric fourfolds",
+   "authors": [
+    "Nuno Filipe Cardoso"
+   ],
+   "abstract": "We construct the first locally symmetric fake quadric fourfolds, three pairwise nonbiholomorphic compact quotients of the bounded symmetric domain of $\\mathrm{SU}(2,2)$. Each has Euler characteristic six, the least possible for a smooth compact quotient of the domain. The construction uses two unitary involutions on one division algebra over $\\mathbb{Q}(\\sqrt{-7})$. Their integral cohomology rings modulo torsion are isomorphic to that of the smooth quadric $Q^4$. Two of the fourfolds share a connected étale double cover. Each of these two fourfolds contains five totally geodesic fake quadric surfaces meeting pairwise transversely at the same two points. A single arrangement on the cover maps isomorphically onto the two arrangements, giving a common étale neighborhood and isomorphic formal completions. The third fourfold contains two such surfaces meeting transversely at two points. We compute the automorphism groups, construct models over $\\mathbb{Q}$ with good reduction at $5$, and determine the Galois action on the primitive middle class.",
+   "categories": [
+    "math.AG",
+    "math.NT"
+   ],
+   "comments": "",
+   "date": "2026-12-08",
+   "version": 1,
+   "hexagon": {
+    "authorshipMode": "no-human-author-claimed",
+    "humanUnderstanding": "some",
+    "sponsorName": "Nuno Filipe Cardoso",
+    "pageCount": 38,
+    "arxivId": null,
+    "doi": null,
+    "mscCodes": [
+     "22E40",
+     "14J35",
+     "11F75",
+     "14F25",
+     "14G35"
+    ],
+    "tags": [
+     "Fake compact Hermitian symmetric space",
+     "Shimura variety",
+     "arithmetic lattice",
+     "fake quadric",
+     "totally geodesic surface"
+    ],
+    "tools": [
+     "OpenAI ChatGPT",
+     "Anthropic Claude"
+    ]
+   },
+   "keyword_hits": [],
+   "watched_authors": [],
+   "ai_mentions": []
+  },
+  {
+   "id": "hexagon:2612.00757",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.00757v1",
+   "title": "Counterexamples to pole order $E_2$-degeneration and top computability for hyperplane arrangements",
+   "authors": [
+    "Qiyue Tang"
+   ],
+   "abstract": "We disprove Dimca and Sticlaru's pole order $E_2$-degeneration and top-computability conjectures (2017) for hyperplane arrangements and free locally quasihomogeneous hypersurfaces.",
+   "categories": [
+    "math.AG",
+    "math.AT"
+   ],
+   "comments": "I am posting this manuscript to share the mathematical results themselves. In doing so, I do not seek to assert ownership of the results or claim priority. I welcome anyone interested in checking the arguments or preparing a finished account, and I believe the eventual scholarly credit should go to those who undertake that work.",
+   "date": "2026-12-08",
+   "version": 1,
+   "hexagon": {
+    "authorshipMode": "no-human-author-claimed",
+    "humanUnderstanding": "some",
+    "sponsorName": "Qiyue Tang",
+    "pageCount": 10,
+    "arxivId": null,
+    "doi": null,
+    "mscCodes": [
+     "32S22",
+     "32S40",
+     "32S55"
+    ],
+    "tags": [],
+    "tools": []
+   },
+   "keyword_hits": [],
+   "watched_authors": [],
+   "ai_mentions": []
+  },
+  {
+   "id": "hexagon:2612.00754",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.00754v1",
+   "title": "Uniform boundedness of rational torsion for abelian varieties over global function fields",
+   "authors": [
+    "Fengyuan Lin"
+   ],
+   "abstract": "For every prime power $q$ and integer $g\\geq 1$, we prove a uniform bound for the entire rational torsion group of a $g$-dimensional abelian variety over $\\mathbf{F}_q(T)$, including its characteristic-primary part. The argument combines point-preserving height normalization, local metric and intersection estimates, full-multiplicity auxiliary sections, and rational descent to successively smaller abelian subvarieties. We also deduce uniform bounds over finite extensions of bounded degree and over fixed global function fields. No restriction on polarization or reduction type is imposed.",
+   "categories": [
+    "math.NT",
+    "math.AG"
+   ],
+   "comments": "",
+   "date": "2026-12-08",
+   "version": 1,
+   "hexagon": {
+    "authorshipMode": "no-human-author-claimed",
+    "humanUnderstanding": "some",
+    "sponsorName": "Fengyuan Lin",
+    "pageCount": 45,
+    "arxivId": null,
+    "doi": null,
+    "mscCodes": [
+     "11G10",
+     "14K15",
+     "11G35"
+    ],
+    "tags": [
+     "abelian varieties",
+     "global function fields",
+     "positive characteristic",
+     "rational torsion",
+     "uniform boundedness"
+    ],
+    "tools": []
+   },
+   "keyword_hits": [],
+   "watched_authors": [],
+   "ai_mentions": []
+  },
+  {
+   "id": "hexagon:2612.00750",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.00750v1",
+   "title": "The Asymptotic Order of the Number of Distinct Multinomial Coefficients",
+   "authors": [
+    "Rossi, Giovanni"
+   ],
+   "abstract": "Let $M(n)$ be the number of distinct multinomial coefficients with upper entry $n$, with no restriction on the number of lower entries. We prove that $\\log M(n)=\\Theta(\\sqrt{n/\\log n})$. The upper bound follows by counting nonincreasing prime-valuation signatures of factorial products subject to a total-weight constraint. We give two counting arguments, one based on partition diagrams and the other adapting the dyadic method of Erdős and Graham. Together with an elementary prime-subset lower bound related to the prime-partition construction of Andrews, Knopfmacher and Zimmermann, this determines the logarithmic growth order and disproves their Conjectures 14, 15 and 18; the inequality in their Conjecture 17 holds for all sufficiently large $n$. We also establish the same logarithmic growth order for the number of distinct vertex counts of permutohedral faces at fixed dimension in the stable range. Applications to fixed-rate Variant I permutation source codes determine the logarithmic growth order of the number and average density of attainable rates, including the number of rate points for a fixed number of concentric subcodes. The two-sided order estimates require only elementary prime-counting bounds; none of the asymptotic conclusions relies on computation.",
+   "categories": [
+    "math.CO"
+   ],
+   "comments": "First public preprint. The investigation was originated and directed by the author, with substantial assistance from ChatGPT (OpenAI) as mathematical interlocutor and Codex (OpenAI) in computational implementation, verification and selected proof developments. The principal mathematical results are analytical and do not depend on computational verification. The accompanying reproducibility materials, including source code, numerical datasets and independent verification programs, are publicly available on Zenodo: https://doi.org/10.5281/zenodo.24958391",
+   "date": "2026-12-08",
+   "version": 1,
+   "hexagon": {
+    "authorshipMode": "mixed",
+    "humanUnderstanding": "all",
+    "sponsorName": "Giovanni Rossi",
+    "pageCount": 9,
+    "arxivId": null,
+    "doi": null,
+    "mscCodes": [
+     "05A10",
+     "05A17"
+    ],
+    "tags": [
+     "Factorial products",
+     "Multinomial coefficients",
+     "Permutation source coding",
+     "Permutohedron",
+     "Prime valuations",
+     "enumerative combinatorics",
+     "integer partitions"
+    ],
+    "tools": [
+     "OpenAI ChatGPT GPT 6.2"
+    ]
+   },
+   "keyword_hits": [],
+   "watched_authors": [],
+   "ai_mentions": [
+    "comments: …ion was originated and directed by the author, with substantial assistance from ChatGPT (OpenAI) as mathematical interlocutor and Codex (OpenAI) in computational imple…",
+    "comments: …riginated and directed by the author, with substantial assistance from ChatGPT (OpenAI) as mathematical interlocutor and Codex (OpenAI) in computational implementatio…",
+    "comments: …h substantial assistance from ChatGPT (OpenAI) as mathematical interlocutor and Codex (OpenAI) in computational implementation, verification and selected proof devel…"
+   ]
+  },
+  {
+   "id": "hexagon:2612.00746",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.00746v1",
+   "title": "Semistable models of smooth rigid spaces",
+   "authors": [
+    "Julian Quast"
+   ],
+   "abstract": "Let $K$ be a complete discretely valued field of residue characteristic $p>0$ and $C$ the completion of an algebraic closure of $K$. Assuming one statement about ideals on models over the ring of integers of the algebraic closure, taken from the Lean development \\emph{Resolution} posted by Bhatt and Koll\\'ar, we show that a smooth quasi-compact separated rigid space over $C$ has a strictly semistable formal model dominating any given formal model, provided that it is locally algebraizable: every point of its Berkovich space has a neighbourhood which is the generic fibre of the completion of a flat scheme of finite type with smooth generic fibre. This includes smooth affinoid spaces, smooth proper spaces and their quasi-compact open subspaces. Over a finite extension $F$ of $K$ the same holds after a finite extension of $F$.",
+   "categories": [
+    "math.AG"
+   ],
+   "comments": "This document was prepared with the greatest possible care shortly after the release of the Lean formalization on Resolution of Singularities and Semistable Reduction. Revisions are planned once the material is better understood. Comments and suggestions are very welcome!",
+   "date": "2026-12-08",
+   "version": 1,
+   "hexagon": {
+    "authorshipMode": "no-human-author-claimed",
+    "humanUnderstanding": "none",
+    "sponsorName": "Julian Quast",
+    "pageCount": 16,
+    "arxivId": null,
+    "doi": null,
+    "mscCodes": [
+     "14G22",
+     "14D06",
+     "14E15"
+    ],
+    "tags": [
+     "rigid spaces",
+     "semistable model",
+     "semistable reduction"
+    ],
+    "tools": [
+     "Anthropic Claude Fable 5.2",
+     "OpenAI ChatGPT Astra 6.2"
+    ]
+   },
+   "keyword_hits": [],
+   "watched_authors": [],
+   "ai_mentions": []
+  },
+  {
+   "id": "hexagon:2612.00741",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.00741v1",
+   "title": "The Fermat class in big Witt vectors and a canonical class in H^2_et(K, Z_p(2))",
+   "authors": [
+    "Zeng Chunping"
+   ],
+   "abstract": "Let K = [Teich(1+x)] - [Teich(x)] - [Teich(1)] in W_big(Z[x]) be the total Fermat class in the big Witt ring; its n-th ghost component is B_n(x) = (1+x)^n - x^n - 1. We prove three results. (i) Local recovery: for every prime p, the restriction of K to the p-typical truncation set {1, p} equals V(L_{2,p}(x)), where L_{2,p} = B_p/p; thus one class encodes every p-typical Witt curvature. (ii) Non-decomposability in the Witt model: the ghost family (B_n) is not in the image of any fusing functor assembled from the prime-power coordinates; the composite coordinate defect Delta_{q,l} = B_{ql} - q L_{2,q}^l - l L_{2,l}^q = ql a_{ql}(K) is nonzero for all distinct primes q, l and admits no decomposition u(q) + v(l). (iii) Main theorem: for R = Z_p[[x]]_{(p)}, F = Frac(R), and the big Witt E-realisation E: W_big(Z[x]) -> 1 + x Z_p[[x]], the map a |-> Theta_p(a) = ( {E(a)(x), p} mod p^n )_{n>=1} in H^2_et(F, Z_p(2)) is a well-defined group homomorphism, and Theta_p(K) is nonzero for every prime p, including p = 2. The proof is elementary: E(K)(x) = 1 + x^3/(1-x-x^2) = 1 + sum_{m>=3} F_{m-2} x^m (Fibonacci coefficients), with c_3 = c_4 = 1; the degree-3 coefficient detects the class for every p != 3 and the degree-4 coefficient for p = 3. We use the norm residue theorem for fields (Merkurjev-Suslin), tame symbols for a DVR with imperfect residue field, and Frobenius on F_p((x)). No Quillen-Lichtenbaum comparison, no lim^1 vanishing, no Henselian or perfect-residue-field hypothesis, and no archimedean input occur.",
+   "categories": [
+    "math.AG",
+    "math.NT"
+   ],
+   "comments": "",
+   "date": "2026-12-08",
+   "version": 1,
+   "hexagon": {
+    "authorshipMode": "human",
+    "humanUnderstanding": "all",
+    "sponsorName": "Zeng Chunping",
+    "pageCount": 11,
+    "arxivId": null,
+    "doi": null,
+    "mscCodes": [
+     "19F15",
+     "13F35",
+     "11S70",
+     "14F22",
+     "19D45"
+    ],
+    "tags": [
+     "big Witt vectors， Fermat class，Milnor K-theory，norm residue isomorphism"
+    ],
+    "tools": []
+   },
+   "keyword_hits": [],
+   "watched_authors": [],
+   "ai_mentions": []
+  }
+ ],
+ "replacements": []
+}

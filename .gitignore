@@ -1,0 +1,8 @@
+.work/
+.cache/
+.claude/
+__pycache__/
+*.pyc
+_site/
+secrets.env
+*.key

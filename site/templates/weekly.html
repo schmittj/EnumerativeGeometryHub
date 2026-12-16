@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% import "macros.html" as m %}
+{% block main %}
+<div class="dayhead"><h1>{{ w.title }}</h1><div class="small muted">Week of {{ w.range }}</div></div>
+<div class="prose">{{ w.intro_html }}</div>
+{% for s in w.sections %}
+<section class="wsec">
+  <h2>{{ s.heading }}</h2>
+  <div class="prose">{{ s.body_html }}</div>
+</section>
+{% endfor %}
+{% if w.index %}
+<details class="fold" open>
+  <summary>All items this week <span class="count">{{ w.index|length }}</span></summary>
+  <ul class="lines">
+  {% for it in w.index %}<li>{{ m.pills(it) }} <a href="{{ it.url }}">{{ it.title|inline }}</a> <span class="muted">({{ m.authors(it.authors, 2) }})</span> <a class="small muted" href="{{ root }}daily/{{ it.date }}/#{{ it.id|replace(':', '-')|replace('/', '-') }}">{{ it.date[5:] }}</a></li>{% endfor %}
+  </ul>
+</details>
+{% endif %}
+{% endblock %}

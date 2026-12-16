@@ -1,0 +1,15 @@
+name: Suggest a paper or source
+description: A paper we missed, or a source to follow (personal page, repository, feed).
+title: "[suggest] "
+labels: ["suggestion"]
+body:
+  - type: input
+    id: link
+    attributes:
+      label: Link
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it belongs here (optional)

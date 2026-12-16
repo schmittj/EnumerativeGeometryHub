@@ -1,0 +1,11 @@
+name: Feedback
+description: Anything about the site, the selection, the newsletter.
+title: "[feedback] "
+labels: ["feedback"]
+body:
+  - type: textarea
+    id: feedback
+    attributes:
+      label: Feedback
+    validations:
+      required: true

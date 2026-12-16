@@ -1,0 +1,19 @@
+name: Add mathematical context
+description: "For example: Section 2 follows from an older result; this uses the same method as ...; a related computation exists."
+title: "[context] "
+labels: ["context"]
+body:
+  - type: input
+    id: item
+    attributes:
+      label: Item
+      description: Filled in automatically when you come from the site.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: With links where possible. Shown on the site after a maintainer accepts it.
+    validations:
+      required: true
