@@ -1,0 +1,98 @@
+[
+ {
+  "id": "web:8bec131f1631",
+  "source": "Web discovery",
+  "url": "https://github.com/FireflySentinel/mnop-conjecture",
+  "title": "The primary MNOP correspondence for smooth projective threefolds",
+  "authors": [
+   "Qiyuan (Alex) Gu"
+  ],
+  "abstract": "Paper repository (PDF + TeX, Zenodo 10.5281/zenodo.25256105 / record 25256820) claiming the primary GW/DT correspondence of MNOP and rationality of reduced DT series for all smooth projective threefolds, via reduction to equivariant local curves. README states the formula for odd insertions and empty insertion list; scope of claim is unclear on the page. Not reviewed.",
+  "date": "2026-12-15",
+  "comments": "Found by the discovery agent (Claude Opus 5.5) via: GitHub search API: gromov-witten repositories pushed after 2026-12-02. Kind: manuscript. Summary written by the discovery agent, not by the authors."
+ },
+ {
+  "id": "web:a22b2dc1aae9",
+  "source": "Web discovery",
+  "url": "https://github.com/bwuebben/universal-curve-counting",
+  "title": "universal-curve-counting (23 preprints on universal curve counting, local GW theory, stable pairs, Hilbert schemes of curves)",
+  "authors": [
+   "Bernd Johannes Wuebben"
+  ],
+  "abstract": "Collection of preprints with LaTeX and exact calculations around Pardon's universal curve counting and local curves. Added Dec 12-13: spectral-cover formulas for the stable-pair index on balanced local curves, a spectral cubic crossing formula, several Hilbert-scheme-of-curves preprints, and 'Stable pairs over a triple curve and an obstruction to integral splitting'.",
+  "date": "2026-12-13",
+  "comments": "Found by the discovery agent (Claude Opus 5.5) via: GitHub search API: gromov-witten repositories pushed after 2026-12-02. Kind: repository. Summary written by the discovery agent, not by the authors."
+ },
+ {
+  "id": "web:ef2c48a4508c",
+  "source": "Web discovery",
+  "url": "https://github.com/schmittj/M27ct-gorenstein",
+  "title": "The tautological ring of M_{2,7}^ct in codimension 4",
+  "authors": [
+   "Johannes Schmitt"
+  ],
+  "abstract": "Code, logs and report computing dim R^4(M_{2,7}^ct) = 52330 and showing the λ_2-pairing in codimension 4 is perfect (Gorenstein), via S_7-isotypic rank computations mod two primes and admcycles relations; claimed to settle the last open case of the compact-type Gorenstein classification (Canning-Larson-Schmitt). Computation run by Claude under supervision.",
+  "date": "2026-12-07",
+  "comments": "Found by the discovery agent (Claude Opus 5.5) via: GitHub search API: 'tautological' repositories pushed after 2026-12-02. Kind: repository. Summary written by the discovery agent, not by the authors."
+ },
+ {
+  "id": "web:2627a3cdfea5",
+  "source": "Web discovery",
+  "url": "https://github.com/theckl/NagataConjecture",
+  "title": "NagataConjecture: A high-standard Lean formalization of Open AI's proof of Nagata's Conjecture and beyond",
+  "authors": [
+   "theckl"
+  ],
+  "abstract": "New Lean project (first commit Dec 5, active through Dec 14, with blueprint) re-formalizing OpenAI's proof of Nagata's conjecture to reusable-library standards, with improvements to the informal proof; intended as a benchmark for AI-generated formalization quality and a base for consequences of the method. Work in progress.",
+  "date": "2026-12-05",
+  "comments": "Found by the discovery agent (Claude Opus 5.5) via: Web search: Lean formalization Nagata conjecture Seshadri constants repository. Kind: repository. Summary written by the discovery agent, not by the authors."
+ },
+ {
+  "id": "web:915bb7b80d0a",
+  "source": "Web discovery",
+  "url": "https://zenodo.org/records/24975915",
+  "title": "A degree-one tautological vanishing criterion for genus-two strata with simple zeros and prescribed poles",
+  "authors": [
+   "Tomás Correia"
+  ],
+  "abstract": "Exact criterion for nonvanishing in rational Chow of the tautological class on projectivized genus-two strata of k-differentials with simple zeros and prescribed poles; yields two infinite families of counterexamples to Chen-Larson Conjecture 1.4. Proof and text produced by OpenAI Codex (GPT-6); human review and Lean verification stated as pending.",
+  "date": "2026-12-08",
+  "comments": "Found by the discovery agent (Claude Opus 5.5) via: Zenodo API search 'moduli space' AND curves, most recent. Kind: manuscript. Summary written by the discovery agent, not by the authors."
+ },
+ {
+  "id": "web:90dc5f630a9e",
+  "source": "Web discovery",
+  "url": "https://zenodo.org/records/25068635",
+  "title": "Exact polynomiality and disproof of Readdy's conjecture on the Hilbert series of the moduli space Mbar(0,n)",
+  "authors": [
+   "Tomás Correia"
+  ],
+  "abstract": "Studies diagonal exponential generating functions of the Hilbert series of H^*(Mbar_{0,n+3}); proves an exact replacement theorem and disproves Readdy's polynomiality conjecture for all k ≥ 2 (normalized quantity polynomial only for k = 0, 1). AI-assisted; v2 adds a Lean 4 formalization of the main theorems with no sorries.",
+  "date": "2026-12-10",
+  "comments": "Found by the discovery agent (Claude Opus 5.5) via: Zenodo API search 'moduli space' AND curves, most recent. Kind: manuscript. Summary written by the discovery agent, not by the authors."
+ },
+ {
+  "id": "web:1a1b1a979c28",
+  "source": "Web discovery",
+  "url": "https://github.com/1khvled/monotone-hurwitz-02",
+  "title": "Real-Rootedness and Strict Interlacing of Genus-0 Two-Point Deformed Monotone Hurwitz Numbers",
+  "authors": [
+   "Khaled Abdelli"
+  ],
+  "abstract": "Lean 4/Mathlib formalization (no sorries) plus preprint PDF and Zenodo record proving Coulter-Do-Moskovsky Conjectures 3.13 (real-rootedness) and 3.14 (strict interlacing) for deformed monotone Hurwitz numbers in the case (g,n) = (0,2), all μ1, μ2 ≥ 1.",
+  "date": "2026-12-13",
+  "comments": "Found by the discovery agent (Claude Opus 5.5) via: GitHub search API: hurwitz repositories pushed after 2026-12-02. Kind: repository. Summary written by the discovery agent, not by the authors."
+ },
+ {
+  "id": "web:ea4db1fcdf14",
+  "source": "Web discovery",
+  "url": "https://zenodo.org/records/24766724",
+  "title": "Di Yang's S3(QH(P2)) coefficient integrality",
+  "authors": [
+   "Zixuan He"
+  ],
+  "abstract": "Proves that every normalised coefficient M_n in Di Yang's example for the quantum cohomology of P^2 is an integer and that M_n is even for odd n > 1, answering a question of Yang (integrality away from 2 was due to Zhengfei Huang), via an exact recurrence and 2-adic case analysis.",
+  "date": "2026-12-03",
+  "comments": "Found by the discovery agent (Claude Opus 5.5) via: Zenodo API search Donaldson-Thomas/enumerative/quantum cohomology, most recent. Kind: manuscript. Summary written by the discovery agent, not by the authors."
+ }
+]

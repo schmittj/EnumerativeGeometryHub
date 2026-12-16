@@ -54,7 +54,7 @@ def md(text: str) -> str:
     t = re.sub(r"\$\$.+?\$\$|\$[^$\n]+?\$", stash, text or "", flags=re.S)
     h = markdown.markdown(t, extensions=["sane_lists"])
     h = re.sub(r"\x00(\d+)\x00", lambda m: html.escape(keep[int(m.group(1))], quote=False), h)
-    return nh3.clean(h, tags={"p", "a", "em", "strong", "ul", "ol", "li", "code", "blockquote", "br"},
+    return nh3.clean(h, tags={"p", "a", "em", "strong", "ul", "ol", "li", "code", "blockquote", "br", "h2", "h3", "h4"},
                      attributes={"a": {"href"}}, url_schemes={"https", "http"})
 
 
@@ -66,7 +66,8 @@ def build(tree: Path, out: Path, variant: str | None = None, root_prefix: str = 
     scope = load_scope()
     repo = scope["repo"]
     site = {"title": scope["title"], "short": scope.get("short", "Enumerative Geometry & Moduli"),
-            "tagline": scope["tagline"], "issue_base": f"https://github.com/{repo}/issues/new"}
+            "tagline": scope["tagline"], "issue_base": f"https://github.com/{repo}/issues/new",
+            "stealth": scope.get("stealth", False)}
     env = jinja2.Environment(loader=jinja2.FileSystemLoader(SITE / "templates"), autoescape=True,
                              trim_blocks=True, lstrip_blocks=True)
     env.filters["inline"] = inline
@@ -187,6 +188,7 @@ def build(tree: Path, out: Path, variant: str | None = None, root_prefix: str = 
     page("about/index.html", "about.html", 1, nav="about", page_title="About",
          about_html=jinja2.utils.markupsafe.Markup(md(about)))
     write_feed(out, scope, issues, weeklies)
+    (out / "robots.txt").write_text("User-agent: *\nDisallow: /\n" if site["stealth"] else "User-agent: *\nAllow: /\n")
     print(f"built {out}: {len(issues)} daily issues, {len(stories)} stories, {len(weeklies)} weekly")
 
 

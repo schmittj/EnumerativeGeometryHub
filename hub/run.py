@@ -118,8 +118,20 @@ def daily(engine: str, dry: bool) -> None:
         if hard:  # never turn a failed collection into a thin issue
             cand.unlink()
             raise RuntimeError(f"arXiv collection failed: {hard}")
+        if os.environ.get("EG_HUB_DISCOVER", "1") == "1":  # free-ranging web discovery (run-in phase)
+            r = subprocess.run([sys.executable, "-m", "hub.discover", "--date", today.isoformat(), "--engine", engine,
+                                "--days", str(max(1, (today - dt.date.fromisoformat(since)).days + 1)),
+                                "--tree", tree], cwd=ROOT)
+            if r.returncode != 0:
+                ping(False, f"discovery failed for {today}; continuing without it")
         subprocess.run([sys.executable, "-m", "hub.curate", "--date", today.isoformat(), "--engine", engine,
                         "--tree", tree], cwd=ROOT, check=True)
+        checker = os.environ.get("EG_HUB_CHECKER", "codex" if engine == "claude" else "claude")
+        if checker != "none":  # independent fact-check by the other model family; failure is reported, not fatal
+            r = subprocess.run([sys.executable, "-m", "hub.factcheck", "--date", today.isoformat(),
+                                "--engine", checker, "--tree", tree], cwd=ROOT)
+            if r.returncode != 0:
+                ping(False, f"fact-check failed for {today}; publishing unchecked")
     if not issue.exists():
         raise RuntimeError("curation produced no issue")
     d = json.loads(issue.read_text())

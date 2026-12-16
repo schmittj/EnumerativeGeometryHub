@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+{% if site.stealth %}<meta name="robots" content="noindex, nofollow">{% endif %}
 <title>{% if page_title %}{{ page_title }} · {% endif %}{{ site.title }}</title>
 <meta name="description" content="{{ description or site.tagline }}">
 <link rel="stylesheet" href="{{ root }}static/style.css">

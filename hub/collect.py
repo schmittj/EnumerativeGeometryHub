@@ -28,7 +28,8 @@ UA = "EnumerativeGeometryHub/0.1 (research news digest; https://github.com/schmi
 CACHE = ROOT / ".cache"
 
 
-def fetch(url: str, *, cache: bool = True, sleep: float = 0.0, timeout: int = 60, tries: int = 4) -> bytes:
+def fetch(url: str, *, cache: bool = True, sleep: float = 0.0, timeout: int = 60, tries: int = 4,
+          headers: dict | None = None) -> bytes:
     """GET with a file cache under .cache/ (keyed by URL) and polite retries."""
     path = CACHE / "http" / re.sub(r"[^A-Za-z0-9._-]+", "_", url)[:200]
     if cache and path.exists():
@@ -36,7 +37,7 @@ def fetch(url: str, *, cache: bool = True, sleep: float = 0.0, timeout: int = 60
     err = None
     for i in range(tries):
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": UA})
+            req = urllib.request.Request(url, headers={"User-Agent": UA, **(headers or {})})
             with urllib.request.urlopen(req, timeout=timeout) as r:
                 data = r.read()
             if cache:
@@ -199,6 +200,7 @@ def hexagon(since: str, until: str, scope: dict) -> list[dict]:
             out.append({
                 "id": f"hexagon:{ident}", "source": "Hexagon",
                 "url": f"https://hexagonmath.org/abs/{ident}v{v}",
+                "pdf": (w.get("links") or {}).get("pdf") or f"https://hexagonmath.org/pdf/{ident}v{v}",
                 "title": normalize_ws(w.get("title", "")),
                 "authors": [a["name"] for a in w.get("authors", [])],
                 "abstract": normalize_ws(w.get("abstract", "")),
@@ -285,6 +287,57 @@ def github_oai_revised(since: str, until: str) -> list[dict]:
     return out
 
 
+# ---------------------------------------------------------------- Zenodo and GitHub search
+
+def zenodo(since: str, until: str, scope: dict) -> list[dict]:
+    """Zenodo records created in [since, until) matching the configured queries and a scope keyword."""
+    kws = [re.compile(k, re.I) for k in scope["keywords"]]
+    out, seen = [], set()
+    for q in scope.get("zenodo", {}).get("queries", []):
+        query = f"({q}) AND created:[{since} TO {until}]"
+        url = "https://zenodo.org/api/records?" + urllib.parse.urlencode({"q": query, "sort": "mostrecent", "size": 25})
+        d = json.loads(fetch(url, cache=False, sleep=1, headers={"Accept": "application/json"}))
+        for h in d["hits"]["hits"]:
+            m = h["metadata"]
+            rid = str(h.get("conceptrecid") or h["id"])
+            if rid in seen or (m.get("resource_type") or {}).get("type") not in ("publication", "software", "dataset", None):
+                continue
+            text = f"{m.get('title', '')} {re.sub(r'<[^>]+>', ' ', m.get('description') or '')}"
+            if not any(k.search(text) for k in kws):
+                continue
+            seen.add(rid)
+            out.append({"id": f"zenodo:{rid}", "source": "Zenodo", "url": f"https://zenodo.org/records/{h['id']}",
+                        "title": normalize_ws(m.get("title", "")), "authors": [c.get("name", "") for c in m.get("creators", [])][:12],
+                        "abstract": normalize_ws(html.unescape(re.sub(r"<[^>]+>", " ", m.get("description") or "")))[:2500],
+                        "date": (h.get("created") or "")[:10], "doi": h.get("doi"),
+                        "comments": normalize_ws(f"Zenodo {(m.get('resource_type') or {}).get('title', '')}; "
+                                                 f"{re.sub(r'<[^>]+>', ' ', m.get('notes') or '')}")[:600]})
+    return out
+
+
+def github_search(since: str, until: str, scope: dict) -> list[dict]:
+    """New public GitHub repositories (created in the window) matching the configured search terms."""
+    import os
+    hdr = {"Accept": "application/vnd.github+json"}
+    if os.environ.get("GITHUB_TOKEN"):
+        hdr["Authorization"] = f"Bearer {os.environ['GITHUB_TOKEN']}"
+    out, seen = [], set()
+    for term in scope.get("github", {}).get("search", []):
+        q = f"{term} created:{since}..{until}"
+        url = "https://api.github.com/search/repositories?" + urllib.parse.urlencode({"q": q, "sort": "updated", "per_page": 30})
+        d = json.loads(fetch(url, cache=False, sleep=7, headers=hdr))
+        for r in d.get("items", []):
+            if r["full_name"] in seen or r.get("fork"):
+                continue
+            seen.add(r["full_name"])
+            out.append({"id": f"github:{r['full_name']}", "source": "GitHub", "url": r["html_url"],
+                        "title": r["full_name"] + (f": {r['description']}" if r.get("description") else ""),
+                        "authors": [r["owner"]["login"]], "abstract": normalize_ws(r.get("description") or "")[:1000],
+                        "date": r["created_at"][:10],
+                        "comments": f"Repository created {r['created_at'][:10]}, last push {r['pushed_at'][:10]}; topics: {', '.join(r.get('topics') or [])}"})
+    return out
+
+
 # ---------------------------------------------------------------- main
 
 def collect(day: str, since: str | None, use_rss: bool, no_arxiv: bool = False) -> dict:
@@ -319,7 +372,9 @@ def collect(day: str, since: str | None, use_rss: bool, no_arxiv: bool = False) 
     since = since or (dt.date.fromisoformat(day) - dt.timedelta(days=1)).isoformat()
     for name, fn in (("Hexagon", lambda: hexagon(since, day, scope)),
                      ("openai/math", lambda: github_openai_math(since, day)),
-                     ("oai-math-revised", lambda: github_oai_revised(since, day))):
+                     ("oai-math-revised", lambda: github_oai_revised(since, day)),
+                     ("Zenodo", lambda: zenodo(since, day, scope)),
+                     ("GitHub search", lambda: github_search(since, day, scope))):
         try:
             items += fn()
         except Exception as e:  # noqa: BLE001

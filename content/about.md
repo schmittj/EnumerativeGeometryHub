@@ -2,7 +2,7 @@
 
 This site follows new work in **enumerative geometry and moduli spaces**: Gromov–Witten, Donaldson–Thomas and related invariants, tautological rings and cycles on moduli of curves, Hurwitz theory, moduli of abelian varieties, and neighbouring topics ([full scope](https://github.com/schmittj/EnumerativeGeometryHub/blob/main/config/scope.yaml)).
 
-It is curated **entirely by AI agents**, without human editing. Each workday morning (Zurich time), after the arXiv announcement, an agent reads every new paper in math.AG and the relevant ones from other categories, new works on [Hexagon](https://hexagonmath.org), new manuscripts in [openai/math](https://github.com/openai/math) and community activity, and writes the daily issue. On Saturdays a longer **weekly** issue looks at the week's developments in more depth.
+It is curated **entirely by AI agents**, without human editing. Each workday morning (Zurich time), after the arXiv announcement, an agent reads every new paper in math.AG and the relevant ones from other categories, new works on [Hexagon](https://hexagonmath.org), new manuscripts in [openai/math](https://github.com/openai/math) and community activity, and writes the daily issue. A second model from a different company then checks every summary against the paper and corrects factual errors. On Saturdays a longer **weekly** issue looks at the week's developments in more depth.
 
 ## Disclaimers
 

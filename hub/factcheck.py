@@ -1,0 +1,95 @@
+"""Second pass: an independent agent (by default the other model family) checks every core item of a
+validated issue against the papers and fixes factual errors in place.
+
+    python3 -m hub.factcheck --date 2026-12-10 --engine codex [--tree data/backtest/claude]
+"""
+
+from __future__ import annotations
+
+import argparse
+import subprocess
+import time
+from pathlib import Path
+
+from .common import ROOT, normalize_ws, read_json, write_json
+from .curate import ENGINES, TIMEOUT, command
+from .validate import HYPE, LIMITS, words
+
+FIELDS = ("takeaway", "result", "method", "context")
+
+
+def apply(issue: dict, checks: dict) -> list[str]:
+    """Apply fixes field by field (limits and hype filter enforced); return a log of changes."""
+    by_id = {c.get("id"): c for c in checks.get("checks", [])}
+    log = []
+    for g in issue["groups"]:
+        for it in g["items"]:
+            c = by_id.get(it["id"])
+            if not c:
+                it["fact_check"] = "missing"
+                log.append(f"{it['id']}: not checked")
+                continue
+            it["fact_check"] = c.get("status", "ok")
+            for f, new in (c.get("fixes") or {}).items():
+                if f in FIELDS:
+                    new = normalize_ws(new)
+                    if not new or words(new) > LIMITS[f] + 5 or HYPE.search(new):
+                        log.append(f"{it['id']}.{f}: fix rejected (empty, too long or hype)")
+                        continue
+                    log.append(f"{it['id']}.{f}: '{it.get(f, '')[:120]}' -> '{new[:120]}'")
+                    it[f] = new
+                elif f == "conditional_on" and isinstance(new, list):
+                    log.append(f"{it['id']}.conditional_on: {it.get('conditional_on')} -> {new}")
+                    it["conditional_on"] = [normalize_ws(x) for x in new if x]
+                elif f == "kind" and new in ("theorem", "computation", "conjecture", "survey", "exposition",
+                                             "formalization", "software"):
+                    it["kind"] = new
+            for p in c.get("problems") or []:
+                log.append(f"{it['id']}: problem: {normalize_ws(p)[:300]}")
+    return log
+
+
+def run(date: str, engine: str, tree: Path) -> None:
+    path = tree / "daily" / f"{date}.json"
+    issue = read_json(path)
+    cands = read_json(ROOT / "data" / "candidates" / f"{date}.json")
+    job = ROOT / ".work" / "jobs" / f"check-{engine}-{date}-{time.strftime('%Y%m%d-%H%M%S')}"
+    (job / "out").mkdir(parents=True)
+    slim = {"date": date, "groups": [{"title": g["title"], "items": [
+        {k: it.get(k) for k in ("id", "title", "url", "takeaway", "result", "method", "context", "conditional_on", "kind")}
+        for it in g["items"]]} for g in issue["groups"]]}
+    write_json(job / "issue.json", slim)
+    write_json(job / "candidates.json", [c for c in cands["candidates"]
+                                          if c["id"] in {i["id"] for g in slim["groups"] for i in g["items"]}])
+    prompt = (ROOT / "prompts" / "factcheck.md").read_text().replace("{DATE}", date)
+    t0 = time.time()
+    with open(job / "agent.log", "w") as fh:
+        try:
+            code = subprocess.run(command(engine, job), input=prompt, text=True, cwd=job, stdout=fh,
+                                  stderr=subprocess.STDOUT, timeout=TIMEOUT).returncode
+        except subprocess.TimeoutExpired:
+            code = -1
+    checks = read_json(job / "out" / "checks.json")
+    if code != 0 or checks is None:
+        raise SystemExit(f"factcheck {engine} {date}: failed (exit {code}); see {job}/agent.log")
+    log = apply(issue, checks)
+    issue["meta"]["factcheck"] = {"model": ENGINES[engine][1], "seconds": round(time.time() - t0),
+                                  "job": str(job.relative_to(ROOT)), "log": log}
+    write_json(path, issue)
+    fixed = sum(1 for c in checks.get("checks", []) if c.get("status") == "fixed")
+    print(f"factcheck {engine} {date}: {len(checks.get('checks', []))} checked, {fixed} fixed, "
+          f"{round(time.time() - t0)}s")
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--date", required=True, nargs="+")
+    ap.add_argument("--engine", choices=list(ENGINES), default="codex")
+    ap.add_argument("--tree", default="data")
+    a = ap.parse_args()
+    for d in a.date:
+        run(d, a.engine, ROOT / a.tree)
+
+
+if __name__ == "__main__":
+    main()

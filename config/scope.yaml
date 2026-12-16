@@ -6,6 +6,7 @@ tagline: "Daily AI-curated news on enumerative geometry and moduli spaces: arXiv
 repo: "schmittj/EnumerativeGeometryHub"          # owner/name on GitHub (placeholder until the repo exists)
 site_url: "https://schmittj.github.io/EnumerativeGeometryHub/"
 timezone: "Europe/Zurich"
+stealth: true          # noindex + robots.txt disallow until the public launch
 
 description: |
   Core: enumerative geometry and the geometry of moduli spaces, in the sense followed by researchers in
@@ -19,7 +20,13 @@ description: |
   quantum cohomology and quantum K-theory, Virasoro constraints, moduli of abelian varieties (tautological /
   Chow / cohomology), moduli of sheaves and K3 surfaces when enumerative, Brill-Noether theory and Kodaira
   dimension / birational geometry of moduli of curves (Farkas-type questions), cohomology and Chow rings of
-  moduli spaces (Canning-Larson-type questions), Severi degrees, Welschinger and real enumerative invariants.
+  moduli spaces (Canning-Larson-type questions), Severi degrees, Welschinger and real enumerative invariants,
+  loci and cycles in A_g and M_g (Torelli, Prym, special loci, Teichmüller/totally geodesic subvarieties,
+  also in characteristic p when about cycles, dimensions or Chow/tautological classes), strata of
+  differentials and their compactifications (incl. Siegel-Veech / Masur-Veech invariants), compactified
+  Jacobians (cohomology, perverse filtrations, Hilbert schemes of singular curves), topological recursion and
+  its enumerative applications, moduli of spin and super curves when intersection-theoretic, VOA / conformal
+  block bundles on Mbar_{g,n}, BPS / DT invariants of quivers with potential tied to CY3 geometry.
   Adjacent (shown collapsed): moduli of bundles/Higgs bundles, stability conditions without counts, general
   intersection theory/Chow of other varieties, Hodge theory of moduli, mathematical physics topological
   strings without a rigorous enumerative statement, combinatorics related to the above.
@@ -156,5 +163,20 @@ hexagon:
   subjects: [math.AG]   # every work with this subject or cross-list; others only on a keyword match
 github:
   repos: [openai/math, mathcommunity/oai-math-revised]
+  search:   # new repositories (one term per query; GitHub rejects long OR queries)
+    - "Gromov-Witten"
+    - "moduli space of curves"
+    - "tautological ring"
+    - "Donaldson-Thomas"
+    - "Hurwitz numbers"
+    - "enumerative geometry"
+zenodo:     # Zenodo records (many AI-assisted preprints appear only there); results also need a scope keyword
+  queries:
+    - '"Gromov-Witten" OR "Gromov–Witten"'
+    - '"moduli space" AND curves'
+    - '"Donaldson-Thomas" OR "Donaldson–Thomas" OR "Pandharipande-Thomas"'
+    - '"Hurwitz numbers" OR "double ramification"'
+    - '"quantum cohomology" OR "tautological ring" OR "enumerative"'
+
 # Personal pages / project pages whose new links are reported (diffed between runs)
 watch_pages: []
