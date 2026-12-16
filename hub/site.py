@@ -161,7 +161,8 @@ def build(tree: Path, out: Path, variant: str | None = None, root_prefix: str = 
     def page(path: str, template: str, depth: int, **ctx):
         root = "../" * depth if depth else "./"
         (out / path).parent.mkdir(parents=True, exist_ok=True)
-        (out / path).write_text(env.get_template(template).render(site=site, root=root, banner=banner_html(depth),
+        banner = banner_html(depth) if ctx.get("nav") != "weekly" else None
+        (out / path).write_text(env.get_template(template).render(site=site, root=root, banner=banner,
                                                                   footer_note=footer, **ctx))
 
     page("archive/index.html", "archive.html", 1, nav="archive", page_title="Archive",
