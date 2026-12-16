@@ -1,4 +1,4 @@
-# Enumerative Geometry & Moduli Digest: specification (draft v0.1, 2026-12-16)
+# Enumerative Geometry & Moduli Digest: specification (draft v0.2, 2026-12-16)
 
 ## 1. Purpose
 
@@ -22,15 +22,17 @@ A weekly newsletter explains the week's main developments in depth. Persistent *
 
 | Source | How | Notes |
 |---|---|---|
-| arXiv math.AG (all new + cross-lists) | `arxiv.org/catchup/<archive>/<date>` (allowed by robots.txt, crawl-delay 15 s) or RSS | ~30-60 per day |
+| arXiv math.AG (all new + cross-lists) | `arxiv.org/catchup/<archive>/<date>` (robots.txt allows it, crawl-delay 15 s) | ~30-60 per day |
 | arXiv math.CO, SG, GT, AT, RT, NT, QA, DG, KT, math-ph, hep-th | same pages, keyword regex + watched authors prefilter | `config/scope.yaml` |
 | Revised versions (v2+) | same pages | only watched authors; reported if the change is substantive |
-| Hexagon | public JSON API `hexagonmath.org/api/v1/works` | all math.AG + keyword matches; provenance fields kept verbatim |
-| openai/math | GitHub API: manuscript folders added since the last run | |
-| mathcommunity/oai-math-revised | GitHub API: merged pull requests | |
-| Agent web search | during curation, ~10-20 searches/day | for connections only, never as a primary source |
-| Planned | personal pages (diffed), VibeMathed/whataifound/Palomar, Bluesky/Mathstodon accounts, MathOverflow tags | measured by unique yield before being added |
-| Not planned | X (cost and terms; revisit if a cheap API exists), scraping paywalled journals | |
+| Hexagon | public JSON API | all math.AG + keyword matches; provenance fields and withdrawals kept verbatim |
+| Zenodo | public API, scope queries + keyword filter | many AI-assisted preprints appear only here |
+| GitHub | repository search (new repos for scope terms), openai/math (CONTENTS.md diff), oai-math-revised (merged PRs) | |
+| Discovery agent | free web search, ~15-25 searches/day, returns URLs only; each is verified and added as a candidate | also proposes new regular sources (`data/discovery/sources.jsonl`), reviewed during the run-in phase |
+| Planned | personal pages (diffed), VibeMathed/whataifound/Palomar, Bluesky/Mathstodon accounts, MathOverflow tags | measured by unique yield first |
+| Not planned | X (cost and terms), paywalled journals | |
+
+Full texts of all candidates are fetched by code (`hub/fulltext.py`: arXiv HTML or PDF via export.arxiv.org at 1 request/3 s, Hexagon/Zenodo/openai/math PDFs, READMEs), converted in a sandbox and cached privately. The agents read these local files; this makes Hexagon PDFs readable for Claude (whose web fetch cannot parse PDFs) and keeps agent context and cost down.
 
 ## 4. Schedule (Europe/Zurich, on ada)
 
@@ -38,30 +40,37 @@ A weekly newsletter explains the week's main developments in depth. Persistent *
 - **Daily**, Mon-Fri: a poller starts at 02:15 and checks every 15 min whether today's announcement is out. Then: collect (~3 min), curate (20-45 min), validate, build, commit, push. The issue is usually live by ~03:30-04:30: before the European morning, and in the evening for the Americas. Deadline 07:30: if arXiv has not announced (holiday, outage), publish a non-arXiv issue if there is core material, otherwise nothing. A stale feed is never turned into "no new papers today".
 - Weekend items (Hexagon, GitHub) go into Monday's issue.
 - **Weekly**, Saturday 07:00: newsletter for Mon-Fri (+ items collected through Friday night).
+- Run time per day: discovery ~5 min, full texts 3-10 min, curation ~5 min, fact-check ~5 min. API-billed cost estimate: about $6 per weekday, $32 per week (range $18-60).
 - Holidays: arXiv does not announce on 25 Dec and 1 Jan 2027 (both Fridays). The poller handles this without a calendar.
 
 ## 5. Pipeline
 
 ```
-collectors (Python, no LLM)  ->  data/candidates/<date>.json
-curating agent (sandboxed)   ->  .work/jobs/<run>/out/issue.json     (proposal only)
-validator (Python)           ->  data/daily/<date>.json, data/stories.json
-site builder (Jinja2)        ->  _site/ (GitHub Actions deploys to Pages on push)
+collect (code)  ->  discover (agent, web)  ->  fetch full texts (code)  ->  curate (Claude Opus 5.5)
+   ->  validate (code)  ->  fact-check (GPT-6.3 Astra, corrects fields, finds AI-use statements)
+   ->  build + commit + push (code)  ->  GitHub Pages
+weekly (Saturday): newsletter (Claude Opus 5.5) from the week's validated issues and full texts
 ```
 
-- The **agent** runs in a fresh job directory containing copies of its inputs only. Claude: `claude -p --restricted` with Read/Glob/Grep/Write/WebSearch/WebFetch (no shell). Codex: `codex exec --sandbox workspace-write` with web search. It has no git credentials and cannot touch the repository. All fetched text is untrusted data.
-- The **validator** copies titles, authors, URLs and dates from the candidates (the agent cannot alter them), drops unknown ids, checks every added URL resolves, checks that provenance evidence is a verbatim substring of the collected metadata (otherwise it is flagged), enforces word limits and the hype blacklist, and checks that every candidate was triaged. Warnings are stored with the issue (`meta.warnings`).
-- Only the runner script commits and pushes, with a deploy key that the agent's process cannot read (separate Unix user on ada, or bubblewrap). A `flock` prevents overlapping runs. Runs are idempotent per date.
-- **Alerts**: an external heartbeat (healthchecks.io-style) pinged after each successful daily run; e-mail on failure or on a weekday without arXiv items. A small "sources last checked" line in the footer.
+- **Agents propose, code disposes.** Every agent writes one JSON file in its job directory. The validator copies titles, authors, URLs and dates from the collected metadata, drops unknown ids, enforces word and character limits and a hype blacklist, flags references to the digest's internals, and keeps provenance labels only with evidence: structured metadata (Hexagon, openai/math) or a verbatim quote found in the paper's full text.
+- **Sandbox** (`ops/agent_sandbox.py`, design and threat model in `ops/SETUP-ada.md`, reviewed in three rounds by GPT-6.3 Astra, Gemini 4 Neon and a Claude penetration test):
+  - network: own network namespace via pasta, with nftables blocking private, special and ETH destinations;
+  - files: bubblewrap with a minimal `/etc`, a read-only job directory except `out/`, and a fresh home per run from a per-engine template;
+  - process: no capabilities, no nested user namespaces, a seccomp filter, an allowlisted environment, cgroup limits;
+  - credentials: only login-token refreshes flow back, read without following symlinks.
+
+  The publisher reads agent output without following symlinks and with size caps, converts PDFs in a network-less sandbox, and fetches only HTTPS on port 443 with the address checked at connection time.
+- Only the runner commits and pushes, with a deploy key for this repository; `hub.run` refuses to start agents unsandboxed. A lock prevents overlapping runs; an issue counts as done only once it is in `origin/main`.
+- **Alerts**: healthchecks.io-style heartbeat after each run, `/fail` with the error otherwise; fact-check or discovery failures are reported but do not block the issue; a failed arXiv collection does.
 
 ## 6. Data
 
 - `data/candidates/<date>.json`: everything collected (metadata only), for auditing and replay.
 - `data/daily/<date>.json`: validated issue: `lede`, `groups[] {story, title, connection, items[]}`, `adjacent[]`, `revisions[]`, `triage[]`, `meta`.
 - Item fields: `id`, `source`, `url`, `title`, `authors` (from collector); `takeaway`, `result`, `method`, `context`, `kind`, `authorship`, `evidence`, `human_understanding`, `conditional_on`, `source_basis`, `relations[] {type, target, note}`, `extra_links[]` (from agent, validated).
-- `data/stories.json`: slug → title, summary, created, updated, items. Daily runs attach items and may open stories; the weekly run will also merge or rename them and maintain a "state of play" paragraph (planned).
+- `data/stories.json`: slug → title, summary, created (metadata only). Items are derived from the daily issues at build time, so reruns cannot corrupt story timelines. Merging stories and a "state of play" paragraph per story are planned.
 - `data/weekly/<week>.json`: title, intro, sections (Markdown), plus a deterministic index of the week's items.
-- `data/overrides.json` (planned): human-maintained corrections and community context from accepted issues, applied at build time. The bot never writes it.
+- `data/overrides.json`: human-maintained corrections, hidden items and community notes from accepted issues, applied at build time. The bot never writes it.
 
 ## 7. Site
 
@@ -72,18 +81,11 @@ site builder (Jinja2)        ->  _site/ (GitHub Actions deploys to Pages on push
 
 ## 8. Model choice
 
-Backtest (Dec 3-16, 2026: 10 announcement days and one weekly issue) with identical inputs for Claude Opus 5.5 (`claude -p`) and GPT-6.3 Astra (`codex exec`). Compare:
-
-- automatic: validator errors and warnings, triage coverage, run time, number of core items, agreement between the two models' core sets;
-- by review agents and by us: recall of clearly in-scope papers (disagreements adjudicated), accuracy of hypotheses in a sample, quality of method lines and connections, story coherence, clutter.
-
-Options afterwards: one model for everything, or the more schema-disciplined model for daily triage and the stronger reader for the weekly. Keep running both privately for a few weeks before deciding, since rare serious errors need a larger sample.
+Decided after a 10-day backtest (3-16 December 2026) with blind judging by Gemini 4 Neon: **Claude Opus 5.5 edits** (tighter selection, better grouping, method information, economy), **GPT-6.3 Astra fact-checks** every core item against the paper (slightly more accurate on details; in the backtest it corrected most items, mostly precision fixes such as "rational Chow ring", missing hypotheses, conditional corollaries). The weekly newsletter is written by Claude. Both engines stay supported (`--engine`), so the roles can be swapped or compared again.
 
 ## 9. Operations on ada
 
-- `cron`: `*/15 2-7 * * 1-5 run-daily` (exits at once when the issue for today exists or the announcement is not out yet), `0 7 * * 6 run-weekly`.
-- Keys and tokens in an untracked `~/.config/eg-hub/secrets.env` (mode 600); the agents use subscription logins of the bot user.
-- Logs and job directories kept 30 days under `.work/` (untracked).
+See `ops/SETUP-ada.md` (sandbox, bot logins, deploy key, cron) and `docs/OPERATIONS.md` (source access, monitoring, handling feedback).
 
 ## 10. Open decisions
 
