@@ -1,11 +1,17 @@
 ## How to read this preview
 
-Each version is the site as it would have looked if the system had run every workday from 3 to 16 December 2026 (front page = 16 December). Click through the days with ← →, open **more** on an item, hover the small labels (AI, AI-assisted, conditional, abs), try **AI only**, and look at **Weekly** (week of 7–11 December) and **Stories**.
+Each version is the site as it would have looked if the system had run every workday from 3 to 16 December 2026 (front page = 16 December), with the current prompts, full texts fetched for the agents, and the new design. Click through the days with ← →, open **more** on an item, hover the small labels (AI, AI-assisted, AI-edited, conditional, abs, withdrawn), try **AI only**, and look at **Weekly** (week of 7–11 December) and **Stories**.
 
-## What the comparison showed
+## What changed since the first preview
 
-- Blind judging by Gemini 4 Neon over 6 of the 10 days, in two rounds, preferred Claude's daily issues both times: tighter selection (69 core items in 10 days vs 109), better grouping, method information in almost every item, fewer words. Astra was slightly more accurate on details and broader in coverage; most of its extra items are fine as "also of interest".
-- Both made errors a specialist would catch: Claude dropped hypotheses (e.g. a characteristic restriction) and once reported a withdrawn Hexagon item as live; Astra once reversed a priority story (who reused whose proof).
-- Hence the recommended setup: Claude Opus 5.5 writes the issue, then GPT-6.3 Astra checks every summary against the paper and corrects it (about 5 minutes per day). Over the 10 days it corrected 61 of 69 items, mostly precision fixes ("Chow ring" → "rational Chow ring", "partition function" → "reduced partition function", reversed indices, a corollary that is conditional on $\mathrm{CH}^\bullet(\mathcal A_4)$ being tautological). It caught 2 of the 3 errors the judge had found on 10 December.
-- A free-ranging discovery agent (tested once, on 16 December, looking back two weeks) found 8 in-scope items outside all feeds: e.g. a GitHub repository claiming the primary MNOP correspondence for all smooth projective threefolds, Zenodo-only preprints, a new Lean reformalization of OpenAI's Nagata proof. Zenodo and GitHub search are now also collected programmatically. These items are not in the backtest above.
-- Weekly newsletter: the judge narrowly preferred Claude's (readability, comparisons of parallel work) over Astra's (more accurate and deeper, harder to read).
+- Every summary is written for a reader who sees only that item: no "watched author", "storyline" or "continues the … line"; earlier work is named and linked. A checker flags such phrases, and none remained.
+- The pipeline now fetches full texts itself (arXiv HTML or PDF, Hexagon and openai/math PDFs). Before, Claude could not read PDFs and fell back to Hexagon abstracts.
+- Astra's fact-check now also checks the group connection sentences and looks for AI-use statements in the papers.
+- Design: one box per topic, teal accents.
+
+## Numbers (10 days)
+
+- Claude + Astra check: 80 core items in 42 groups (connection sentence on only 7, where there is a real link), 119 "also of interest". The fact-check corrected 76 of 80 items, mostly hypotheses and precision.
+- Astra alone: 118 core items, including all 80 of Claude's; the extra 38 are mostly borderline topics.
+- 67 of the 80 core items carry an AI label backed by a quote from the paper or by Hexagon/openai/math metadata. AI involvement is now declared in most new work in the area.
+- 8 items on the busiest day (14 December, 145 candidates) were summarized from the abstract and marked "abs"; the fact-check read those papers in full.

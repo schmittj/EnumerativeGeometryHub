@@ -1,0 +1,678 @@
+{
+ "date": "2026-12-09",
+ "lede": "Over $\\mathbb C$, Cléry and van der Geer find $26$ generators for the Hodge section ring of $\\overline{\\mathcal H}_3$, recovering $19$ Siegel generators.",
+ "groups": [
+  {
+   "title": "Stable pairs on local curves",
+   "items": [
+    {
+     "id": "arxiv:2612.13019",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.13019",
+     "title": "Circle exchange for stable pairs on balanced local curves",
+     "authors": [
+      "Bernd Johannes Wuebben"
+     ],
+     "date": "2026-12-09",
+     "categories": [
+      "math.AG"
+     ],
+     "comments": "21 pages. Revised introduction on universal curve counting and updated references. Theorems and proofs unchanged",
+     "journal_ref": "",
+     "story": "pt-circle-independence",
+     "takeaway": "For a smooth projective complex curve $C$ of genus $g\\ge1$, Wuebben exchanges Euler and torus gradings for balanced local stable pairs in degrees $m\\ge1$.",
+     "result": "For $L$ varying over $B=\\operatorname{Pic}^{g-1}(C)$, the modified stable-pair indices of $\\operatorname{Tot}_C(L\\oplus (K_C\\otimes L^{-1}))$ and $C\\times\\mathbb A^2$ agree coefficientwise. A term $q^at^k$ compares Euler characteristics $a$ and $k-m(g-1)$, respectively. For the product $\\kappa$ of the local fiber weights, multiplication by $\\kappa^{m(g-1)/2}$ puts the coefficients in $K^0(B)[\\kappa^{\\pm1}]$. In degree one, the index detects $R\\pi_*L$, which has rank zero but determinant $\\mathcal O_B(-\\Theta)$.",
+     "method": "For each Young diagram, one operator from the quantum toroidal $R$-matrix intertwines both steps of its boundary. This exchanges length and fiber weight in the one-legged vertex. Wuebben glues the disk identities over pairs of symmetric powers of $C$.",
+     "context": "This proves [Holmes and Schuler’s circle-independence conjecture](https://arxiv.org/pdf/2609.03152) for these two actions. [Wuebben’s quadratic and cubic calculation](https://bwuebben.github.io/papers/quadratic-cubic-circle-exchange/) already allowed arbitrary curve degree. The new identity holds to every order in the exchanged variable.",
+     "kind": "theorem",
+     "authorship": "ai-assisted",
+     "evidence": "In preparing this manuscript, the author used LLMs for literature exploration, editorial and coding assistance, and as adversarial readers.",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "answers",
+       "target": "https://arxiv.org/pdf/2609.03152",
+       "note": "Proves Conjecture 1.7 for the two circles fixing these threefolds."
+      },
+      {
+       "type": "extends",
+       "target": "https://bwuebben.github.io/papers/quadratic-cubic-circle-exchange/",
+       "note": "Removes the cutoff at exchanged degree three for arbitrary volume character."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hyperelliptic curves and Jacobians",
+   "items": [
+    {
+     "id": "arxiv:2612.13191",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.13191",
+     "title": "Rings of hyperelliptic and Siegel modular forms of genus three",
+     "authors": [
+      "Fabien Cléry",
+      "Gerard van der Geer"
+     ],
+     "date": "2026-12-09",
+     "categories": [
+      "math.AG",
+      "math.NT"
+     ],
+     "comments": "32 pages with ancillary files",
+     "journal_ref": "",
+     "story": "hyperelliptic-hodge-rings",
+     "takeaway": "In characteristic zero, Cléry and van der Geer use binary octics to find $26$ generators for the Hodge section ring of $\\overline{\\mathcal H}_3$.",
+     "result": "Over $\\mathbb C$, the ring is free of rank $2880$ over a polynomial subring with parameter weights $12,12,12,20,28,30$. Its $\\operatorname{Proj}$ normalizes the hyperelliptic Torelli image in $\\mathcal A_3^*$. Cohen–Macaulayness and the Hilbert series persist in characteristic $p\\ge11$. Generation by a modified set of $26$ forms for every such prime remains conjectural.",
+     "method": "For even weight $k$, the authors select degree-$3k/2$ octic invariants with nonnegative order along the elliptic-tail divisor $\\delta_1$. Vanishing on $\\overline M_{0,8}$ and duality reduce the calculation to finite rank tests through weight $108$.",
+     "context": "The image of Siegel restriction needs $18$ generators. Lifting them and adjoining $\\chi_{18}$ recovers [Lercier and Ritzenthaler’s $19$ generators](https://arxiv.org/abs/1907.07431) for degree-three Siegel modular forms.",
+     "kind": "theorem",
+     "authorship": "ai-assisted",
+     "evidence": "The help of Claude was crucial for finding the generators.",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "overlaps",
+       "target": "https://arxiv.org/abs/1907.07431",
+       "note": "Recovers the minimal Siegel generators via restriction to the hyperelliptic locus."
+      }
+     ],
+     "extra_links": [
+      {
+       "label": "Octic invariants",
+       "url": "https://arxiv.org/src/2612.13191v1/anc/octic_invariants.mpl"
+      },
+      {
+       "label": "Maple generators",
+       "url": "https://arxiv.org/src/2612.13191v1/anc/generators.mpl"
+      }
+     ]
+    },
+    {
+     "id": "arxiv:2612.13041",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.13041",
+     "title": "Equations for the Universal Abelian Surface",
+     "authors": [
+      "Benjamin Hollering",
+      "Felix Lotter",
+      "Dmitrii Pavlov",
+      "Bernd Sturmfels"
+     ],
+     "date": "2026-12-09",
+     "categories": [
+      "math.AG",
+      "math.AC"
+     ],
+     "comments": "12 pages, comments welcome!",
+     "journal_ref": "",
+     "takeaway": "In characteristic zero, the universal $(3,3)$-polarized abelian surface in Heisenberg normal form needs $303$ ideal generators. Eliminating parameters leaves $40$ for its Coble–Shioda projection.",
+     "result": "The closure in $\\mathbb P^3\\times\\mathbb P^8$ compactifies the universal Jacobian of smooth genus-two curves with a marked Weierstrass point and level-three structure on the Jacobian. Projection forgets the marking and has generic degree six. Four sextics and $36$ decics generate the ideal of the degree-$105$ image.",
+     "method": "From the ideal $I$ generated by nine Coble partials and $84$ Pfaffians, the authors compute the ideal quotient $I:(c_0c_1c_2c_3x_{00})$. They credit GPT-6.1 Astra with suggesting saturation and report computing the generators and developing the proof themselves.",
+     "context": "The authors refute [Ren, Sam and Sturmfels’s 93-generator conjecture](https://arxiv.org/pdf/1303.1132) for the family and prove [Gruson and Sam’s conjecture](https://arxiv.org/pdf/1301.5276) for the image.",
+     "kind": "theorem",
+     "authorship": "ai-assisted",
+     "evidence": "GPT-6.1 Astra suggested that the correct ideal is the saturation of $\\mathfrak{I}$ at $c_{0}c_{1}c_{2}c_{3}x_{00}$ .",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "counterexample",
+       "target": "https://arxiv.org/pdf/1303.1132",
+       "note": "The equations in Conjecture 3.5 generate a proper subideal."
+      },
+      {
+       "type": "answers",
+       "target": "https://arxiv.org/pdf/1301.5276",
+       "note": "Confirms Conjecture 5.8 on the prime ideal of the Coble–Shioda variety."
+      }
+     ]
+    }
+   ],
+   "connection": "Genus-two curves with a marked Weierstrass point occur on the elliptic-tail boundary of $\\overline{\\mathcal H}_3$ and, with level structure, parametrize the Jacobians."
+  },
+  {
+   "title": "Quantum cohomology and exceptional collections",
+   "items": [
+    {
+     "id": "arxiv:2612.13018",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.13018",
+     "title": "Fan symmetries and exceptional collections on toric Fano varieties",
+     "authors": [
+      "Bernd Johannes Wuebben"
+     ],
+     "date": "2026-12-09",
+     "categories": [
+      "math.AG"
+     ],
+     "comments": "64 pages, 1 figure",
+     "journal_ref": "",
+     "story": "equivariant-gamma-ii",
+     "takeaway": "For smooth projective complex toric Fanos, Wuebben realizes a Gamma asymptotic basis by a full exceptional collection permuted by fan symmetries.",
+     "result": "At a fan-invariant semisimple point of convergent big quantum cohomology, primitive idempotents label the objects for each admissible lifted phase. Distinct objects sharing an Euler eigenvalue are mutually orthogonal. Separately, on $\\overline M_{0,5}$ at $(\\log t)c_1$ for sufficiently small $t>0$, Wuebben identifies the five idempotents at $-3t$ with the $S_5$-set of conic pencils.",
+     "method": "An invariant Morse deformation allows several critical points over one value. Wuebben compares two mirror equivalences on the same Lefschetz thimbles to recover the fan action and identify individual integral classes.",
+     "context": "[Fang and Zhou](https://arxiv.org/pdf/1903.05300) construct thimbles for distinct critical values. Wuebben answers [Castravet and Tevelev’s question](https://arxiv.org/pdf/2002.02889) for fan actions on smooth projective complex toric Fanos. He also gives a Klein four action normalizing the torus on $\\mathbb P^1$ for which stabilizer linearization fails.",
+     "kind": "theorem",
+     "authorship": "ai-assisted",
+     "evidence": "The author used LLMs during the development of this work for literature exploration, editorial and coding assistance and as an adversarial reader.",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "extends",
+       "target": "https://arxiv.org/pdf/1903.05300",
+       "note": "Allows coincident critical values at a symmetric semisimple parameter."
+      },
+      {
+       "type": "answers",
+       "target": "https://arxiv.org/pdf/2002.02889",
+       "note": "Establishes the Fano fan-action case and exhibits an obstruction for general torus normalizers."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Secants of Legendrian varieties",
+   "items": [
+    {
+     "id": "arxiv:2612.13558",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.13558",
+     "title": "Legendrian Varieties of Codegree Four, the Curvature Quartic and Freudenthal Triple Systems",
+     "authors": [
+      "Yun-Gang Ye"
+     ],
+     "date": "2026-12-09",
+     "categories": [
+      "math.AG",
+      "math.DG"
+     ],
+     "comments": "34 pages, 1 figure",
+     "journal_ref": "",
+     "story": "legendrian-secant-counts",
+     "takeaway": "For smooth irreducible nonlinear complex Legendrian $X^n\\subset\\mathbb P^{2n+1}$, $n\\ge1$, Ye bounds the dual degree by four times the apparent double point count.",
+     "result": "Exactly one secant passes through a general ambient point if and only if $X$ is subadjoint. Ye also characterizes subadjoint varieties by a quartic hypersurface dual, even without assuming smoothness.",
+     "method": "Ye takes the norm of a quartic expression along the secant map. The resulting form has degree four times the secant count and vanishes on the tangent variety, which symplectic duality identifies with $X^*$.",
+     "context": "[Ye’s cubic construction](https://arxiv.org/abs/2612.13561) gives a fivefold with rational singularities, six secants through a general point and dual degree $34$.",
+     "kind": "theorem",
+     "authorship": "ai-assisted",
+     "evidence": "Claude Opus 5.5 (Anthropic) supported the author interactively in carrying out these ideas: in computations, in checking",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "overlaps",
+       "target": "arxiv:2612.13561",
+       "note": "The companion paper reproves the smooth codegree-four classification using cubics."
+      }
+     ]
+    },
+    {
+     "id": "arxiv:2612.13561",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.13561",
+     "title": "Lines, cubic forms and the codegree of Legendrian varieties",
+     "authors": [
+      "Yun-Gang Ye"
+     ],
+     "date": "2026-12-09",
+     "categories": [
+      "math.AG",
+      "math.DG"
+     ],
+     "comments": "17 pages",
+     "journal_ref": "",
+     "story": "legendrian-secant-counts",
+     "takeaway": "For a complex cubic $F$ with Hessian determinant not identically zero, Ye identifies the secant count of its Legendrian model with the polar degree.",
+     "result": "For $X_F=\\overline{\\{[1:x:\\nabla F(x):-F(x)]\\}}$, the count is $\\deg[\\nabla F]$. More generally, a smooth irreducible complex Legendrian $X^n\\subset\\mathbb P^{2n+1}$, $n\\ge2$, not covered by lines has at least $3\\cdot2^{n-2}$ secants through a general point.",
+     "method": "After translating the general point, Ye solves the chord equations for each point of a general polar fiber. The two sign choices exchange the endpoints.",
+     "context": "The lower bound combines degeneration to the osculating cubic model with [Ye’s smooth dual-degree bound](https://arxiv.org/abs/2612.13558).",
+     "kind": "theorem",
+     "authorship": "ai-assisted",
+     "evidence": "Claude Opus 5.5 (Anthropic) supported the author interactively in carrying them out: in developing and checking the results, in computations, and in drafting the paper.",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "uses",
+       "target": "arxiv:2612.13558",
+       "note": "Combines the smooth upper bound with the polar degree of the osculating cubic."
+      }
+     ]
+    }
+   ],
+   "connection": "For smooth irreducible complex Legendrian varieties of codegree four, Ye gives proofs via Freudenthal triple systems and via cubic forms."
+  }
+ ],
+ "adjacent": [
+  {
+   "id": "arxiv:2612.13185",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.13185",
+   "title": "The Künneth formula for preprojective stacks and integral slope factorization for the twisted Hall product",
+   "authors": [
+    "Yehao Zhou",
+    "Tianqing Zhu"
+   ],
+   "line": "A determinant twist makes quasi-BPS windows closed under Hall multiplication over $R(T)$."
+  },
+  {
+   "id": "arxiv:2612.12309",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.12309",
+   "title": "The ADHM construction as an equivalence of derived categories",
+   "authors": [
+    "Søren Gammelgaard"
+   ],
+   "line": "HRS tilting relates freely framable sheaves on $\\mathbb P^2$ to quiver modules."
+  },
+  {
+   "id": "arxiv:2612.12165",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.12165",
+   "title": "Whitehouse representations and canonical forms",
+   "authors": [
+    "Colin Crowley",
+    "Nicholas Proudfoot"
+   ],
+   "line": "The braid arrangement specializes the construction to the cohomology of $\\mathcal M_{0,n+1}$."
+  },
+  {
+   "id": "arxiv:2612.13084",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.13084",
+   "title": "On the SYZ Mirror of a Compact Calabi-Yau Threefold",
+   "authors": [
+    "Mohamed Elmi"
+   ],
+   "line": "Special Lagrangian chains continue torus fibers but obstruct a global fibration."
+  },
+  {
+   "id": "arxiv:2612.12634",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.12634",
+   "title": "Nagata's conjecture and multipoint Seshadri constants via Newton--Okounkov bodies",
+   "authors": [
+    "Atsushi Ito"
+   ],
+   "line": "The exposition gives an explicit threshold for attaining the volume bound in every characteristic."
+  },
+  {
+   "id": "arxiv:2612.11775",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.11775",
+   "title": "The integral Hodge conjecture for one-cycles on rationally connected varieties",
+   "authors": [
+    "Wenchuan Hu",
+    "Peihan Wu"
+   ],
+   "line": "The claim includes torsion classes in every dimension over $\\mathbb C$."
+  },
+  {
+   "id": "arxiv:2612.13540",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.13540",
+   "title": "A rationally connected variety with non-trivial Griffiths group",
+   "authors": [
+    "Jan Lange"
+   ],
+   "line": "The example is a complex fivefold with nonzero codimension-three Griffiths group modulo $2$."
+  },
+  {
+   "id": "hexagon:2612.00772",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.00772v1",
+   "title": "The Heavy Sack Theorem: the integral Hodge conjecture for the Fermat fourfolds of degree 6, 8, 9, 10, 12, 14, 15, 20 and 5ℓ for every prime ℓ ≥ 7, of degree 44 away from the prime 11, and the free primes in every even dimension",
+   "authors": [
+    "Rafael Amichis Luengo"
+   ],
+   "line": "At degree $12$, the construction uses integral halves of pushforwards under Shioda’s map."
+  },
+  {
+   "id": "hexagon:2612.00814",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.00814v2",
+   "title": "Rank Costs of the Tensor Swap and Its Secant Loci",
+   "authors": [
+    "Cristian Bulgaru"
+   ],
+   "line": "A unitary integral evaluates the Grassmannian intersection number behind the lower bound."
+  }
+ ],
+ "revisions": [],
+ "triage": [
+  {
+   "id": "arxiv:2612.11775",
+   "tier": "adjacent",
+   "why": "Integral cycle classes on rationally connected varieties"
+  },
+  {
+   "id": "arxiv:2612.11829",
+   "tier": "out",
+   "why": "Extension of differential forms on nilpotent cones"
+  },
+  {
+   "id": "arxiv:2612.12027",
+   "tier": "out",
+   "why": "Classification of incident linear spaces without enumerative conditions"
+  },
+  {
+   "id": "arxiv:2612.12123",
+   "tier": "out",
+   "why": "K3 automorphism classification without counts or moduli cycles"
+  },
+  {
+   "id": "arxiv:2612.12165",
+   "tier": "adjacent",
+   "why": "Arrangement combinatorics related to genus-zero configuration spaces"
+  },
+  {
+   "id": "arxiv:2612.12205",
+   "tier": "out",
+   "why": "Leaf stability in holomorphic foliations"
+  },
+  {
+   "id": "arxiv:2612.12261",
+   "tier": "out",
+   "why": "Root system indices and coinvariant algebras"
+  },
+  {
+   "id": "arxiv:2612.12265",
+   "tier": "out",
+   "why": "Equivariant motivic cellularity and algebraic K-theory"
+  },
+  {
+   "id": "arxiv:2612.12301",
+   "tier": "out",
+   "why": "Rational point growth over number fields"
+  },
+  {
+   "id": "arxiv:2612.12309",
+   "tier": "adjacent",
+   "why": "ADHM description of framed sheaves without counting invariants"
+  },
+  {
+   "id": "arxiv:2612.12348",
+   "tier": "out",
+   "why": "Hyperbolicity thresholds use dimensions of line schemes"
+  },
+  {
+   "id": "arxiv:2612.12428",
+   "tier": "out",
+   "why": "Metric convergence on log canonical surfaces"
+  },
+  {
+   "id": "arxiv:2612.12479",
+   "tier": "out",
+   "why": "Lifting étale fundamental group representations"
+  },
+  {
+   "id": "arxiv:2612.12634",
+   "tier": "adjacent",
+   "why": "Intersection bounds for curves through assigned points"
+  },
+  {
+   "id": "arxiv:2612.12644",
+   "tier": "out",
+   "why": "Random hypergraph spectra"
+  },
+  {
+   "id": "arxiv:2612.12647",
+   "tier": "out",
+   "why": "Analytic tangent currents and Lelong numbers"
+  },
+  {
+   "id": "arxiv:2612.12782",
+   "tier": "out",
+   "why": "Arithmetic of intersections of quadrics"
+  },
+  {
+   "id": "arxiv:2612.13018",
+   "tier": "core",
+   "why": "Gamma asymptotics in big quantum cohomology"
+  },
+  {
+   "id": "arxiv:2612.13019",
+   "tier": "core",
+   "why": "Equivariant stable-pair indices and one-legged vertex symmetry"
+  },
+  {
+   "id": "arxiv:2612.13041",
+   "tier": "core",
+   "why": "Equations and multidegrees for compactified universal genus-two Jacobians"
+  },
+  {
+   "id": "arxiv:2612.13084",
+   "tier": "adjacent",
+   "why": "SYZ fibrations and brane moduli without curve counts"
+  },
+  {
+   "id": "arxiv:2612.13163",
+   "tier": "out",
+   "why": "Tensor ranks and neural network singularities"
+  },
+  {
+   "id": "arxiv:2612.13185",
+   "tier": "adjacent",
+   "why": "Quasi-BPS categories and Hall algebras without threefold counts"
+  },
+  {
+   "id": "arxiv:2612.13191",
+   "tier": "core",
+   "why": "Hodge sections on stable hyperelliptic curves and Torelli image"
+  },
+  {
+   "id": "arxiv:2612.13195",
+   "tier": "out",
+   "why": "Ulrich rank divisibility without bundle moduli"
+  },
+  {
+   "id": "arxiv:2612.13315",
+   "tier": "out",
+   "why": "Pattern avoidance unrelated to moduli or geometric counts"
+  },
+  {
+   "id": "arxiv:2612.13382",
+   "tier": "out",
+   "why": "Fundamental group schemes and exact sequences"
+  },
+  {
+   "id": "arxiv:2612.13430",
+   "tier": "out",
+   "why": "Lattice coloring via Weyl group orbit spaces"
+  },
+  {
+   "id": "arxiv:2612.13481",
+   "tier": "out",
+   "why": "Residual schemes for polynomial differential equations"
+  },
+  {
+   "id": "arxiv:2612.13485",
+   "tier": "out",
+   "why": "Tameness of covers of local splinters"
+  },
+  {
+   "id": "arxiv:2612.13488",
+   "tier": "out",
+   "why": "Hyperbolicity of hypersurfaces and their complements"
+  },
+  {
+   "id": "arxiv:2612.13494",
+   "tier": "out",
+   "why": "Analytic flows on K-semistable Fanos"
+  },
+  {
+   "id": "arxiv:2612.13506",
+   "tier": "out",
+   "why": "Resolution of foliation singularities"
+  },
+  {
+   "id": "arxiv:2612.13509",
+   "tier": "out",
+   "why": "Cancellation for affine varieties"
+  },
+  {
+   "id": "arxiv:2612.13529",
+   "tier": "out",
+   "why": "Local smoothing for characteristic polynomials"
+  },
+  {
+   "id": "arxiv:2612.13530",
+   "tier": "out",
+   "why": "Chromatic homotopy and Morava stabilizer groups"
+  },
+  {
+   "id": "arxiv:2612.13538",
+   "tier": "out",
+   "why": "Polar cylinders on del Pezzo surfaces"
+  },
+  {
+   "id": "arxiv:2612.13540",
+   "tier": "adjacent",
+   "why": "Griffiths groups and specialization of cycles"
+  },
+  {
+   "id": "arxiv:2612.13558",
+   "tier": "core",
+   "why": "Bounds secant counts through a general point"
+  },
+  {
+   "id": "arxiv:2612.13561",
+   "tier": "core",
+   "why": "Computes secant counts of cubic Legendrian models"
+  },
+  {
+   "id": "arxiv:2612.13662",
+   "tier": "out",
+   "why": "K-instability thresholds of Fano hypersurfaces"
+  },
+  {
+   "id": "arxiv:2612.12686",
+   "tier": "out",
+   "why": "Graph neural networks for fraud detection"
+  },
+  {
+   "id": "arxiv:2612.11948",
+   "tier": "out",
+   "why": "Operator lifting in Yang–Mills theory without enumerative invariants"
+  },
+  {
+   "id": "arxiv:2612.12480",
+   "tier": "out",
+   "why": "Particle masses from heterotic compactifications"
+  },
+  {
+   "id": "hexagon:2612.00854",
+   "tier": "out",
+   "why": "Descent of quasi-coherent sheaves"
+  },
+  {
+   "id": "hexagon:2612.00845",
+   "tier": "out",
+   "why": "Cohomological approaches to the Riemann hypothesis"
+  },
+  {
+   "id": "hexagon:2612.00825",
+   "tier": "out",
+   "why": "Rational distance sets via arithmetic geometry"
+  },
+  {
+   "id": "hexagon:2612.00818",
+   "tier": "out",
+   "why": "K-groups of quantum parameter fields without curve counting"
+  },
+  {
+   "id": "hexagon:2612.00814",
+   "tier": "adjacent",
+   "why": "Grassmannian intersection theory applied to tensor ranks"
+  },
+  {
+   "id": "hexagon:2612.00809",
+   "tier": "out",
+   "why": "Polynomial Jacobian conjecture and compactification boundaries"
+  },
+  {
+   "id": "hexagon:2612.00798",
+   "tier": "out",
+   "why": "Euclidean graph rigidity and spatial embedding bounds"
+  },
+  {
+   "id": "hexagon:2612.00794",
+   "tier": "out",
+   "why": "Galois representations of elliptic curves"
+  },
+  {
+   "id": "hexagon:2612.00786",
+   "tier": "out",
+   "why": "Diophantine bounds on generalized Fermat equations"
+  },
+  {
+   "id": "hexagon:2612.00772",
+   "tier": "adjacent",
+   "why": "Integral algebraic cycle lattices on Fermat hypersurfaces"
+  },
+  {
+   "id": "hexagon:2612.00764",
+   "tier": "out",
+   "why": "Locally symmetric fourfolds outside the specified moduli spaces"
+  },
+  {
+   "id": "hexagon:2612.00757",
+   "tier": "out",
+   "why": "Pole order filtrations for arrangements"
+  },
+  {
+   "id": "hexagon:2612.00754",
+   "tier": "out",
+   "why": "Rational torsion over function fields"
+  },
+  {
+   "id": "hexagon:2612.00750",
+   "tier": "out",
+   "why": "Multinomial coefficient growth"
+  },
+  {
+   "id": "hexagon:2612.00746",
+   "tier": "out",
+   "why": "Semistable reduction of rigid spaces"
+  },
+  {
+   "id": "hexagon:2612.00741",
+   "tier": "out",
+   "why": "Witt vectors and arithmetic étale cohomology"
+  }
+ ],
+ "new_stories": {
+  "pt-circle-independence": {
+   "title": "Circle independence of stable-pair indices",
+   "summary": "When do different circle actions on a Calabi–Yau fivefold give the same modified stable-pair series on their threefold fixed loci after exchanging Euler characteristics and equivariant weights?"
+  },
+  "hyperelliptic-hodge-rings": {
+   "title": "Hodge rings on hyperelliptic moduli",
+   "summary": "Which invariants of binary forms extend across the boundary of stable hyperelliptic curves as sections of powers of the Hodge line, and which come from Siegel modular forms?"
+  },
+  "equivariant-gamma-ii": {
+   "title": "Equivariant Gamma II for Fano varieties",
+   "summary": "How do group actions on primitive idempotents at fixed semisimple quantum parameters determine equivariant exceptional collections, especially when Euler eigenvalues coincide?"
+  },
+  "legendrian-secant-counts": {
+   "title": "Secant counts for Legendrian varieties",
+   "summary": "How does the number of secant lines through a general point constrain the degree of the dual of a Legendrian variety? Which bounds survive singularities?"
+  }
+ },
+ "meta": {
+  "model": "GPT-6.3 Astra",
+  "engine": "codex",
+  "seconds": 382,
+  "exit": 0,
+  "warnings": [],
+  "candidates": 60,
+  "collector_errors": [],
+  "job": ".work/jobs/codex-2026-12-09-20261216-183504"
+ }
+}

@@ -1,0 +1,1057 @@
+{
+ "date": "2026-12-10",
+ "lede": "Over algebraically closed fields of characteristic zero, Liu proves that every rational Chow class on $\\mathcal M_{5,10}$ is tautological.",
+ "groups": [
+  {
+   "title": "Chow and Picard groups",
+   "items": [
+    {
+     "id": "arxiv:2612.14318",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.14318",
+     "title": "On the Chow ring of the moduli space $\\mathcal{M}_{5,10}$",
+     "authors": [
+      "Yuhan Liu"
+     ],
+     "date": "2026-12-10",
+     "categories": [
+      "math.AG"
+     ],
+     "comments": "30 pages. Comments welcome!",
+     "journal_ref": "",
+     "story": "tautological-chow-smooth-pointed",
+     "takeaway": "Over algebraically closed fields of characteristic zero, Liu proves that $\\psi$ and $\\kappa$ classes generate $A^*(\\mathcal M_{5,10})_{\\mathbb Q}$.",
+     "method": "Outside the trigonal and hyperelliptic loci, Liu stratifies canonical point configurations by dependence on quadrics. When every nine points impose independent conditions but all ten fail, auxiliary genus-one curves supply the generators. Porteous’ formula and Grothendieck–Riemann–Roch give the codimension-three locus a tautological class.",
+     "context": "This strengthens [Liu’s finite generation theorem](https://arxiv.org/abs/2609.36425) and extends [Liu’s tautologicality result for eight and nine markings](https://arxiv.org/abs/2509.02950).",
+     "kind": "theorem",
+     "authorship": "ai-assisted",
+     "evidence": "While preparing this manuscript, the author used GPT-6 Astra in the following ways: (1) Implementing the Magma code in Appendix B .",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "extends",
+       "target": "https://arxiv.org/abs/2609.36425",
+       "note": "Identifies the generators for ten markings as tautological."
+      },
+      {
+       "type": "extends",
+       "target": "https://arxiv.org/abs/2509.02950",
+       "note": "Adds a tenth marking in genus five."
+      }
+     ]
+    },
+    {
+     "id": "arxiv:2612.14163",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.14163",
+     "title": "The moduli space of admissible $A_r$-stable curves",
+     "authors": [
+      "Davide Gori",
+      "Ludvig Modin",
+      "Michele Pernice"
+     ],
+     "date": "2026-12-10",
+     "categories": [
+      "math.AG"
+     ],
+     "comments": "45 pages, 10 figures, comments are welcome",
+     "journal_ref": "",
+     "story": "admissible-a-stable-curves",
+     "takeaway": "In characteristic zero, Gori, Modin and Pernice construct proper good moduli spaces for admissible $A_r$-stable curves with $r\\le5$ via valuative criteria.",
+     "result": "For $r=5$ and $g\\ge5$, $U^5_{g,n}$ has trivial rational Picard group and is nonprojective. The unpointed space $U^5_{g,0}$ is not a scheme for $g=7$ or $g\\ge9$.",
+     "method": "Partial normalization along equisingular sections reduces $\\Theta$-completeness to lower genus. Replacing singularities by hyperelliptic curves reduces $S$-completeness to smaller $r$.",
+     "context": "[Gori, Modin and Pernice](https://arxiv.org/abs/2607.12059) isolated the admissible open by studying failures of the valuative criteria on the ambient stack.",
+     "kind": "theorem",
+     "authorship": "undisclosed",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "extends",
+       "target": "https://arxiv.org/abs/2607.12059",
+       "note": "Establishes existence and properness for the admissible open through $A_5$."
+      }
+     ]
+    },
+    {
+     "id": "arxiv:2612.15142",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.15142",
+     "title": "Picard groups of marked and unordered configurations on the projective line in arbitrary characteristic after a table of Grothendieck",
+     "authors": [
+      "Michel Planat"
+     ],
+     "date": "2026-12-10",
+     "categories": [
+      "math.AG",
+      "math.GT"
+     ],
+     "comments": "10 pages",
+     "journal_ref": "",
+     "takeaway": "For $n\\ge3$ over regular noetherian integral bases, Planat finds cyclic relative Picard groups for marked and unordered configurations, with orders halved in characteristic two.",
+     "result": "For $[M_{0,n,S}/\\mathfrak S_{n-1}]$ and $[M_{0,n,S}/\\mathfrak S_n]$, the Picard groups split as $\\operatorname{Pic}(S)$ plus cyclic summands of orders $(n-1)(n-2)/e$ and $(n-1)\\gcd(2,n)/e$, respectively. Here $e=2$ in generic characteristic two and $1$ otherwise. The distinguished tangent line generates the former summand. Forgetting the distinction induces an injection on Picard groups.",
+     "method": "In characteristic two the Vandermonde is symmetric and cuts out the reduced discriminant. Keeping the affine group avoids dividing by $n-1$.",
+     "context": "Planat extends [Hua’s characteristic-zero calculation](https://hexagonmath.org/2611.00189v2) and cites [Hua’s study of Grothendieck’s Montpellier notes](https://hexagonmath.org/abs/2612.00859v1) for the archival setting of the four-point question.",
+     "kind": "theorem",
+     "authorship": "ai-assisted",
+     "evidence": "OpenAI ChatGPT (GPT-6.2) was used for an adversarial mathematical review and for developing and drafting the extended results.",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "extends",
+       "target": "https://hexagonmath.org/2611.00189v2",
+       "note": "Computes both Picard groups over regular integral noetherian bases."
+      },
+      {
+       "type": "uses",
+       "target": "hexagon:2612.00859",
+       "note": "Cites Hua for the archival context of the thrice-punctured line."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unlikely intersections and torsion packets",
+   "items": [
+    {
+     "id": "hexagon:2612.00900",
+     "source": "Hexagon",
+     "url": "https://hexagonmath.org/abs/2612.00900v1",
+     "title": "Points of rigid type on curves in Shimura varieties of Hodge type",
+     "authors": [
+      "Manvir Jaswal"
+     ],
+     "date": "2026-12-09",
+     "categories": [
+      "math.NT"
+     ],
+     "comments": "",
+     "journal_ref": null,
+     "story": "unlikely-intersections-ag-curves",
+     "takeaway": "On Hodge-generic irreducible curves over $\\overline{\\mathbb Q}$ in special $S\\subset\\mathcal A_g$ with moving factor of dimension $\\ge2$, each rigid endomorphism class occurs finitely often.",
+     "result": "Up to finite cover, write $S=S_1\\times S_2$ with monodromy acting on the moving factor $S_1$ and the curve constant in $S_2$. Rigidity means that the common commutant of two general monodromy conjugates of the complexified endomorphism algebra centralizes monodromy. In $\\mathcal A_3$ this includes products up to isogeny of two elliptic curves with distinct CM fields and a third without CM.",
+     "context": "Jaswal applies [his discriminant bound](https://hexagonmath.org/2612.00646v1) and extends [his finiteness theorem in $\\mathcal A_g$](https://hexagonmath.org/2612.00643v1) by passing from the algebra generated by Rosati-symmetric endomorphisms to the full endomorphism algebra.",
+     "kind": "theorem",
+     "authorship": "ai-generated",
+     "evidence": "Hexagon: authorship mode “no-human-author-claimed”; tools: Anthropic Claude Fable 5.2, Anthropic Claude Code, OpenAI GPT-6.2 Astra, OpenAI Codex",
+     "human_understanding": "none",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "extends",
+       "target": "hexagon:2612.00643",
+       "note": "Allows arbitrary Hodge-type special subvarieties and tests the full endomorphism algebra."
+      },
+      {
+       "type": "uses",
+       "target": "hexagon:2612.00646",
+       "note": "Converts polynomial height bounds into finiteness in codimension at least two."
+      }
+     ]
+    },
+    {
+     "id": "arxiv:2612.15064",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.15064",
+     "title": "Pink and mixed Hybrid Conjecture for $\\mathcal{A}_g$",
+     "authors": [
+      "Rodolphe Richard"
+     ],
+     "date": "2026-12-10",
+     "categories": [
+      "math.NT"
+     ],
+     "comments": "This research and article were not generated",
+     "journal_ref": "",
+     "takeaway": "Richard proves weak specialness for irreducible subvarieties over $\\overline{\\mathbb Q}$ of the universal abelian scheme intersecting a mixed hybrid orbit Zariski densely.",
+     "method": "For the Mordellic part, Richard controls Néron–Tate heights on varying abelian varieties using a Vojta inequality and reduction theory for polarizations. Galois orbit bounds then permit Pila–Zannier counting.",
+     "context": "[Richard and Yafaev](https://arxiv.org/abs/2604.23376) reduced the mixed hybrid conjecture to this Mordellic case, where the pointed abelian varieties are quotients of $(A\\times C,(P,0))$ for fixed $(A,P)$ and variable CM $C$.",
+     "kind": "theorem",
+     "authorship": "undisclosed",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "answers",
+       "target": "https://arxiv.org/abs/2604.23376",
+       "note": "Treats the remaining Mordellic case over the algebraic numbers."
+      }
+     ]
+    },
+    {
+     "id": "hexagon:2612.00889",
+     "source": "Hexagon",
+     "url": "https://hexagonmath.org/abs/2612.00889v1",
+     "title": "Uniform Manin–Mumford in All Dimensions, Higher-Dimensional Bogomolov–Fu–Tschinkel, and Abel's (1826) Pell Problem Are Effective",
+     "authors": [
+      "Dave Goel"
+     ],
+     "date": "2026-12-09",
+     "categories": [
+      "math.NT",
+      "math.AG",
+      "math.DS"
+     ],
+     "comments": "Zenodo DOI: https://doi.org/10.5281/zenodo.24991881 (First version: December 8, 2026; v1.00). Repository & LaTeX source: https://github.com/david44hello/paper_effective-uniform-manin-mumford-bft-pell-abel/tree/v1.00 v1.00: 37 pages; effective uniform Manin–Mumford in all dimensions, higher-dimensional Bogomolov–Fu–Tschinkel with rigidity classification, effective uniform Abel (1826) polynomial Pell problem, and uniform Baker–Poonen torsion-packet bounds.",
+     "journal_ref": null,
+     "story": "torsion-packets",
+     "takeaway": "Assuming Alpöge’s announced Shimura bounds, Goel effectively bounds the number of torsion packets of size $\\ge3$ on smooth projective complex curves by genus $g\\ge2$.",
+     "result": "For $g\\ge3$ an effective bound also covers packets of size two except on genus-three curves that are both hyperelliptic and bielliptic. Independently, for $g\\ge3$ and each $N\\ge2$, a Hurwitz space calculation bounds the dimension of the locus in $\\mathcal M_g$ admitting distinct $P,Q$ with $N(P-Q)\\sim0$ by $2g-1$.",
+     "method": "Goel applies effective uniform Manin–Mumford to the image of $C^3\\to J(C)^2$ sending $(P,Q,R)$ to $([Q-P],[R-P])$. The map is injective off the diagonals, and triples from a torsion packet map to torsion points.",
+     "context": "[Baker and Poonen](https://www.cambridge.org/core/journals/compositio-mathematica/article/torsion-packets-on-curves/5FDBC042026CAC1F23793281236A1F9D) prove finiteness curve by curve, with the same exceptions for pairs.",
+     "kind": "theorem",
+     "authorship": "ai-assisted",
+     "evidence": "Hexagon: authorship mode “mixed”",
+     "human_understanding": "some",
+     "conditional_on": [
+      "Alpöge’s announced effective bounds for optimal subvarieties of mixed Shimura varieties",
+      "Alpöge’s announced height-bounded projective models for pure and mixed Shimura varieties"
+     ],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "extends",
+       "target": "https://www.cambridge.org/core/journals/compositio-mathematica/article/torsion-packets-on-curves/5FDBC042026CAC1F23793281236A1F9D",
+       "note": "Adds effective bounds for each genus under announced Shimura inputs."
+      }
+     ]
+    }
+   ],
+   "connection": "Jaswal derives finiteness from $G$-function height bounds. Goel’s effective bounds use announced mixed Shimura results that Jaswal explicitly avoids."
+  },
+  {
+   "title": "Gromov–Witten theory and quantum cohomology",
+   "items": [
+    {
+     "id": "arxiv:2612.15246",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.15246",
+     "title": "An Open-string Quantum Lefschetz Formula: monotone case",
+     "authors": [
+      "Luís Diogo",
+      "Dmitry Tonkonog",
+      "Renato Vianna",
+      "Weiwei Wu"
+     ],
+     "date": "2026-12-10",
+     "categories": [
+      "math.SG",
+      "math.AG"
+     ],
+     "comments": "61 pages;",
+     "journal_ref": "",
+     "story": "biran-lift-potentials",
+     "takeaway": "For monotone tuples, Diogo, Tonkonog, Vianna and Wu find relative Gromov–Witten corrections to the Biran lift potential only for minimal Chern number $N_Y=1$.",
+     "result": "For $N_Y>1$ only lifted disks and the fiber disk contribute. For $N_Y=1$ write $c_1(NY)=r c_1(Y)$ on spheres. Each class $A$ with $A\\cdot Y=r$ contributes $r$ times the genus-zero relative invariant with contact $r$ at a fixed point of $Y$. If a smooth transverse symplectic divisor $D$ satisfies $[D]+[Y]=c_1(X)$ and both divisors are holomorphic for a common tame almost complex structure, this coefficient equals $r!\\langle\\psi^{r-1}[\\mathrm{pt}]\\rangle^X_A$.",
+     "method": "Neck stretching along the normal circle bundle separates disks in $NY$ from buildings meeting the complement. Here $X,Y$ are closed monotone, $[Y]$ is a positive multiple of $[\\omega]$, and the Weinstein complement has skeleton of codimension at least three. The closed oriented spin monotone Lagrangian in $Y$ carries its induced data to the monotone lift.",
+     "context": "For tori, [Tonkonog’s period identity](https://arxiv.org/abs/1801.06921) converts the formula into quantum Lefschetz for periods when both inclusion maps on $H_2$ vanish, retaining the divisor hypothesis for $N_Y=1$.",
+     "kind": "theorem",
+     "authorship": "ai-assisted",
+     "evidence": "AI pointed out the identity now stated in Lemma 3.12 , which led to an improvement of Theorem 1.11 .",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "uses",
+       "target": "https://arxiv.org/abs/1801.06921",
+       "note": "Converts constant terms of disk potentials into point descendants."
+      }
+     ]
+    },
+    {
+     "id": "arxiv:2612.15374",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.15374",
+     "title": "Quantum cohomology of quiver Schubert varieties",
+     "authors": [
+      "Linda Chen",
+      "Elana Kalashnikov"
+     ],
+     "date": "2026-12-10",
+     "categories": [
+      "math.AG"
+     ],
+     "comments": "19 pages",
+     "journal_ref": "",
+     "story": "quantum-schubert-presentations",
+     "takeaway": "Chen and Kalashnikov use abelianization to present small equivariant quantum cohomology of complex quiver Schubert varieties by recursive elementary polynomials.",
+     "result": "The relations encode equivariant Chern classes of the ambient trivial bundle and rank bounds for the quiver bundles. At zero equivariant parameters, the quantum elementary polynomials are coefficients of characteristic polynomials of leading principal blocks of one matrix.",
+     "context": "The presentation recovers [Li, Song, Xiong and Yang’s smooth divisor case](https://arxiv.org/abs/2509.17857) in complete flags. [Li, Rietsch and Yang](https://arxiv.org/abs/2609.30242) verify their mirror conjecture for those divisors. The quiver case remains a proposed application.",
+     "kind": "theorem",
+     "authorship": "ai-assisted",
+     "evidence": "AI (Claude Opus and Claude Fable) was used for computations and checks of examples",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "extends",
+       "target": "https://arxiv.org/abs/2509.17857",
+       "note": "Recovers the nonequivariant divisor presentation in complete flags."
+      },
+      {
+       "type": "overlaps",
+       "target": "https://arxiv.org/abs/2609.30242",
+       "note": "Smooth Schubert divisors provide a common test case for the mirror presentation."
+      }
+     ]
+    },
+    {
+     "id": "arxiv:2612.15096",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.15096",
+     "title": "9$\\frac{1}{2}$ Lectures in Atom Theory",
+     "authors": [
+      "Leonardo Cavenaghi",
+      "Ludmil Katzarkov",
+      "Maxim Kontsevich"
+     ],
+     "date": "2026-12-10",
+     "categories": [
+      "math.AG",
+      "math.DG",
+      "math.SG"
+     ],
+     "comments": "188 pages",
+     "journal_ref": "",
+     "story": "hodge-atoms-irrationality",
+     "takeaway": "Cavenaghi, Katzarkov and Kontsevich explain quantum multiplication through Hodge atoms and prove irrationality of every smooth complex $(2,3)$ complete intersection in $\\mathbb P^7$.",
+     "method": "At generic Hodge-fixed parameters, quantum multiplication by the Euler field splits cohomology into generalized eigenspaces. One fivefold summand has a nonzero piece with $p-q=3$ and Hodge-invariant rank three. On smooth projective complex threefolds the same Hodge difference forces invariant rank at least four, excluding that summand from blowup centers.",
+     "context": "[Brockhof, Galindo, Katzarkov and Muniz Martins](https://arxiv.org/abs/2611.16068) recover the same fivefold result by toric localization. The lectures develop [Katzarkov, Kontsevich, Pantev and Yu’s blowup formula for Hodge atoms](https://arxiv.org/abs/2508.05105).",
+     "kind": "exposition",
+     "authorship": "undisclosed",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "parallel",
+       "target": "https://arxiv.org/abs/2611.16068",
+       "note": "Toric localization also gives irrationality for smooth quadric–cubic fivefolds."
+      },
+      {
+       "type": "uses",
+       "target": "https://arxiv.org/abs/2508.05105",
+       "note": "Applies additivity of Hodge atoms under smooth blowups."
+      }
+     ],
+     "extra_links": [
+      {
+       "label": "GEOATOMS",
+       "url": "https://github.com/leonardofcavenaghi/atomicdecompositions"
+      },
+      {
+       "label": "GKMtools.jl",
+       "url": "https://mgemath.github.io/GKMtools.jl/stable/"
+      }
+     ]
+    },
+    {
+     "id": "hexagon:2612.00902",
+     "source": "Hexagon",
+     "url": "https://hexagonmath.org/abs/2612.00902v1",
+     "title": "Wilson rigidity and Fano fourfolds with minimal middle cohomology",
+     "authors": [
+      "Nuno Filipe Cardoso"
+     ],
+     "date": "2026-12-09",
+     "categories": [
+      "math.AG"
+     ],
+     "comments": "",
+     "journal_ref": null,
+     "takeaway": "For smooth complex Fano fourfolds with $h^{2,2}=\\rho$, Cardoso finds generic semisimplicity of big even quantum cohomology exactly when $b_4=b_2$ and $b_3=0$.",
+     "result": "The same criterion characterizes existence of a full exceptional collection. Precisely $18$ deformation families qualify, and every full collection has length $2+3\\rho$.",
+     "context": "For projective bundles over Fano threefolds, [Iritani and Koto’s decomposition](https://arxiv.org/abs/2307.03696) transfers generic semisimplicity from the base. The five remaining models are toric.",
+     "kind": "theorem",
+     "authorship": "ai-generated",
+     "evidence": "Hexagon: authorship mode “no-human-author-claimed”; tools: OpenAI ChatGPT, Anthropic Claude",
+     "human_understanding": "some",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "uses",
+       "target": "https://arxiv.org/abs/2307.03696",
+       "note": "Transfers semisimplicity from four families of threefold bases."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Canonical curves and Kodaira fibrations",
+   "items": [
+    {
+     "id": "arxiv:2612.13979",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.13979",
+     "title": "Canonical Curves from Self-Associated Points",
+     "authors": [
+      "Ángel David Ríos Ortiz"
+     ],
+     "date": "2026-12-10",
+     "categories": [
+      "math.AG"
+     ],
+     "comments": "28 pages; Comments are more than welcome",
+     "journal_ref": "",
+     "story": "canonical-hyperplane-reconstruction",
+     "takeaway": "Over $\\mathbb C$, Ríos Ortiz reconstructs a general canonical curve up to projectivity from a general hyperplane section for $g=10$ or $g\\ge12$.",
+     "result": "In genus eleven a general extendable configuration determines a unique polarized K3 surface, with smooth extensions precisely the smooth members of a pencil. In genus nine the hyperplane-section map has divisorial image closure in the space of self-associated configurations and general fiber birational to $\\mathbb P^5$.",
+     "method": "Negative graded deformations of the affine cone over the points distinguish uniqueness of an ambient Mukai lifting from uniqueness of a curve through the points.",
+     "context": "Ríos Ortiz proves [Petrakiev’s lifting conjectures](https://arxiv.org/abs/math/0604518) in genera eight and nine. For fourteen points in $\\mathbb P^6$, [Betti and Kayser](https://arxiv.org/abs/2406.02734) approach the inverse Grassmannian problem by numerical homotopy continuation.",
+     "kind": "theorem",
+     "authorship": "ai-assisted",
+     "evidence": "ChatGPT (OpenAI) was used during the preparation of this manuscript for language editing, organization, bibliographic assistance, and discussion of mathematical arguments.",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "answers",
+       "target": "https://arxiv.org/abs/math/0604518",
+       "note": "Proves generic uniqueness for Grassmannian and Lagrangian Grassmannian liftings."
+      },
+      {
+       "type": "overlaps",
+       "target": "https://arxiv.org/abs/2406.02734",
+       "note": "Both recover Grassmannian liftings of fourteen self-associated points."
+      }
+     ]
+    },
+    {
+     "id": "arxiv:2612.14898",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.14898",
+     "title": "Chern Slope of Kodaira Fibrations",
+     "authors": [
+      "Yiran Lin"
+     ],
+     "date": "2026-12-10",
+     "categories": [
+      "math.AG",
+      "math.DG"
+     ],
+     "comments": "8 pages",
+     "journal_ref": "",
+     "takeaway": "Lin proves $c_1^2/c_2\\le3-\\epsilon$ for complex Kodaira fibrations with absolute $\\epsilon>0$ by comparing Weil–Petersson and Teichmüller norms on $\\mathcal M_g$.",
+     "result": "For the classifying map $h:B\\to\\mathcal M_g$ of a Kodaira fibration, $\\deg h^*\\kappa_1\\le(1-\\epsilon)(2g-2)(2g(B)-2)$ with $\\epsilon>0$ independent of both genera.",
+     "context": "[Catanese and Rollenske](https://arxiv.org/abs/math/0611428) construct double Kodaira fibrations attaining slope $8/3$.",
+     "kind": "theorem",
+     "authorship": "ai-edited",
+     "evidence": "DeepSeek (free version) was used to search for references and correct grammatical errors.",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "overlaps",
+       "target": "https://arxiv.org/abs/math/0611428",
+       "note": "Bounds the slopes studied there uniformly away from three."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Spectral curves and Higgs moduli",
+   "items": [
+    {
+     "id": "arxiv:2612.14024",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.14024",
+     "title": "The Hitchin fibration for twisted Higgs bundles over the projective line",
+     "authors": [
+      "Steven Rayan"
+     ],
+     "date": "2026-12-10",
+     "categories": [
+      "math.AG",
+      "hep-th",
+      "math.DG",
+      "math.RT",
+      "math.SG"
+     ],
+     "comments": "47 pages, 1 table",
+     "journal_ref": "",
+     "takeaway": "For $\\mathcal O(t)$-twisted rank-two Higgs bundles of odd degree on $\\mathbb P^1_{\\mathbb C}$, $t>0$, Rayan realizes the relative spectral $\\operatorname{Hilb}^{t-1}$ as a blowup.",
+     "result": "Normalize to degree one. The center is the determinantal locus $h^0(E(-1))\\ge2$ in semistable Higgs moduli. At $t=3$ it is a section and the description survives arbitrary base change, including the double zero section. A nilpotent component with generic kernel $\\mathcal O(-m)$ has multiplicity $2^{t-1-2m}$.",
+     "context": "In every rank $r$ with $\\gcd(r,d)=1$ and $t>0$, purity and [Mozgovoy and O’Gorman’s point count](https://arxiv.org/abs/1901.02439) give vanishing odd Betti numbers and independence of the ordinary rational Poincaré polynomial from $d$.",
+     "kind": "theorem",
+     "authorship": "undisclosed",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "uses",
+       "target": "https://arxiv.org/abs/1901.02439",
+       "note": "Specializes the point count to genus zero and applies purity."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Low-genus curves on surfaces",
+   "items": [
+    {
+     "id": "hexagon:2612.00964",
+     "source": "Hexagon",
+     "url": "https://hexagonmath.org/abs/2612.00964v2",
+     "title": "Curves of Genus at Most One on the Perfect Cuboid Surface",
+     "authors": [
+      "Shuma Sato"
+     ],
+     "date": "2026-12-09",
+     "categories": [
+      "math.AG",
+      "math.NT"
+     ],
+     "comments": "Version 2 adds a Lean 4.36.0 formalization of Theorems 1 and 2 and Corollary 3. Section 7 links directly to the proofs and records their assumptions. The revision also gives a non-density criterion (Corollary 4), an equation of least degree 19 for the union of the 92 curves (Proposition 6.1), and a separate application of the strong Bombieri–Lang statement in OpenAI’s December 11 preprint (Corollary 5). The latter statement is an external input. The numbering of the first three results is unchanged. Lean source and verification record, v1.0.0 https://github.com/aomussi/perfect-cuboid-lean/tree/v1.0.0 https://github.com/aomussi/perfect-cuboid-lean/blob/v1.0.0/VERIFICATION.md",
+     "journal_ref": null,
+     "takeaway": "Sato shows that the only irreducible curves of geometric genus $\\le1$ on the complex nodal cuboid surface are $32$ conics and $60$ genus-one quartics.",
+     "result": "Assuming Bombieri–Lang for the minimal resolution over $\\mathbb Q$, the classification implies finiteness of perfect cuboids up to scaling.",
+     "method": "On the resolution, orbifold Gauss–Bonnet excludes further rational curves and forces genus-one curves to be totally geodesic. Intersections with seven branch lines restrict their plane images to nine lines.",
+     "context": "This answers [Stoll and Testa’s Question 7.5](https://arxiv.org/abs/1009.0388). On the minimal resolution the list also includes the $48$ exceptional curves.",
+     "kind": "theorem",
+     "authorship": "ai-generated",
+     "evidence": "Hexagon: authorship mode “no-human-author-claimed”; tools: Lean Lean 4.36.0, OpenAI Codex, Python Software Foundation Python",
+     "human_understanding": "none",
+     "conditional_on": [
+      "Bombieri–Lang for the minimal resolution over $\\mathbb Q$ (arithmetic finiteness corollary only)"
+     ],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "answers",
+       "target": "https://arxiv.org/abs/1009.0388",
+       "note": "Shows that the known curves exhaust geometric genera zero and one on the resolution."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adjacent": [
+  {
+   "id": "arxiv:2612.13950",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.13950",
+   "title": "Reducibility of Brill-Noether loci on $\\mathbb{P}^2$",
+   "authors": [
+    "Xingkai Wang"
+   ],
+   "line": "Wang distinguishes components by classifying images of evaluation maps for semistable sheaves."
+  },
+  {
+   "id": "arxiv:2612.13909",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.13909",
+   "title": "Spinor-Valued Measure on Punctured Supermoduli",
+   "authors": [
+    "Ron Donagi"
+   ],
+   "line": "Donagi extends the measure holomorphically across jumps in fermion cohomology."
+  },
+  {
+   "id": "hexagon:2612.00932",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.00932v1",
+   "title": "Lapointe's positivity conjecture with one distinguished variable",
+   "authors": [
+    "Milo Becthloff Weising",
+    "Leo Herr",
+    "Daniel Orr"
+   ],
+   "line": "A Demazure filtration on a parabolic flag Hilbert scheme realizes the coefficients as graded multiplicities."
+  },
+  {
+   "id": "hexagon:2612.00912",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.00912v1",
+   "title": "When do stretched Schubert coefficients become polynomial?",
+   "authors": [
+    "Zachary Slonim"
+   ],
+   "line": "For triples in $S_n$, the worst threshold grows quadratically in $n$."
+  },
+  {
+   "id": "arxiv:2612.14966",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.14966",
+   "title": "The Diamond of Integrability",
+   "authors": [
+    "Peter Koroteev"
+   ],
+   "line": "Oper minors encode quantum tautological eigenvalues on the simple spectrum of $T^*\\mathrm{Fl}(\\mathbb C^N)$."
+  },
+  {
+   "id": "arxiv:2612.13807",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.13807",
+   "title": "Algebraic magnetism: on the poset of pure magnets of some diagonalizable actions",
+   "authors": [
+    "Arnaud Mayeux"
+   ],
+   "line": "Arm and leg weights determine the attractors on $\\operatorname{Hilb}^n(\\mathbb A^2)$ in every characteristic."
+  },
+  {
+   "id": "arxiv:2612.14066",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.14066",
+   "title": "On a numerical criterion for balanced threefolds",
+   "authors": [
+    "L. Barbieri-Viale"
+   ],
+   "line": "Quot localization on surfaces supplies Chow relations for pencils with general fiber of $p_g=0$."
+  },
+  {
+   "id": "arxiv:2612.14622",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.14622",
+   "title": "The integral Lawson cycle map for one-cycles on rational connected varieties",
+   "authors": [
+    "Wenchuan Hu",
+    "Peihan Wu"
+   ],
+   "line": "For smooth projective complex varieties separably rationally connected in codimension one, this covers every $k\\ge2$."
+  },
+  {
+   "id": "arxiv:2612.15456",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.15456",
+   "title": "Comparison of Lazard ring and diagonal of algebraic cobordism",
+   "authors": [
+    "Xuyang Chen",
+    "Honghui Ding"
+   ],
+   "line": "Chow vanishing for excellent regular local rings uses announced resolution results and residue-field hypotheses."
+  },
+  {
+   "id": "arxiv:2612.14964",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.14964",
+   "title": "On the Hodge conjecture for hyper-Kähler varieties of generalized Kummer type of dimension not divisible by 4",
+   "authors": [
+    "Salvatore Floccari",
+    "Lie Fu"
+   ],
+   "line": "The argument also covers all powers of the variety."
+  },
+  {
+   "id": "arxiv:2612.15074",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.15074",
+   "title": "Equivariant TMF-Hochschild Homology",
+   "authors": [
+    "Christian Forero-Pulido",
+    "Paolo Tomasini"
+   ],
+   "line": "Nodal and cuspidal cubics recover equivariant $K$-theory and periodic cohomology respectively."
+  },
+  {
+   "id": "hexagon:2612.00859",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.00859v1",
+   "title": "Dater, reprendre, déplacer. Les notes de travail d'Alexandre Grothendieck et une pratique mathématique (fonds de Montpellier, 1949–1991)",
+   "authors": [
+    "Michel Hua"
+   ],
+   "line": "Hua traces Grothendieck’s work on the thrice-punctured projective line through the Montpellier manuscripts."
+  }
+ ],
+ "revisions": [],
+ "triage": [
+  {
+   "id": "arxiv:2612.13807",
+   "tier": "adjacent",
+   "why": "Torus attractors on Hilbert schemes of plane points"
+  },
+  {
+   "id": "arxiv:2612.13872",
+   "tier": "out",
+   "why": "Homological algebra of spline sheaves"
+  },
+  {
+   "id": "arxiv:2612.13900",
+   "tier": "out",
+   "why": "Tropical surface homology without enumerative invariants"
+  },
+  {
+   "id": "arxiv:2612.13910",
+   "tier": "out",
+   "why": "Analytic monopole limits without enumerative invariants"
+  },
+  {
+   "id": "arxiv:2612.13950",
+   "tier": "adjacent",
+   "why": "Brill–Noether loci in surface sheaf moduli"
+  },
+  {
+   "id": "arxiv:2612.13979",
+   "tier": "core",
+   "why": "Birational geometry of the projectivized Hodge bundle"
+  },
+  {
+   "id": "arxiv:2612.14024",
+   "tier": "core",
+   "why": "Spectral Hilbert schemes and Higgs moduli cohomology"
+  },
+  {
+   "id": "arxiv:2612.14066",
+   "tier": "adjacent",
+   "why": "Decompositions of the diagonal via Quot localization"
+  },
+  {
+   "id": "arxiv:2612.14163",
+   "tier": "core",
+   "why": "Modular compactifications and their rational Picard groups"
+  },
+  {
+   "id": "arxiv:2612.14189",
+   "tier": "out",
+   "why": "Differential topology of affine modifications"
+  },
+  {
+   "id": "arxiv:2612.14200",
+   "tier": "out",
+   "why": "Comparison of general cohomology theories"
+  },
+  {
+   "id": "arxiv:2612.14205",
+   "tier": "out",
+   "why": "Deformations of invariant submanifolds of foliations"
+  },
+  {
+   "id": "arxiv:2612.14318",
+   "tier": "core",
+   "why": "Tautological generation on smooth pointed curve moduli"
+  },
+  {
+   "id": "arxiv:2612.14338",
+   "tier": "out",
+   "why": "Topological rigidity of Bott manifolds"
+  },
+  {
+   "id": "arxiv:2612.14385",
+   "tier": "out",
+   "why": "Arithmetic congruences for truncated series"
+  },
+  {
+   "id": "arxiv:2612.14515",
+   "tier": "out",
+   "why": "Flops of foliated varieties"
+  },
+  {
+   "id": "arxiv:2612.14622",
+   "tier": "adjacent",
+   "why": "Integral comparison for algebraic one-cycles"
+  },
+  {
+   "id": "arxiv:2612.14686",
+   "tier": "out",
+   "why": "Partition congruences unrelated to geometry"
+  },
+  {
+   "id": "arxiv:2612.14736",
+   "tier": "out",
+   "why": "Minimal models for foliations"
+  },
+  {
+   "id": "arxiv:2612.14898",
+   "tier": "core",
+   "why": "Uniform tautological degree bound on complete moduli curves"
+  },
+  {
+   "id": "arxiv:2612.14910",
+   "tier": "out",
+   "why": "Contact fillings and toric singularities"
+  },
+  {
+   "id": "arxiv:2612.14945",
+   "tier": "out",
+   "why": "Arithmetic of zero-cycles over local fields"
+  },
+  {
+   "id": "arxiv:2612.14960",
+   "tier": "out",
+   "why": "Projective configurations with complete intersection projections"
+  },
+  {
+   "id": "arxiv:2612.14964",
+   "tier": "adjacent",
+   "why": "Algebraicity of Hodge classes on generalized Kummer varieties"
+  },
+  {
+   "id": "arxiv:2612.14966",
+   "tier": "adjacent",
+   "why": "Integrable systems with flag quantum K-theory applications"
+  },
+  {
+   "id": "arxiv:2612.14978",
+   "tier": "out",
+   "why": "Quadratic hulls of error-correcting codes"
+  },
+  {
+   "id": "arxiv:2612.15027",
+   "tier": "out",
+   "why": "Asphericity of hyperplane arrangements"
+  },
+  {
+   "id": "arxiv:2612.15064",
+   "tier": "core",
+   "why": "Special loci in universal abelian schemes"
+  },
+  {
+   "id": "arxiv:2612.15073",
+   "tier": "out",
+   "why": "Weights of error-correcting codes"
+  },
+  {
+   "id": "arxiv:2612.15074",
+   "tier": "adjacent",
+   "why": "Elliptic cohomology over Weierstrass moduli"
+  },
+  {
+   "id": "arxiv:2612.15096",
+   "tier": "core",
+   "why": "Research exposition of quantum multiplication and Hodge atoms"
+  },
+  {
+   "id": "arxiv:2612.15142",
+   "tier": "core",
+   "why": "Picard groups of genus-zero quotient stacks"
+  },
+  {
+   "id": "arxiv:2612.15156",
+   "tier": "out",
+   "why": "Polynomial automorphisms and the Jacobian problem"
+  },
+  {
+   "id": "arxiv:2612.15244",
+   "tier": "out",
+   "why": "Spectral numbers of hypersurface singularities"
+  },
+  {
+   "id": "arxiv:2612.15246",
+   "tier": "core",
+   "why": "Open disk counts and relative Gromov–Witten invariants"
+  },
+  {
+   "id": "arxiv:2612.15257",
+   "tier": "out",
+   "why": "Strong factorization of threefold birational maps"
+  },
+  {
+   "id": "arxiv:2612.15264",
+   "tier": "out",
+   "why": "Invariant fields for permutation representations"
+  },
+  {
+   "id": "arxiv:2612.15357",
+   "tier": "out",
+   "why": "Classification of low-degree projective varieties"
+  },
+  {
+   "id": "arxiv:2612.15374",
+   "tier": "core",
+   "why": "Equivariant quantum cohomology presentations"
+  },
+  {
+   "id": "arxiv:2612.15378",
+   "tier": "out",
+   "why": "Pathologies of non-Cartier divisors"
+  },
+  {
+   "id": "arxiv:2612.15456",
+   "tier": "adjacent",
+   "why": "Chow vanishing and algebraic cobordism"
+  },
+  {
+   "id": "arxiv:2612.15476",
+   "tier": "out",
+   "why": "Automorphism groups of affine products"
+  },
+  {
+   "id": "arxiv:2612.13909",
+   "tier": "adjacent",
+   "why": "Measures on supermoduli without intersection numbers"
+  },
+  {
+   "id": "arxiv:2612.14822",
+   "tier": "out",
+   "why": "Physical BPS response functions without geometric counts"
+  },
+  {
+   "id": "hexagon:2612.00964",
+   "tier": "core",
+   "why": "Exact low-genus curve counts on a nodal surface"
+  },
+  {
+   "id": "hexagon:2612.00949",
+   "tier": "out",
+   "why": "Reed–Solomon decoding bounds"
+  },
+  {
+   "id": "hexagon:2612.00950",
+   "tier": "out",
+   "why": "Division algebras over local function fields"
+  },
+  {
+   "id": "hexagon:2612.00941",
+   "tier": "out",
+   "why": "Conditional semistable reduction of general morphisms"
+  },
+  {
+   "id": "hexagon:2612.00936",
+   "tier": "out",
+   "why": "Cluster structures on fixed bundle Hom spaces"
+  },
+  {
+   "id": "hexagon:2612.00932",
+   "tier": "adjacent",
+   "why": "Macdonald positivity via flag Hilbert schemes"
+  },
+  {
+   "id": "hexagon:2612.00929",
+   "tier": "out",
+   "why": "Torsion in Milnor fiber boundaries"
+  },
+  {
+   "id": "hexagon:2612.00927",
+   "tier": "out",
+   "why": "Transcendence over function fields"
+  },
+  {
+   "id": "hexagon:2612.00926",
+   "tier": "out",
+   "why": "Distance extrema for Keplerian orbits"
+  },
+  {
+   "id": "hexagon:2612.00922",
+   "tier": "out",
+   "why": "Graph realization spaces and singularities"
+  },
+  {
+   "id": "hexagon:2612.00920",
+   "tier": "out",
+   "why": "Conjectural arithmetic intersections for L-functions"
+  },
+  {
+   "id": "hexagon:2612.00921",
+   "tier": "out",
+   "why": "Prismatic symbols and inverse limits"
+  },
+  {
+   "id": "hexagon:2612.00914",
+   "tier": "out",
+   "why": "Extremal counts of interlacing triangles"
+  },
+  {
+   "id": "hexagon:2612.00912",
+   "tier": "adjacent",
+   "why": "Combinatorics of classical Schubert structure constants"
+  },
+  {
+   "id": "hexagon:2612.00908",
+   "tier": "out",
+   "why": "Height bounds for algebraic points"
+  },
+  {
+   "id": "hexagon:2612.00905",
+   "tier": "out",
+   "why": "Diophantine bounds for isolated points"
+  },
+  {
+   "id": "hexagon:2612.00902",
+   "tier": "core",
+   "why": "Quantum semisimplicity criterion for Fano fourfolds"
+  },
+  {
+   "id": "hexagon:2612.00900",
+   "tier": "core",
+   "why": "Rigid endomorphism loci on curves in Siegel moduli"
+  },
+  {
+   "id": "hexagon:2612.00710",
+   "tier": "out",
+   "why": "Extremal combinatorics of line arrangements"
+  },
+  {
+   "id": "hexagon:2612.00889",
+   "tier": "core",
+   "why": "Torsion difference loci and dimensions in curve moduli"
+  },
+  {
+   "id": "hexagon:2612.00892",
+   "tier": "out",
+   "why": "Fano degenerations without curve counts"
+  },
+  {
+   "id": "hexagon:2612.00876",
+   "tier": "out",
+   "why": "Decidability of arithmetic dynamical orbits"
+  },
+  {
+   "id": "hexagon:2612.00868",
+   "tier": "out",
+   "why": "Orthogonal graph representations"
+  },
+  {
+   "id": "hexagon:2612.00860",
+   "tier": "out",
+   "why": "Decidability of Diophantine systems"
+  },
+  {
+   "id": "hexagon:2612.00859",
+   "tier": "adjacent",
+   "why": "Archival context for genus-zero tangent line calculations"
+  }
+ ],
+ "new_stories": {
+  "tautological-chow-smooth-pointed": {
+   "title": "Tautological generation on $\\mathcal M_{g,n}$",
+   "summary": "For which pairs $(g,n)$ do the $\\psi$ and $\\kappa$ classes generate the entire rational Chow ring of smooth pointed curves?"
+  },
+  "admissible-a-stable-curves": {
+   "title": "Compactifications by admissible $A_r$-stable curves",
+   "summary": "Which open stacks of $A_r$-stable curves admit proper good moduli spaces, and when are those spaces schemes or projective?"
+  },
+  "torsion-packets": {
+   "title": "Torsion packets on curves",
+   "summary": "How many equivalence classes of size at least two under $P\\sim Q$ if $[P-Q]$ is torsion can a genus-$g$ curve carry? How large are their loci in $\\mathcal M_g$?"
+  },
+  "biran-lift-potentials": {
+   "title": "Disk potentials of Biran lifts",
+   "summary": "How do relative invariants and point descendants determine Maslov index two disk counts after lifting a Lagrangian from a symplectic divisor?"
+  },
+  "quantum-schubert-presentations": {
+   "title": "Quantum presentations for smooth Schubert varieties",
+   "summary": "Which smooth Fano Schubert varieties admit determinantal quantum relations that identify localized quantum cohomology with the Jacobi ring of a Lie-theoretic mirror?"
+  },
+  "hodge-atoms-irrationality": {
+   "title": "Irrationality via quantum multiplication",
+   "summary": "Which Hodge representations in generalized eigenspaces of quantum multiplication cannot occur on lower-dimensional blowup centers?"
+  },
+  "canonical-hyperplane-reconstruction": {
+   "title": "Reconstruction from canonical hyperplane sections",
+   "summary": "When do self-associated points determine a unique canonical curve, K3 surface or homogeneous linear section up to projective equivalence?"
+  }
+ },
+ "meta": {
+  "model": "GPT-6.3 Astra",
+  "engine": "codex",
+  "seconds": 541,
+  "exit": 0,
+  "warnings": [
+   "arxiv:2612.15142.result: internal reference 'The distinguished tangent line'",
+   "arxiv:2612.15142.note: internal reference 'the thrice-punctured line'",
+   "hexagon:2612.00859.line: internal reference 'the thrice-punctured projective line'",
+   "triage: 1 of 70 candidates not triaged"
+  ],
+  "candidates": 69,
+  "collector_errors": [],
+  "job": ".work/jobs/codex-2026-12-10-20261216-184129"
+ }
+}

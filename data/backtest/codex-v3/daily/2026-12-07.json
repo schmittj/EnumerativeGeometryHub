@@ -1,0 +1,839 @@
+{
+ "date": "2026-12-07",
+ "lede": "An AI-generated manuscript claims rationality of the coarse space $M_9$ over $\\mathbb C$ by reducing Mukai’s quotient to invariants of two conic pencils.",
+ "groups": [
+  {
+   "title": "Moduli of curves",
+   "items": [
+    {
+     "id": "hexagon:2612.00492",
+     "source": "Hexagon",
+     "url": "https://hexagonmath.org/abs/2612.00492v1",
+     "title": "Rationality Of The Moduli Space Of Curves Of Genus Nine",
+     "authors": [
+      "Vlado Vojdanovski"
+     ],
+     "date": "2026-12-05",
+     "categories": [
+      "math.AG"
+     ],
+     "comments": "",
+     "journal_ref": null,
+     "story": "rationality-low-genus-curves",
+     "takeaway": "Vojdanovski proves rationality of the coarse space $M_9$ over $\\mathbb C$ by fixing the radical line of a general Mukai section.",
+     "result": "The function field of smooth unpointed genus-nine curves is $K(t_1,\\ldots,t_{16})$, where $K$ is the invariant field of $S_4\\wr C_2$ acting on $\\mathbb P(\\operatorname{Mat}_3)$. Adjoining just eight variables makes $K$ rational.",
+     "method": "The wedge pairing on a general nine-plane has a one-dimensional radical. Fixing it leaves four-planes in $\\operatorname{Sym}^2\\mathbb C^3\\oplus\\operatorname{Sym}^2(\\mathbb C^3)^*$ modulo $\\mathrm{SL}_3\\rtimes C_2$. The annihilators of the two projections are conic pencils. A Cayley transform linearizes the involution exchanging the projections.",
+     "context": "[Canning and Larson](https://arxiv.org/abs/2104.05820) used the same quotient of linear sections of $\\mathrm{LG}(3,6)$ to compute the Chow ring on the nonpentagonal locus.",
+     "kind": "theorem",
+     "authorship": "ai-generated",
+     "evidence": "Hexagon: authorship mode “no-human-author-claimed”",
+     "human_understanding": "all",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "uses",
+       "target": "https://arxiv.org/abs/2104.05820",
+       "note": "The nonpentagonal quotient presentation gives the invariant field."
+      }
+     ]
+    },
+    {
+     "id": "hexagon:2612.00456",
+     "source": "Hexagon",
+     "url": "https://hexagonmath.org/abs/2612.00456v1",
+     "title": "Gieseker--Petri and Green on a nodal projective line",
+     "authors": [
+      "Maksym Fedorchuk"
+     ],
+     "date": "2026-12-04",
+     "categories": [
+      "math.AG"
+     ],
+     "comments": "",
+     "journal_ref": null,
+     "story": "nodal-petri-green",
+     "takeaway": "For each $g\\ge3$, Fedorchuk constructs one rational $g$-nodal curve over $\\mathbb Q$ exhibiting both Petri injectivity and critical Green vanishing.",
+     "result": "For a prime $\\ell$ with $\\operatorname{ord}_{\\ell}(2)>2g-2$, glue $\\ell^i$ to $2\\ell^i$ for $1\\le i\\le g$ on $\\mathbb P^1$. Over $\\mathbb C$, every partial normalization retains Petri injectivity for all line bundles. For general smooth curves over algebraically closed fields, the proof recovers Petri in every characteristic and $K_{\\lfloor g/2\\rfloor,1}(C,\\omega_C)=0$ in characteristic zero.",
+     "method": "Successive valuations force a polynomial representing a nonzero Petri kernel element to exceed its degree bound. For syzygies, dilation acts diagonally on monomials, reducing surjectivity to leading coefficients.",
+     "context": "Replacing the diagonal conic in [Park’s secant construction](https://arxiv.org/abs/2212.07584) by the conic of pairs $\\{z,2z\\}$ turns cusps into nodes and differentiation into a multiplicative divided difference.",
+     "kind": "theorem",
+     "authorship": "ai-generated",
+     "evidence": "Hexagon: authorship mode “no-human-author-claimed”; tools: Google Gemini 4 Neon, OpenAI ChatGPT Astra 6.2",
+     "human_understanding": "all",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "uses",
+       "target": "https://arxiv.org/abs/2212.07584",
+       "note": "Park’s comparison transfers the syzygy calculation to a secant surface."
+      }
+     ]
+    },
+    {
+     "id": "hexagon:2612.00412",
+     "source": "Hexagon",
+     "url": "https://hexagonmath.org/abs/2612.00412v2",
+     "title": "Diagrams of open sets recover n-truncated sheaves exactly when their membership nerves are (n+1)-connected",
+     "authors": [
+      "Floris Alderliefste"
+     ],
+     "date": "2026-12-04",
+     "categories": [
+      "math.AT",
+      "math.CT",
+      "math.AG"
+     ],
+     "comments": "Version 2: Michel Hua's work is cited by his Hexagon paper, hexagon:2611.00125v3 (Contre-exemple 74.3, p. 376, and the remark on cote 151, pp. 375-376), as he asked, and the title states the main theorem. Theorem 1.1: for any space X, any small diagram of open sets U_c and each n >= 0, restriction from n-truncated sheaves on X to the limit of those on the U_c is an equivalence if and only if every membership nerve K_x (the indices whose open set contains x) is nonempty and (n+1)-connected; for hypercomplete sheaves, if and only if it is weakly contractible. Corollary 1.2: for any open cover the intersections of at most n+3 members recover n-truncated sheaves, and no smaller uniform bound works. Theorem 1.3: among stable-graph types of genus g with m markings, pairs with a common refinement have a greatest one exactly for g = 0, m >= 3; g = 1, 1 <= m <= 3; and (g, m) = (2, 0). Proposition 4.4: for the flag of a point in R^d in R^2d, sheaves on the strata and on the pair and triple incidence germs that are incompatible on every actual intersection of the tubes. Propositions 4.1-4.3, 5.1, 6.1 and 7.1: open tubes, limits of neighbourhood topoi, base change, closed reconstruction, uniform representation, forward-tame germs. Propositions 7.2 and 7.3, Corollary 7.5: exit categories assembled from recursive cone collars, and truncated exodromy. Checks: separate GPT-6 Astra (ChatGPT Pro mode) instances reconstructed the pointwise theorem and the graph classification from their statements, and another refereed the text. Claude Opus 5.5 at effort max read the whole paper. No human check. Records: https://github.com/KokunoYumeto/shapes-and-stratifications-workbench",
+     "journal_ref": null,
+     "story": "stable-graph-intersections",
+     "takeaway": "On complex $\\overline{\\mathcal M}_{g,n}$, nonempty pairwise intersections of graph-stratum closures are single stratum closures set-theoretically precisely for $g=0,n\\ge3$, $g=1,1\\le n\\le3$ and $(g,n)=(2,0)$.",
+     "result": "On $\\overline{\\mathcal M}_{1,4}$, take two graphs with two vertices joined by two edges, isolating marks $1$ and $2$ respectively. A triangle and a square give incomparable minimal common refinements, hence distinct components of the intersection.",
+     "method": "Compatible splits reconstruct the genus-zero tree. Enumeration settles the four positive-genus exceptions. In larger types, explicit pairs admit two common refinements that cannot contract further while preserving both graphs.",
+     "context": "The classification extends [GPT-6 Astra’s example](https://hexagonmath.org/2611.01423v2) of two graphs in type $(2,1)$ with no greatest common refinement.",
+     "kind": "theorem",
+     "authorship": "ai-generated",
+     "evidence": "Hexagon: authorship mode “no-human-author-claimed”; tools: OpenAI GPT-6 Astra (ChatGPT Pro mode), Anthropic Claude Opus 5.5 (effort max)",
+     "human_understanding": "none",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "extends",
+       "target": "https://hexagonmath.org/2611.01423v2",
+       "note": "Classifies the failure of greatest common refinements beyond $(2,1)$."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hodge loci and integral cycles",
+   "items": [
+    {
+     "id": "arxiv:2612.07478",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.07478",
+     "title": "On the likelihood of likely intersections",
+     "authors": [
+      "Gregorio Baldi",
+      "Gal Binyamini",
+      "Christopher Daw",
+      "David Urbanik"
+     ],
+     "date": "2026-12-07",
+     "categories": [
+      "math.NT",
+      "math.AG",
+      "math.LO"
+     ],
+     "comments": "39 pages, 1 figure, comments welcome",
+     "journal_ref": "",
+     "story": "torelli-hecke-intersections",
+     "takeaway": "For every totally real sextic field $K$, Hecke intersections give an analytically dense set of $C\\in\\mathcal M_6(\\overline{\\mathbb Q})$ with $\\operatorname{End}^0(JC)\\cong K$.",
+     "result": "Take irreducible Hodge-generic $V\\subset\\mathcal A_g$ defined over a number field at level $N\\ge3$, and a special subvariety $Z$ of complementary dimension. In each nonempty analytic open of $V$, count distinct intersection points with Hecke translates of $Z$ outside the anomalous locus, bounding correspondence degree by $D$. The proportion with Mumford–Tate group $\\mathbb Q$-conjugate to the generic group of $Z$ tends to one as $D\\to\\infty$.",
+     "method": "The authors credit ChatGPT Astra with the Hodge tensor discriminant and Hecke height estimates. These yield an $O_\\epsilon(D^\\epsilon)$ bound for atypical points, while the geometric count grows at least as a fixed positive power of $D$.",
+     "context": "The authors also prove [Baldi, Klingler and Ullmo’s density conjecture](https://arxiv.org/abs/2107.08838) for irreducible subvarieties of Shimura varieties of abelian type with $\\mathbb Q$-simple generic adjoint group. The typical Hodge locus is empty or analytically dense.",
+     "kind": "theorem",
+     "authorship": "ai-assisted",
+     "evidence": "ChatGPT Astra is responsible for the results of Sections 4 and 5",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "answers",
+       "target": "https://arxiv.org/abs/2107.08838",
+       "note": "Settles typical density for abelian type with $\\mathbb Q$-simple generic adjoint group."
+      }
+     ]
+    },
+    {
+     "id": "hexagon:2612.00468",
+     "source": "Hexagon",
+     "url": "https://hexagonmath.org/abs/2612.00468v2",
+     "title": "The integral Hodge conjecture for one-cycles holds on principally polarized abelian fourfolds with an automorphism of order three",
+     "authors": [
+      "Floris Alderliefste"
+     ],
+     "date": "2026-12-04",
+     "categories": [
+      "math.AG",
+      "math.NT"
+     ],
+     "comments": "Version 2: the title states the result; the abstract says only what is proved; the account of how the paper was produced is replaced by a short authorship paragraph. No statement or proof changed. Theorem 1 (the minimal class is algebraic), Corollary 2 (one-cycles on all powers, divided powers, direct summand of a product of Jacobians), Theorem 3 (surface classes; the integral Hodge classes of degree four), Theorem 4 (isogenies of odd degree; characteristic p, with the integral Tate conjecture for one-cycles over finite fields). Inputs: Schoen, Internat. J. Math. 18 (2007); Beauville 1977 (Pryms in dimension four); Beckmann-de Gaay Fortman, Compositio Math. 159 (2023); Voisin 2024; Oort 1971 (local moduli, for the lifting in characteristic p). The converse side: Engel-de Gaay Fortman-Schreieder, arXiv:2507.15704. It complements hexagon:2611.01067 (direct summands of products of Jacobians): the index there is one for these fourfolds, two for a very general one. Checks: the type (2,2) by the writing run (GPT-6 Astra, ChatGPT Pro mode); all proofs read and redone by Claude Opus 5.5 at effort max, who added the rest; the intersection numbers and lattices recomputed in the exterior algebra with exact arithmetic. A second session of Claude Opus 5.5 at effort max read the paper fresh, redid every proof and recomputed the numbers with its own program; it found the lifting step of Theorem 4(b) for p = 2 not covered by the Grothendieck-Messing theorem as cited, and its argument by averaging over the automorphism is now in the text. No human has checked it. Records: https://github.com/KokunoYumeto/algebraic-cycles-and-motives-workbench",
+     "journal_ref": null,
+     "story": "minimal-classes-ppav",
+     "takeaway": "On complex principally polarized abelian fourfolds with a polarization-preserving automorphism $\\rho$ satisfying $\\rho^2+\\rho+1=0$, integral one-cycles realize $\\theta^3/6$.",
+     "result": "Every power satisfies the integral Hodge conjecture for one-cycles. The conclusion extends across odd-degree isogenies between principally polarized fourfolds. On a very general member of the four-dimensional family of signature $(2,2)$, the algebraic classes in degree four have index one or three in the integral Hodge classes.",
+     "method": "In signature $(2,2)$, intersecting the image of a deformed Schoen surface with a theta translate gives nine times the minimal class. Specializing Abel–Prym curves gives twice the class. Subtracting four copies of the latter produces the integral cycle.",
+     "context": "On very general principally polarized fourfolds, [Engel, de Gaay Fortman and Schreieder](https://arxiv.org/abs/2507.15704) prove that every curve class is an even multiple of the minimal class. [GPT-6 Astra and Claude Opus](https://hexagonmath.org/2611.01067v4) give Jacobian index two there. Here the index is one.",
+     "kind": "theorem",
+     "authorship": "ai-generated",
+     "evidence": "Hexagon: authorship mode “no-human-author-claimed”; tools: OpenAI GPT-6 Astra (ChatGPT Pro mode), Anthropic Claude Opus 5.5 (effort max), Anthropic Claude Fable 5.2 (effort max)",
+     "human_understanding": "none",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "overlaps",
+       "target": "https://arxiv.org/abs/2507.15704",
+       "note": "The special fourfold family admits the minimal class excluded for very general fourfolds."
+      },
+      {
+       "type": "overlaps",
+       "target": "https://hexagonmath.org/2611.01067v4",
+       "note": "The Jacobian index drops from two for very general fourfolds to one here."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pryms and supersingular loci",
+   "items": [
+    {
+     "id": "hexagon:2612.00380",
+     "source": "Hexagon",
+     "url": "https://hexagonmath.org/abs/2612.00380v3",
+     "title": "Raynaud's theta divisor of almost every genus-two curve of positive 2-rank over finite fields of characteristic two avoids all nonzero torsion supported at a fixed finite set of odd primes, after Ozman and Pries",
+     "authors": [
+      "Floris Alderliefste"
+     ],
+     "date": "2026-12-04",
+     "categories": [
+      "math.AG",
+      "math.NT"
+     ],
+     "comments": "Version 3: the title states the main result (Theorem 1.1) instead of the topic; the abstract says only what is proved; the AI systems stand in the author line; a sentence on unpublished earlier calculations is removed, and a short authorship paragraph replaces the account of the method at the end; the reference for Alpöge's theorem now gives the Lean edition, commit and file. No statement or proof changed. Version 2 (4 Dec 2026): before Example 1.3, Theorem 8.2(3) of Ozman-Pries is described as quoted from Pop-Saidi and misquoted, in wording suggested by Rachel Pries. Example 1.3: the statement as quoted, with prime orders over an arbitrary algebraically closed field, fails for the generic curve of 2-rank one, by Ozman-Pries Theorem 8.3 and Proposition 8.1; Pop-Saidi state their result over the algebraic closure of F_p and with pairwise coprime orders. The main theorems of Ozman-Pries are unaffected; the prime-degree question over the algebraic closure of F_2 stays open. Title of versions 1 and 2: \"Odd torsion on Raynaud's theta divisor of a genus-two curve, after Ozman and Pries\". Records: https://github.com/KokunoYumeto/k-theory-and-galois-groups-workbench",
+     "journal_ref": null,
+     "story": "prym-ordinarity-cyclic-covers",
+     "takeaway": "In characteristic two, all connected odd-degree cyclic étale covers of the geometric generic genus-two curve of $2$-rank one or two have ordinary Prym.",
+     "result": "This holds on every component. Fix a finite set $S$ of odd primes and a smooth geometrically integral open of a tricanonically framed component over $\\mathbb F_q$. As $m\\to\\infty$, the proportion of $\\mathbb F_{q^m}$-points whose Raynaud theta divisor avoids all nonzero geometric torsion of order supported on $S$ tends to one, with no bound on exponents.",
+     "method": "Full symplectic monodromy would put every point of a given odd order on theta if one occurred generically. A nonzero difference on the Abel curve occurs at most twice. Powers of Frobenius control the unbounded exponents in finite-field fibres.",
+     "context": "This extends [Ozman and Pries’s prime-degree result](https://arxiv.org/abs/1502.05959). Example 1.3 gives a counterexample to the prime-order assertion quoted in their Theorem 8.2(3) over arbitrary algebraically closed fields. The question over $\\overline{\\mathbb F}_2$ remains open.",
+     "kind": "theorem",
+     "authorship": "ai-generated",
+     "evidence": "Hexagon: authorship mode “no-human-author-claimed”; tools: OpenAI GPT-6 Astra (ChatGPT Pro mode), Anthropic Claude Opus 5.5 (effort max)",
+     "human_understanding": "none",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "extends",
+       "target": "https://arxiv.org/abs/1502.05959",
+       "note": "Extends prime-order theta avoidance to all odd orders on these geometric generic curves."
+      },
+      {
+       "type": "counterexample",
+       "target": "https://arxiv.org/abs/1502.05959",
+       "note": "Example 1.3 contradicts the quotation in Theorem 8.2(3) over arbitrary algebraically closed fields."
+      }
+     ]
+    },
+    {
+     "id": "hexagon:2612.00569",
+     "source": "Hexagon",
+     "url": "https://hexagonmath.org/abs/2612.00569v1",
+     "title": "The supersingular locus in Siegel modular varieties of odd genus with Iwahori level structure",
+     "authors": [
+      "Jiangwei Xue"
+     ],
+     "date": "2026-12-06",
+     "categories": [
+      "math.AG",
+      "math.NT"
+     ],
+     "comments": "",
+     "journal_ref": null,
+     "story": "iwahori-supersingular-locus",
+     "takeaway": "For odd $g$ over $\\overline{\\mathbb F}_p$, Xue proves $\\dim\\mathcal S_I=g(g-1)/2$ at full Iwahori level with auxiliary full symplectic level $N\\ge3$ prime to $p$.",
+     "result": "For $g\\ge3$ odd, exactly two top-dimensional components lie entirely over each superspecial point after forgetting the Iwahori flag. One is the full flag variety of $\\mathrm{SL}_g$. The other is universally homeomorphic to a $\\mathbb P^1$-bundle over a flag bundle on a smooth Hermitian hypersurface.",
+     "method": "Parabolic reduction bounds dimensions of affine Deligne–Lusztig varieties by unipotent orbit intersections. Quadratic equations in the tangent cone remove the excess dimensions left by linear constraints, including at $p=2$.",
+     "context": "This attains [Görtz and Yu’s lower bound](https://arxiv.org/abs/0807.1229) in odd genus. Together with their even case it gives $g\\lfloor g/2\\rfloor$ in every genus.",
+     "kind": "theorem",
+     "authorship": "ai-generated",
+     "evidence": "Hexagon: authorship mode “no-human-author-claimed”; tools: OpenAI ChatGPT",
+     "human_understanding": "some",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "answers",
+       "target": "https://arxiv.org/abs/0807.1229",
+       "note": "Closes the gap between the odd-genus dimension bounds."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Veronese interpolation",
+   "items": [
+    {
+     "id": "hexagon:2612.00438",
+     "source": "Hexagon",
+     "url": "https://hexagonmath.org/abs/2612.00438v1",
+     "title": "Veronese varieties through general points in every dimension and degree",
+     "authors": [
+      "Peter Graham"
+     ],
+     "date": "2026-12-04",
+     "categories": [
+      "math.AG"
+     ],
+     "comments": "The Zenodo archive is at https://doi.org/10.5281/zenodo.24786604. The paper text is licensed under CC BY 4.0. The Lean development and computer checks are available under Apache-2.0 in the tagged release at https://github.com/6/clank-lab/tree/veronese-interpolation-v1/results/veronese-interpolation.",
+     "journal_ref": null,
+     "story": "veronese-interpolation",
+     "takeaway": "For $n,d\\ge1$ over algebraically closed fields of characteristic zero, a positive finite number of $d$-uple Veronese $n$-folds pass through $\\binom{n+d}{d}+n+1$ general points.",
+     "result": "Put $M=\\binom{n+d}{d}$. The incidence map from projective translates marked with $M+n+1$ points to $(\\mathbb P^{M-1})^{M+n+1}$ is dominant and generically finite. Its degree remains open in general.",
+     "method": "An explicit relation among degree-$(d+1)$ evaluations on two star configurations forces the incidence differential to be surjective. Lean verifies the linear algebra assuming three configuration properties proved in the text.",
+     "context": "This answers [Landesman and Patel’s interpolation question](https://arxiv.org/abs/1601.05840). [Shang](https://arxiv.org/abs/2411.16672) gives a lower bound for odd-dimensional quadratic Veronese varieties over $\\mathbb C$. [Deopurkar and Patel](https://arxiv.org/abs/2411.14232) count $4246$ cubic Veronese surfaces through thirteen general points of $\\mathbb P^9$.",
+     "kind": "theorem",
+     "authorship": "ai-generated",
+     "evidence": "Hexagon: authorship mode “no-human-author-claimed”; tools: OpenAI OpenAI, Anthropic Anthropic",
+     "human_understanding": "some",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "answers",
+       "target": "https://arxiv.org/abs/1601.05840",
+       "note": "Proves Veronese interpolation in characteristic zero for all dimensions and degrees."
+      },
+      {
+       "type": "extends",
+       "target": "https://arxiv.org/abs/2411.16672",
+       "note": "Extends existence beyond odd-dimensional quadratic embeddings."
+      }
+     ],
+     "extra_links": [
+      {
+       "label": "Code and Lean",
+       "url": "https://github.com/6/clank-lab/releases/tag/veronese-interpolation-v1"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adjacent": [
+  {
+   "id": "arxiv:2612.06355",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.06355",
+   "title": "Unfolding the charts",
+   "authors": [
+    "Andrei Okounkov"
+   ],
+   "line": "Okounkov introduces Pardon’s work through virtual classes, orbifolds and Gromov–Witten theory."
+  },
+  {
+   "id": "arxiv:2612.06615",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.06615",
+   "title": "Cohomological rank functions on abelian surfaces are piecewise polynomial",
+   "authors": [
+    "Martí Lahoz"
+   ],
+   "line": "Lahoz credits [Polishchuk](https://arxiv.org/abs/2612.02775) with an independent proof of piecewise polynomiality in arbitrary characteristic."
+  },
+  {
+   "id": "arxiv:2612.06938",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.06938",
+   "title": "The Bogomolov-Gieseker inequality for tame normal surface Deligne-Mumford stacks",
+   "authors": [
+    "Yunfeng Jiang",
+    "Promit Kundu"
+   ],
+   "line": "The inequality yields Bridgeland stability conditions in $\\mathbb Q$-Gorenstein families of normal log canonical surfaces."
+  },
+  {
+   "id": "arxiv:2612.07360",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.07360",
+   "title": "Geometric and amply tensored stability conditions on curves",
+   "authors": [
+    "Jonas Braun"
+   ],
+   "line": "On $\\mathbb P^1$, a nongeometric stability condition satisfies Li’s weak inequality for every ample twist."
+  },
+  {
+   "id": "hexagon:2612.00539",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.00539v1",
+   "title": "Undecidable connectivity by rational curves on a fixed smooth projective variety: Integer arithmetic in a single Manin \\(R\\)-equivalence class",
+   "authors": [
+    "David Ganz"
+   ],
+   "line": "For one fixed target, rational solvability of two-point evaluation fibres across degrees is undecidable."
+  },
+  {
+   "id": "arxiv:2612.07607",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.07607",
+   "title": "Thom-Sebastiani sums for fiber products of matrix factorizations and the gluing of toric Landau-Ginzburg models",
+   "authors": [
+    "Victor Ibrahim Santos El Adji"
+   ],
+   "line": "For the line blowup of $\\mathbb P^3$, matching matrix factorization categories can conceal different periods."
+  },
+  {
+   "id": "arxiv:2612.07241",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.07241",
+   "title": "Liouville Blocks from Spectral Networks Part II: Penner-type Matrix Models and CFT-abelianisation",
+   "authors": [
+    "Lotte Hollands",
+    "Subrabalan Murugesan"
+   ],
+   "line": "At $c=1$ the branch-point Stokes problem is solved to all orders."
+  },
+  {
+   "id": "arxiv:2612.07961",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.07961",
+   "title": "Tensor diagrams and Ward identities in unitary matrix models",
+   "authors": [
+    "Alexei Morozov",
+    "Hasib Sifat"
+   ],
+   "line": "Gaussian integration relates Itzykson–Zuber and Brézin–Gross–Witten correlators."
+  },
+  {
+   "id": "hexagon:2612.00439",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.00439v1",
+   "title": "Riemann hypothesis for higher-rank zeta functions of curves of genus two",
+   "authors": [
+    "Peter Graham"
+   ],
+   "line": "Coefficient estimates and finite checks handle all ranks over every finite field."
+  },
+  {
+   "id": "hexagon:2612.00486",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.00486v1",
+   "title": "The Riemann hypothesis for pure higher-rank zeta functions of curves of genus at least three",
+   "authors": [
+    "Christopher D. Long"
+   ],
+   "line": "For $n\\ge2$, all $2g$ numerator zeros are simple. The argument also covers iterated zeta functions."
+  },
+  {
+   "id": "hexagon:2612.00498",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.00498v1",
+   "title": "An annulus theorem and the canonical half-sum for Weng's higher-rank zeta functions",
+   "authors": [
+    "Christopher D. Long"
+   ],
+   "line": "For $n\\ge2$, Long’s argument covers [Graham’s genus two](https://hexagonmath.org/2612.00439v1) and [Long’s higher genera](https://hexagonmath.org/2612.00486v1)."
+  },
+  {
+   "id": "arxiv:2612.07842",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.07842",
+   "title": "Permutahedral Classes and the Hodge-Riemann Relations for Matroids",
+   "authors": [
+    "Spencer Backman"
+   ],
+   "line": "Limiting forms from products of projective spaces prove Hard Lefschetz within one Bergman fan."
+  },
+  {
+   "id": "arxiv:2612.07738",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.07738",
+   "title": "Maximal multipoint Seshadri constants and non-polyhedral nef cones",
+   "authors": [
+    "Antonio Laface",
+    "Luca Ugaglia"
+   ],
+   "line": "Blowups of $\\mathbb{P}^3_{\\mathbb{C}}$ at $r$ very general points have polyhedral nef cone iff $r\\le8$."
+  },
+  {
+   "id": "arxiv:2612.07402",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.07402",
+   "title": "Chow Quotient in Toric Topology",
+   "authors": [
+    "Matvey A. Sergeev",
+    "Semyon O. Malygin"
+   ],
+   "line": "The orbit model generalizes the role of $\\overline{\\mathcal M}_{0,n}$ for $\\operatorname{Gr}(2,n)$."
+  },
+  {
+   "id": "hexagon:2612.00586",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.00586v1",
+   "title": "Alien Hodge Motives V: The Lefschetz Tide",
+   "authors": [
+    "Vincent Liu"
+   ],
+   "line": "The proposed obstruction compares algebraic correspondences with Lefschetz operators, including for universal curves."
+  }
+ ],
+ "revisions": [],
+ "triage": [
+  {
+   "id": "arxiv:2612.06355",
+   "tier": "adjacent",
+   "why": "Popular account of Pardon’s work on Gromov–Witten foundations"
+  },
+  {
+   "id": "arxiv:2612.06475",
+   "tier": "out",
+   "why": "Coefficient signs of real curves without enumerative invariants"
+  },
+  {
+   "id": "arxiv:2612.06531",
+   "tier": "out",
+   "why": "Analytic density of entire curves"
+  },
+  {
+   "id": "arxiv:2612.06540",
+   "tier": "out",
+   "why": "Real approximation of continuous maps"
+  },
+  {
+   "id": "arxiv:2612.06574",
+   "tier": "out",
+   "why": "Sums of squares on Segre varieties"
+  },
+  {
+   "id": "arxiv:2612.06579",
+   "tier": "out",
+   "why": "Arithmetic reconstruction of finite schemes from representation counts"
+  },
+  {
+   "id": "arxiv:2612.06596",
+   "tier": "out",
+   "why": "Classification of noncommutative graded algebras"
+  },
+  {
+   "id": "arxiv:2612.06615",
+   "tier": "adjacent",
+   "why": "Bridgeland limit filtrations on abelian surfaces"
+  },
+  {
+   "id": "arxiv:2612.06709",
+   "tier": "out",
+   "why": "Anabelian reconstruction of hyperbolic curves"
+  },
+  {
+   "id": "arxiv:2612.06713",
+   "tier": "out",
+   "why": "Rationality of individual Verra fourfolds"
+  },
+  {
+   "id": "arxiv:2612.06795",
+   "tier": "out",
+   "why": "Tropical Nevanlinna theory without enumerative invariants"
+  },
+  {
+   "id": "arxiv:2612.06868",
+   "tier": "out",
+   "why": "Classification fans for max-affine functions"
+  },
+  {
+   "id": "arxiv:2612.06938",
+   "tier": "adjacent",
+   "why": "Stability conditions on singular surface stacks"
+  },
+  {
+   "id": "arxiv:2612.06985",
+   "tier": "out",
+   "why": "Defining sets in Sudoku"
+  },
+  {
+   "id": "arxiv:2612.07050",
+   "tier": "out",
+   "why": "Degenerations of unital algebras"
+  },
+  {
+   "id": "arxiv:2612.07255",
+   "tier": "out",
+   "why": "Numerical polynomial optimization"
+  },
+  {
+   "id": "arxiv:2612.07360",
+   "tier": "adjacent",
+   "why": "Bridgeland stability under ample twists on curves"
+  },
+  {
+   "id": "arxiv:2612.07402",
+   "tier": "adjacent",
+   "why": "Chow quotients generalize the pointed rational curve example"
+  },
+  {
+   "id": "arxiv:2612.07478",
+   "tier": "core",
+   "why": "Special loci and Hecke intersections in Torelli space"
+  },
+  {
+   "id": "arxiv:2612.07513",
+   "tier": "out",
+   "why": "Section ring reconstruction without curve counts"
+  },
+  {
+   "id": "arxiv:2612.07548",
+   "tier": "out",
+   "why": "Lie subalgebras and wonderful compactifications"
+  },
+  {
+   "id": "arxiv:2612.07607",
+   "tier": "adjacent",
+   "why": "Categorical mirror gluing compares known Fano periods"
+  },
+  {
+   "id": "arxiv:2612.07738",
+   "tier": "adjacent",
+   "why": "Nef and cycle cones on blowups"
+  },
+  {
+   "id": "arxiv:2612.07842",
+   "tier": "adjacent",
+   "why": "Intersection theory in matroid Chow rings"
+  },
+  {
+   "id": "arxiv:2612.07904",
+   "tier": "out",
+   "why": "Plane curve singularities and syzygies"
+  },
+  {
+   "id": "arxiv:2612.07241",
+   "tier": "adjacent",
+   "why": "Liouville conformal blocks without intersection classes"
+  },
+  {
+   "id": "arxiv:2612.07886",
+   "tier": "out",
+   "why": "Machine learning for brane tilings without enumerative invariants"
+  },
+  {
+   "id": "arxiv:2612.07961",
+   "tier": "adjacent",
+   "why": "Matrix model correlators and Virasoro constraints"
+  },
+  {
+   "id": "hexagon:2612.00546",
+   "tier": "out",
+   "why": "Exceptional collections and Fano classification"
+  },
+  {
+   "id": "hexagon:2612.00590",
+   "tier": "out",
+   "why": "Maximum likelihood degree in algebraic statistics"
+  },
+  {
+   "id": "hexagon:2612.00586",
+   "tier": "adjacent",
+   "why": "Algebraic correspondences and motivic obstructions"
+  },
+  {
+   "id": "hexagon:2612.00570",
+   "tier": "out",
+   "why": "Rational points on modular curves"
+  },
+  {
+   "id": "hexagon:2612.00569",
+   "tier": "core",
+   "why": "Supersingular locus dimensions and components in Siegel moduli"
+  },
+  {
+   "id": "hexagon:2612.00550",
+   "tier": "out",
+   "why": "Immanant fibres and arithmetic K3 geometry"
+  },
+  {
+   "id": "hexagon:2612.00542",
+   "tier": "out",
+   "why": "Arithmetic of Frobenius lifts"
+  },
+  {
+   "id": "hexagon:2612.00539",
+   "tier": "adjacent",
+   "why": "Arithmetic of stable-map evaluation fibres"
+  },
+  {
+   "id": "hexagon:2612.00501",
+   "tier": "out",
+   "why": "Arithmeticity and rigidity of ball quotients"
+  },
+  {
+   "id": "hexagon:2612.00498",
+   "tier": "adjacent",
+   "why": "Zeta functions from semistable bundle masses"
+  },
+  {
+   "id": "hexagon:2612.00492",
+   "tier": "core",
+   "why": "Birational geometry of smooth genus-nine curve moduli"
+  },
+  {
+   "id": "hexagon:2612.00486",
+   "tier": "adjacent",
+   "why": "Higher-rank bundle zeta functions over finite fields"
+  },
+  {
+   "id": "hexagon:2612.00479",
+   "tier": "out",
+   "why": "Representation multiplicities in geometric complexity theory"
+  },
+  {
+   "id": "hexagon:2612.00470",
+   "tier": "out",
+   "why": "Formal group heights of individual hypersurfaces"
+  },
+  {
+   "id": "hexagon:2612.00463",
+   "tier": "out",
+   "why": "Fewnomial root bounds"
+  },
+  {
+   "id": "hexagon:2612.00468",
+   "tier": "core",
+   "why": "Minimal curve classes on special abelian fourfold loci"
+  },
+  {
+   "id": "hexagon:2612.00466",
+   "tier": "out",
+   "why": "Moment varieties in algebraic statistics"
+  },
+  {
+   "id": "hexagon:2612.00456",
+   "tier": "core",
+   "why": "Petri maps and canonical syzygies via nodal degenerations"
+  },
+  {
+   "id": "hexagon:2612.00437",
+   "tier": "out",
+   "why": "Dimensions of Gaussian mixture models"
+  },
+  {
+   "id": "hexagon:2612.00438",
+   "tier": "core",
+   "why": "Enumerative interpolation for projective Veronese varieties"
+  },
+  {
+   "id": "hexagon:2612.00436",
+   "tier": "out",
+   "why": "Phylogenetic toric ideals"
+  },
+  {
+   "id": "hexagon:2612.00439",
+   "tier": "adjacent",
+   "why": "Genus-two semistable bundle zeta functions"
+  },
+  {
+   "id": "hexagon:2612.00425",
+   "tier": "out",
+   "why": "Positive real roots of sparse systems"
+  },
+  {
+   "id": "hexagon:2612.00423",
+   "tier": "out",
+   "why": "Singularities of immanant jet fibres"
+  },
+  {
+   "id": "hexagon:2612.00412",
+   "tier": "core",
+   "why": "Boundary intersections on pointed stable curve moduli"
+  },
+  {
+   "id": "hexagon:2612.00409",
+   "tier": "out",
+   "why": "Definable stratifications in o-minimal geometry"
+  },
+  {
+   "id": "hexagon:2612.00393",
+   "tier": "out",
+   "why": "Topological degree of sparse polynomial maps"
+  },
+  {
+   "id": "hexagon:2612.00380",
+   "tier": "core",
+   "why": "Prym ordinarity on genus-two rank strata"
+  },
+  {
+   "id": "hexagon:2612.00381",
+   "tier": "out",
+   "why": "Arithmetic reconstruction from étale topoi"
+  },
+  {
+   "id": "github:openai/math/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+   "tier": "out",
+   "why": "Smooth four-manifold topology via Khovanov theory"
+  },
+  {
+   "id": "github:openai/math/Gluing-sweep-operators-and-skein-width-in-dimension-four-December-4-2026",
+   "tier": "out",
+   "why": "Gluing for four-manifold skein modules"
+  },
+  {
+   "id": "github:openai/math/A-smoothly-knotted-two-sphere-with-infinite-cyclic-knot-group-December-4-2026",
+   "tier": "out",
+   "why": "Smooth knotting in four dimensions"
+  },
+  {
+   "id": "github:openai/math/Polynomial-monopole-degrees-and-infinitely-many-exotic-four-spheres-December-4-2026",
+   "tier": "out",
+   "why": "Gauge theory of exotic smooth four-spheres"
+  },
+  {
+   "id": "github:openai/math/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026",
+   "tier": "out",
+   "why": "Scalar curvature of exotic spheres"
+  },
+  {
+   "id": "github:openai/math/The-connected-sum-monoid-of-smooth-homotopy-four-spheres-December-4-2026",
+   "tier": "out",
+   "why": "Connected sums of smooth homotopy spheres"
+  }
+ ],
+ "new_stories": {
+  "rationality-low-genus-curves": {
+   "title": "Rationality of moduli of low-genus curves",
+   "summary": "Which coarse moduli spaces of smooth curves admit rational parametrizations via explicit quotients of canonical models?"
+  },
+  "nodal-petri-green": {
+   "title": "Nodal degenerations for Petri maps and syzygies",
+   "summary": "Which singular canonical curves detect Petri injectivity and Green vanishing under smoothing, and in which characteristics?"
+  },
+  "stable-graph-intersections": {
+   "title": "Intersections of stable-graph strata",
+   "summary": "When are intersections of closed strata in the moduli of stable curves irreducible, and how do graph contractions index their components?"
+  },
+  "torelli-hecke-intersections": {
+   "title": "Hecke intersections of the Torelli locus",
+   "summary": "Which Mumford–Tate groups occur on analytically dense sets of Jacobians, and how often do extra Hodge tensors appear in Hecke intersections?"
+  },
+  "minimal-classes-ppav": {
+   "title": "Minimal curve classes on special abelian varieties",
+   "summary": "On which loci of principally polarized abelian varieties is the minimal curve class integrally algebraic, and what multiples occur elsewhere?"
+  },
+  "prym-ordinarity-cyclic-covers": {
+   "title": "Ordinarity of Pryms of cyclic covers",
+   "summary": "How do the characteristic, the base curve’s $p$-rank and the cover degree govern torsion on Raynaud’s theta divisor and the $p$-rank of the Prym?"
+  },
+  "iwahori-supersingular-locus": {
+   "title": "Supersingular components at Iwahori level",
+   "summary": "How do the dimension and components of the supersingular locus in Siegel moduli vary with level and with the underlying abelian variety?"
+  },
+  "veronese-interpolation": {
+   "title": "Interpolation and counts for Veronese varieties",
+   "summary": "How many projective translates of a Veronese variety contain the expected number of general points, and how does the answer depend on characteristic?"
+  }
+ },
+ "meta": {
+  "model": "GPT-6.3 Astra",
+  "engine": "codex",
+  "seconds": 493,
+  "exit": 0,
+  "warnings": [],
+  "candidates": 63,
+  "collector_errors": [],
+  "job": ".work/jobs/codex-2026-12-07-20261216-181722"
+ }
+}

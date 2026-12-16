@@ -1,0 +1,659 @@
+{
+ "date": "2026-12-11",
+ "lede": "For $g\\ge6$, Chen finds Teichmüller curves with distinct area Siegel–Veech constants in every nonhyperelliptic component of every stratum of holomorphic Abelian differentials.",
+ "groups": [
+  {
+   "title": "Strata of Abelian differentials",
+   "items": [
+    {
+     "id": "arxiv:2612.17279",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.17279",
+     "title": "Nonvarying and varying strata of Abelian differentials",
+     "authors": [
+      "Dawei Chen"
+     ],
+     "date": "2026-12-11",
+     "categories": [
+      "math.AG",
+      "math.GT"
+     ],
+     "comments": "21 pages of main text, with appendices and ancillary files",
+     "journal_ref": "",
+     "story": "abelian-strata-picard",
+     "takeaway": "For $g\\ge6$, Chen uses torus covers and quadratic differentials to distinguish area Siegel–Veech constants of Teichmüller curves in every nonhyperelliptic Abelian stratum component.",
+     "result": "For $g\\ge2$ with labeled zeros, constancy across Teichmüller curves in a component is equivalent to $c_1(\\mathcal O(-1))=0$ in $\\operatorname{Pic}_{\\mathbb Q}$ of its projectivization. For $g\\ge5$, the hyperelliptic divisor in $\\mathbb P\\mathcal H_g(2g-4,1,1)$ is non-tautological in both $\\operatorname{Pic}_{\\mathbb Q}$ and $H^2(-,\\mathbb Q)$. Weierstrass semigroup divisors give bases of both groups on $\\mathbb P\\mathcal H(10)^{\\mathrm{even}}$, $\\mathbb P\\mathcal H(12)^{\\mathrm{odd}}$ and $\\mathbb P\\mathcal H(12)^{\\mathrm{even}}$, of ranks $2,3,2$ respectively.",
+     "method": "Chen compares minimal-degree Hurwitz averages with stratum averages. A full monodromy cycle reduces the character sum to hooks. For disconnected strata, spin refinements and canonical double covers distinguish components. Restricting to a boundary stratum with a fixed hyperelliptic tail reduces divisor independence to genus five.",
+     "context": "These examples contradict [Chen’s rank-one prediction for varying strata](https://arxiv.org/pdf/2209.05539) in Remark 3.2. The [Gorenstein singularity constructed by Chen and Yu](https://arxiv.org/abs/2507.09078) is unique up to isomorphism exactly on nonvarying components.",
+     "kind": "theorem",
+     "authorship": "ai-assisted",
+     "evidence": "ChatGPT carried out extensive computations and assisted in developing and checking the arguments.",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "counterexample",
+       "target": "https://arxiv.org/abs/2209.05539",
+       "note": "Varying strata can have rational Picard rank greater than one."
+      },
+      {
+       "type": "extends",
+       "target": "https://arxiv.org/abs/2507.09078",
+       "note": "Every varying component yields at least two nonisomorphic singularities."
+      },
+      {
+       "type": "extends",
+       "target": "https://arxiv.org/abs/2603.23850",
+       "note": "$\\eta$ is nonzero on every nonhyperelliptic component from genus six."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Surface sheaves and Hilbert schemes",
+   "items": [
+    {
+     "id": "arxiv:2612.15810",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.15810",
+     "title": "A $(-2)$-shifted symplectic structure for the $PU(r)$ monopole equations",
+     "authors": [
+      "Martijn Kool",
+      "Jan Manschot",
+      "Richard P. Thomas"
+     ],
+     "date": "2026-12-11",
+     "categories": [
+      "math.AG",
+      "math.DG"
+     ],
+     "comments": "50 pages",
+     "journal_ref": "",
+     "story": "rank-two-instanton-integrals",
+     "takeaway": "On smooth polarized complex projective surfaces with $p_g>0$, monopole localization reduces rank-two odd-degree instanton integrals to Seiberg–Witten invariants and Hilbert scheme integrals.",
+     "result": "Fix $\\det E=L$ with $L\\cdot h$ odd. Kool, Manschot and Thomas treat polynomials of top virtual degree in virtual tangent Chern classes and slant products of the universal Chern character with algebraic classes. For $\\chi(E)>0$, their untwisted formula drops both $p_E>p_{K_S}$ and the stability inequalities on summands. It allows $b_1(S)>0$, including for the instanton contribution to Vafa–Witten invariants.",
+     "method": "The authors scale the two fields with opposite weights on the $(-2)$-shifted symplectic moduli stack. A sufficiently positive twist raises its virtual dimension above the insertion degree without changing the instanton integral. Localization then equates the instanton contribution with minus the sum over both monopole branches, which cancels the stability restrictions.",
+     "context": "The authors identify the unrestricted sum with the strong form of Mochizuki’s formula proposed by [Göttsche, Nakajima and Yoshioka](https://arxiv.org/abs/1001.5024). For K3 surfaces, they compare their rank-two Segre reduction in positive virtual dimension with [Oberdieck’s monodromy argument](https://arxiv.org/abs/2201.03833).",
+     "kind": "theorem",
+     "authorship": "ai-assisted",
+     "evidence": "ChatGPT-6 Astra Pro was used to discuss ideas, answer questions and proof read the paper.",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "answers",
+       "target": "https://arxiv.org/abs/1001.5024",
+       "note": "The untwisted rank-two formula drops stability inequalities for $p_g>0$, odd degree and $\\chi(E)>0$."
+      },
+      {
+       "type": "overlaps",
+       "target": "https://arxiv.org/abs/2201.03833",
+       "note": "Both reduce rank-two K3 Segre integrals to rank one in the common range."
+      },
+      {
+       "type": "answers",
+       "target": "https://arxiv.org/abs/2007.11631",
+       "note": "Partial result on Conjecture 2.8 for rank two and positive virtual dimension."
+      }
+     ]
+    },
+    {
+     "id": "arxiv:2612.16413",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.16413",
+     "title": "Hilbert schemes, Chern characters of tangent bundles, and quasimodular forms",
+     "authors": [
+      "Zhi-Lan Wang",
+      "Jian Zhou"
+     ],
+     "date": "2026-12-11",
+     "categories": [
+      "math.AG"
+     ],
+     "comments": "66 pages",
+     "journal_ref": "",
+     "story": "hilbert-scheme-quasimodularity",
+     "takeaway": "For smooth complex projective surfaces with $K_S\\equiv0$, Wang and Zhou prove Qin’s quasimodularity conjecture with additional tangent Chern characters via localization.",
+     "result": "After inserting $c(TS^{[n]})$, normalized series mixing Chern characters of $L_i^{[n]}$ for line bundles $L_i$ with those of $TS^{[n]}$ have quasimodular weight at most $\\sum_j(k_j+2)$ for insertion indices $k_j$ when $K_S\\equiv0$. On any smooth complex projective surface, connected series are quasimodular with exactly one or two odd-index tangent insertions and vanish with three or more.",
+     "method": "Universal formulas reduce the numerically trivial case to opposite torus weights on $\\mathbb C^2$, where shifted symmetric functions control the partition sums. For general surfaces, the logarithm has degree at most two in the variables for odd tangent characters.",
+     "context": "[Alekseev, Chakravarty, Choi and Xu](https://arxiv.org/abs/2609.33884) prove Qin’s conjecture using Nakajima operators and report help from GPT-5.6 Sol. [Hong-Minh and Mozgovoy](https://arxiv.org/abs/2610.02049) use Heisenberg $q$-traces. Wang and Zhou explain how the latter theorem also yields the mixed result for $K_S\\equiv0$.",
+     "kind": "theorem",
+     "authorship": "undisclosed",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "extends",
+       "target": "https://arxiv.org/abs/2609.33884",
+       "note": "The normalized series also allow tangent Chern characters."
+      },
+      {
+       "type": "parallel",
+       "target": "https://arxiv.org/abs/2610.02049",
+       "note": "Wang and Zhou give an alternative deduction from the Heisenberg trace theorem."
+      }
+     ]
+    }
+   ],
+   "connection": "Instanton localization produces tautological integrals on products of two Hilbert schemes. Wang and Zhou study generating series on single Hilbert schemes."
+  },
+  {
+   "title": "Quot schemes on curves",
+   "items": [
+    {
+     "id": "arxiv:2612.17045",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.17045",
+     "title": "On the cohomology of the Quot schemes of zero-dimensional quotients on curves",
+     "authors": [
+      "Woonam Lim",
+      "Dragos Oprea"
+     ],
+     "date": "2026-12-11",
+     "categories": [
+      "math.AG"
+     ],
+     "comments": "29 pages. Comments are welcome",
+     "journal_ref": "",
+     "story": "curve-quot-cohomology",
+     "takeaway": "For length-$d$ quotients of vector bundles on smooth complex projective curves, Lim and Oprea prove $P_{2i}=P_{2i+1}=C_i$ for the support map.",
+     "result": "In rational cohomology, $C$ assigns Atiyah–Bott generators $a_k,b_k^m,f_k$ weight $k-1$. Thus the perverse filtration $P$ is multiplicative. Monomials of length at most $d$, omitting the scalar $f_1$ and using each odd generator at most once, form an additive basis. The $a$-subring is $\\mathbb Q[a_1,\\ldots,a_r]/(a_1,\\ldots,a_r)^{d+1}$ for a rank-$r$ bundle.",
+     "method": "Lefschetz decomposition for an ample class on the symmetric product gives one filtration inclusion. Symmetry of the graded dimensions forces equality. Hecke modifications isolate relations among the $a$ and $b$ classes.",
+     "context": "Lim and Oprea use [Jindal and Lim’s shuffle algebra](https://arxiv.org/abs/2609.08323) to prove independence and identify its filtration with $C$. The resulting monomial basis differs from [Marian and Neguţ’s Yangian basis](https://arxiv.org/abs/2307.13671).",
+     "kind": "theorem",
+     "authorship": "ai-assisted",
+     "evidence": "ChatGPT also suggested using the primitive decomposition in the proof of Theorem 8",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "uses",
+       "target": "https://arxiv.org/abs/2609.08323",
+       "note": "The shuffle description gives independence of Atiyah–Bott monomials."
+      },
+      {
+       "type": "parallel",
+       "target": "https://arxiv.org/abs/2307.13671",
+       "note": "Different additive bases for the same Quot cohomology."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Quantum cohomology and Floer theory",
+   "items": [
+    {
+     "id": "arxiv:2612.16486",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.16486",
+     "title": "Rationality and Galois symmetries in Open-closed Gromov-Witten-Floer theories",
+     "authors": [
+      "Kenji Fukaya"
+     ],
+     "date": "2026-12-11",
+     "categories": [
+      "math.SG",
+      "math.AG",
+      "math.DG"
+     ],
+     "comments": "233 pages",
+     "journal_ref": "",
+     "story": "rational-open-closed-maps",
+     "takeaway": "For compact symplectic manifolds, Fukaya constructs equivariant open–closed and closed–open maps for finite Galois-stable collections of objects over finite Galois extensions $F/\\mathbb Q$.",
+     "result": "The compact relatively spin immersed Lagrangians in $X$ have only transverse double points in their union and weak bounding cochains defined over $F$. If open–closed hits the unit over the Novikov field $\\Lambda^F$, both maps are isomorphisms, also on Galois invariants over $\\Lambda^{\\mathbb Q}$. Assuming a Galois-equivariant mirror equivalence over $\\Lambda^F$ with smooth projective $Y/\\Lambda^{\\mathbb Q}$, this identifies $H_*(X;\\Lambda^{\\mathbb Q})$ with $\\bigoplus_{p,q}H^q(Y,\\Omega^p_Y)$.",
+     "method": "Smooth simplicial cycles replace differential forms. Random perturbations give rational weights from probabilities of time orderings. Fukaya descends the obstruction calculation for strict units from real coefficients while preserving cyclic symmetry.",
+     "context": "This extends the real and complex constructions of [Abouzaid, Fukaya, Oh, Ohta and Ono](https://arxiv.org/abs/2606.12257). Fukaya says he presented the main theorems before using Claude and credits it with proofs including the quasi-state result in Theorem 7.15.",
+     "kind": "theorem",
+     "authorship": "ai-generated",
+     "evidence": "Almost all of the English text and the T e X file of this paper were written by the AI.",
+     "conditional_on": [
+      "Galois-equivariant homological mirror symmetry over $\\Lambda^F$ for the mirror comparison only"
+     ],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "extends",
+       "target": "https://arxiv.org/abs/2606.12257",
+       "note": "Rational Novikov coefficients and Galois descent for open–closed and closed–open maps."
+      }
+     ]
+    },
+    {
+     "id": "arxiv:2612.17214",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.17214",
+     "title": "q-Mullineux involution from quantum monodromy",
+     "authors": [
+      "Galyna Dobrovolska",
+      "Eugene Gorsky",
+      "Andrey Smirnov"
+     ],
+     "date": "2026-12-11",
+     "categories": [
+      "math.RT",
+      "math-ph",
+      "math.AG",
+      "math.CO",
+      "math.QA"
+     ],
+     "comments": "19 pages, 1 figure",
+     "journal_ref": "",
+     "story": "hilbert-plane-quantum-monodromy",
+     "takeaway": "At roots of unity of order $2\\le n\\le m$, half-monodromy of the quantum connection on $\\operatorname{Hilb}^m(\\mathbb C^2)$ acts by a $q$-weighted extended Mullineux involution.",
+     "result": "Write $\\lambda=\\mu\\sqcup\\nu^{\\sqcup n}$ with $\\mu$ $n$-regular and each part of $\\nu$ repeated $n$ times. In the authors’ Fock basis the constructed square root of monodromy sends $(\\mu,\\nu)$ to $(m_n(\\mu),\\nu^\\top)$ with coefficient $(-1)^{(n-1)|\\nu|}q^{-n|\\nu|}$, where $m_n$ is the Mullineux involution. Full monodromy is diagonal with eigenvalue $q^{-2n|\\nu|}$.",
+     "method": "Dobrovolska, Gorsky and Smirnov recover the Leclerc–Thibon bar matrix as the lower triangular factor in the Gauss decomposition of monodromy. Schur polynomials in Heisenberg creation operators extend the canonical basis on $n$-regular partitions.",
+     "context": "[Smirnov](https://arxiv.org/abs/2102.10726) identifies quantum monodromy with wall operators up to conjugation. The partition permutation agrees with the level-one case of [Gerber, Jacon and Norton’s crystal construction](https://arxiv.org/abs/1808.06087).",
+     "kind": "theorem",
+     "authorship": "ai-assisted",
+     "evidence": "The authors used AI models to assist with language editing, exploratory computations, and discussions of mathematical arguments.",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "uses",
+       "target": "https://arxiv.org/abs/2102.10726",
+       "note": "The limiting wall operator represents local quantum monodromy."
+      },
+      {
+       "type": "overlaps",
+       "target": "https://arxiv.org/abs/1808.06087",
+       "note": "The underlying permutation agrees at level one."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Linear series on singular curves",
+   "items": [
+    {
+     "id": "arxiv:2612.17202",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.17202",
+     "title": "On the gonality of unicuspidal monomial curves",
+     "authors": [
+      "Lia Feital",
+      "Naamã Galdino",
+      "Átila Souza"
+     ],
+     "date": "2026-12-11",
+     "categories": [
+      "math.AG",
+      "math.AC"
+     ],
+     "comments": "",
+     "journal_ref": "",
+     "takeaway": "Over algebraically closed fields, counting semigroup gaps bounds torsion-free gonality of unicuspidal rational monomial curves by $n+1$ for $n\\ge2$ gap blocks.",
+     "result": "Equality holds if every block has length at least $n$. More generally, equality is equivalent to multiplicity at least $n+1$ and $\\#((S+r)\\setminus S)\\ge n+1-r$ for $2\\le r\\le n$, where $S$ is the value semigroup. Feital, Galdino and Souza also classify the tetragonal cases.",
+     "method": "Minimize the degree $r+\\#((S+r)\\setminus S)$ of the rank-one torsion-free pencil generated by $1,t^r$ over positive integers $r$. For $r=1$, the missing translates count gap blocks.",
+     "context": "The four tetragonal cases correspond to $r=1,2,3,4$, extending the [trigonal classification by Feital, Galdino, Martins and Souza](https://arxiv.org/abs/2507.13506).",
+     "kind": "theorem",
+     "authorship": "ai-assisted",
+     "evidence": "the authors used the AI assistant Claude to help develop and verify proofs of the results",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "extends",
+       "target": "https://arxiv.org/abs/2507.13506",
+       "note": "The semigroup classification of monomial pencils now includes gonality four."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adjacent": [
+  {
+   "id": "arxiv:2612.17021",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.17021",
+   "title": "Eisenstein sheaves, Hall categories, and Canonical bases",
+   "authors": [
+    "Jiangfan Yuan"
+   ],
+   "line": "Yuan’s characteristic-cycle isomorphism for the global nilpotent cone assumes Conjecture 4.20 on constant terms."
+  },
+  {
+   "id": "arxiv:2612.16061",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.16061",
+   "title": "Computing a Chow Ring that is not generated by Chern Classes",
+   "authors": [
+    "Alexander Ziegler"
+   ],
+   "line": "Ziegler lifts classes from algebraic $K_0$ for the mod-$2$ calculation on $\\mathrm{SmallGroup}(32,44)$."
+  },
+  {
+   "id": "hexagon:2612.01121",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.01121v2",
+   "title": "The Half-Conic Theorem: integral bases of the Néron–Severi lattices of the Fermat surfaces of degrees 6 and 10",
+   "authors": [
+    "Rafael Amichis Luengo"
+   ],
+   "line": "On the Fermat sextic, $18$ elliptic quartics close an index-$3^{18}$ gap."
+  }
+ ],
+ "revisions": [],
+ "triage": [
+  {
+   "id": "arxiv:2612.15698",
+   "tier": "out",
+   "why": "Galois criteria for geometric sections over number fields"
+  },
+  {
+   "id": "arxiv:2612.15717",
+   "tier": "out",
+   "why": "Motivic homotopy equivalence without enumerative applications"
+  },
+  {
+   "id": "arxiv:2612.15810",
+   "tier": "core",
+   "why": "Virtual localization and instanton invariants on surfaces"
+  },
+  {
+   "id": "arxiv:2612.15917",
+   "tier": "out",
+   "why": "Purity of fundamental group schemes"
+  },
+  {
+   "id": "arxiv:2612.15951",
+   "tier": "out",
+   "why": "Lie algebra convolution of connections on arrangement complements"
+  },
+  {
+   "id": "arxiv:2612.16025",
+   "tier": "out",
+   "why": "Smoothing components and canonical algebras of surface singularities"
+  },
+  {
+   "id": "arxiv:2612.16028",
+   "tier": "out",
+   "why": "Equivariant smoothings of quotient cusps"
+  },
+  {
+   "id": "arxiv:2612.16061",
+   "tier": "adjacent",
+   "why": "Chow rings of finite group classifying spaces"
+  },
+  {
+   "id": "arxiv:2612.16072",
+   "tier": "out",
+   "why": "Fundamental group schemes in positive characteristic"
+  },
+  {
+   "id": "arxiv:2612.16086",
+   "tier": "out",
+   "why": "K-stability classification of individual del Pezzo hypersurfaces"
+  },
+  {
+   "id": "arxiv:2612.16372",
+   "tier": "out",
+   "why": "Classification of torus actions on Fano fourfolds"
+  },
+  {
+   "id": "arxiv:2612.16408",
+   "tier": "out",
+   "why": "Group identities in Burnside varieties"
+  },
+  {
+   "id": "arxiv:2612.16413",
+   "tier": "core",
+   "why": "Quasimodularity of Hilbert scheme intersection series"
+  },
+  {
+   "id": "arxiv:2612.16486",
+   "tier": "core",
+   "why": "Open–closed maps and rational quantum cohomology"
+  },
+  {
+   "id": "arxiv:2612.16495",
+   "tier": "out",
+   "why": "Determinantal complexity bounds for polynomials"
+  },
+  {
+   "id": "arxiv:2612.16531",
+   "tier": "out",
+   "why": "Numerical ranges of matrices via plane curves"
+  },
+  {
+   "id": "arxiv:2612.16658",
+   "tier": "out",
+   "why": "Affine fibrations and descent over Dedekind domains"
+  },
+  {
+   "id": "arxiv:2612.16712",
+   "tier": "out",
+   "why": "Arithmetic dynamics of periodic multipliers"
+  },
+  {
+   "id": "arxiv:2612.16788",
+   "tier": "out",
+   "why": "Twisted intersection cohomology of arrangements without moduli applications"
+  },
+  {
+   "id": "arxiv:2612.16798",
+   "tier": "out",
+   "why": "Analytic estimates for Kloosterman sums"
+  },
+  {
+   "id": "arxiv:2612.16949",
+   "tier": "out",
+   "why": "Schubert tangent representations without enumerative applications"
+  },
+  {
+   "id": "arxiv:2612.17021",
+   "tier": "adjacent",
+   "why": "Hall categories and nilpotent Higgs stacks on curves"
+  },
+  {
+   "id": "arxiv:2612.17045",
+   "tier": "core",
+   "why": "Tautological bases and perverse filtration on Quot schemes"
+  },
+  {
+   "id": "arxiv:2612.17090",
+   "tier": "out",
+   "why": "Cluster transformations for discrete Painlevé symmetries"
+  },
+  {
+   "id": "arxiv:2612.17202",
+   "tier": "core",
+   "why": "Brill–Noether theory of torsion-free pencils on singular curves"
+  },
+  {
+   "id": "arxiv:2612.17214",
+   "tier": "core",
+   "why": "Quantum connection on plane Hilbert schemes"
+  },
+  {
+   "id": "arxiv:2612.17279",
+   "tier": "core",
+   "why": "Siegel–Veech variation and Picard groups of differential strata"
+  },
+  {
+   "id": "arxiv:2612.17148",
+   "tier": "out",
+   "why": "Asymptotic gravitational symmetries without enumerative BPS invariants"
+  },
+  {
+   "id": "hexagon:2612.01126",
+   "tier": "out",
+   "why": "Arithmetic bounds for Tamagawa products"
+  },
+  {
+   "id": "hexagon:2612.01121",
+   "tier": "adjacent",
+   "why": "Integral divisor lattices from explicit surface intersection pairings"
+  },
+  {
+   "id": "hexagon:2612.01117",
+   "tier": "out",
+   "why": "Language model audit in Milnor K-theory"
+  },
+  {
+   "id": "hexagon:2612.01101",
+   "tier": "out",
+   "why": "Minimum matrix ranks and topological K-theory"
+  },
+  {
+   "id": "hexagon:2612.01103",
+   "tier": "out",
+   "why": "Arithmetic of homogeneous spaces and weak approximation"
+  },
+  {
+   "id": "hexagon:2612.01114",
+   "tier": "out",
+   "why": "Arithmetic ranks and regulators over number fields"
+  },
+  {
+   "id": "hexagon:2612.01120",
+   "tier": "out",
+   "why": "Arithmetic Shafarevich counts over number fields"
+  },
+  {
+   "id": "hexagon:2612.01107",
+   "tier": "out",
+   "why": "Topos theory and descent questions"
+  },
+  {
+   "id": "hexagon:2612.01102",
+   "tier": "out",
+   "why": "Automorphisms of a single supersingular K3 surface"
+  },
+  {
+   "id": "hexagon:2612.01144",
+   "tier": "out",
+   "why": "Arithmetic heights of Campana and integral points"
+  },
+  {
+   "id": "hexagon:2612.01137",
+   "tier": "out",
+   "why": "Likelihood degrees in algebraic statistics"
+  },
+  {
+   "id": "hexagon:2612.01095",
+   "tier": "out",
+   "why": "Arithmetic gcd estimates for elliptic divisibility sequences"
+  },
+  {
+   "id": "hexagon:2612.01096",
+   "tier": "out",
+   "why": "Arithmetic uniformity of elliptic Galois representations"
+  },
+  {
+   "id": "hexagon:2612.01092",
+   "tier": "out",
+   "why": "Arithmetic height and isogeny bounds"
+  },
+  {
+   "id": "hexagon:2612.01091",
+   "tier": "out",
+   "why": "Prime correlations over polynomial rings"
+  },
+  {
+   "id": "hexagon:2612.01088",
+   "tier": "out",
+   "why": "Logarithmic birational geometry of homology planes"
+  },
+  {
+   "id": "hexagon:2612.01067",
+   "tier": "out",
+   "why": "Differential geometry of sine–Gordon immersions"
+  },
+  {
+   "id": "hexagon:2612.01068",
+   "tier": "out",
+   "why": "Optimization on the positive Grassmannian"
+  },
+  {
+   "id": "hexagon:2612.01065",
+   "tier": "out",
+   "why": "Low-degree complete intersection criterion"
+  },
+  {
+   "id": "hexagon:2612.01063",
+   "tier": "out",
+   "why": "Stable homotopy of Gamma-sets"
+  },
+  {
+   "id": "hexagon:2612.01014",
+   "tier": "out",
+   "why": "Period groups of individual CM varieties"
+  },
+  {
+   "id": "hexagon:2612.01005",
+   "tier": "out",
+   "why": "Obstructions to polynomial Keller maps"
+  },
+  {
+   "id": "hexagon:2612.00997",
+   "tier": "out",
+   "why": "Radical witnesses and character sums over finite fields"
+  },
+  {
+   "id": "hexagon:2612.00984",
+   "tier": "out",
+   "why": "Tensor border rank lower bounds"
+  },
+  {
+   "id": "hexagon:2612.00977",
+   "tier": "out",
+   "why": "Frobenius lifts and arithmetic cohomology"
+  },
+  {
+   "id": "hexagon:2612.00979",
+   "tier": "out",
+   "why": "Finite presentation over inverse limits"
+  },
+  {
+   "id": "hexagon:2612.00975",
+   "tier": "out",
+   "why": "Wild inertia of surface singularities"
+  },
+  {
+   "id": "github:mathcommunity/oai-math-revised/pull/100",
+   "tier": "out",
+   "why": "Bibliographic changes in tensor complexity"
+  }
+ ],
+ "new_stories": {
+  "abelian-strata-picard": {
+   "title": "Picard groups of Abelian differential strata",
+   "summary": "When does the tautological line generate the rational Picard group of an open projectivized stratum? Which special loci account for additional divisor classes?"
+  },
+  "rank-two-instanton-integrals": {
+   "title": "Rank-two instanton integrals on surfaces",
+   "summary": "How do monopole contributions express virtual Segre numbers and instanton contributions to Vafa–Witten invariants in terms of Seiberg–Witten classes and Hilbert schemes?"
+  },
+  "hilbert-scheme-quasimodularity": {
+   "title": "Quasimodularity of Hilbert scheme integrals",
+   "summary": "Which tangent and tautological insertions give quasimodular series on Hilbert schemes of surface points? When do the series lie in Okounkov’s algebra of multiple $q$-zeta values?"
+  },
+  "curve-quot-cohomology": {
+   "title": "Tautological cohomology of Quot schemes on curves",
+   "summary": "Which relations present the cohomology of zero-dimensional Quot schemes in Atiyah–Bott generators, and how do these generators detect the perverse filtration of the support map?"
+  },
+  "rational-open-closed-maps": {
+   "title": "Rational structures in open–closed Floer theory",
+   "summary": "How do fields of definition of bounding cochains control descent of open–closed maps and comparison with algebraic rational structures on mirrors?"
+  },
+  "hilbert-plane-quantum-monodromy": {
+   "title": "Quantum monodromy of plane Hilbert schemes",
+   "summary": "How do wall operators and canonical bases describe local monodromy of the quantum connection of $\\operatorname{Hilb}^m(\\mathbb C^2)$ at roots of unity?"
+  }
+ },
+ "meta": {
+  "model": "GPT-6.3 Astra",
+  "engine": "codex",
+  "seconds": 369,
+  "exit": 0,
+  "warnings": [],
+  "candidates": 56,
+  "collector_errors": [],
+  "job": ".work/jobs/codex-2026-12-11-20261216-185036"
+ }
+}

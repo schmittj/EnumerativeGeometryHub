@@ -1,0 +1,568 @@
+{
+ "week": "2026-W50",
+ "range": "7–11 December 2026",
+ "published": "2026-12-16",
+ "title": "Rational $M_9$, covering genus of $\\overline{\\mathcal M}_g$, Hodge loci, monopoles",
+ "intro": "A manuscript with no human author claimed asserts that $M_9$ is rational, while a separate preprint proves $M_g$ stably rational for $g\\le10$. Farkas shows that curves through a general point of $\\overline{\\mathcal M}_g$ have genus asymptotically at least $g$. In $\\mathcal A_g$, complementary-dimension typical Hodge loci are shown dense, and AI-generated manuscripts prove new atypical finiteness cases. Kool–Manschot–Thomas strengthen Mochizuki's formula by monopole localization.",
+ "sections": [
+  {
+   "heading": "$M_9$ rational, $M_g$ stably rational for $g\\le10$",
+   "story": "rationality-of-mg",
+   "body": "Rationality of $M_g$ is known for $g\\le6$; for higher genus, only unirationality was known, up to $g=14$. A Hexagon manuscript by [Vlado Vojdanovski](https://hexagonmath.org/abs/2612.00492v1), posted with no human author claimed, asserts $\\mathbb C(M_9)\\cong\\mathbb C(t_1,\\dots,t_{24})$. It starts from Mukai's model in [Canning–Larson's](https://arxiv.org/abs/2104.05820) form $\\mathbb C(M_9)=\\mathbb C(\\mathrm{Gr}(9,\\wedge^3_0\\mathbb C^6))^{\\mathrm{PSp}_6}$. On a general 9-plane the wedge pairing has a radical line, whose stabilizer is $\\mathrm{SL}_3\\rtimes C_2$. This leaves 4-planes in $\\mathrm{Sym}^2\\mathbb C^3\\oplus\\mathrm{Sym}^2(\\mathbb C^3)^*$, i.e. graphs of isomorphisms of rank-4 bundles. After a determinant twist, the Cayley transform $C=(X-I)(X+I)^{-1}$ linearizes the swap $X\\mapsto X^{-1}$. The result is 16 free variables over an 8-dimensional field $K=\\mathbb C(\\mathbb P(\\mathrm{Mat}_3))^{S_4\\wr C_2}$, coming from base points of pencils of conics. The no-name lemma, compared with the permutation representation of $S_4\\wr C_2$, makes $K(u_1,\\dots,u_8)$ rational, and the fibre variables absorb the $u_i$.\n\n[Ríos Ortiz](https://arxiv.org/abs/2612.18104) proves $M_g$ stably rational for $g\\le10$, extending Kollár–Schreyer's $g\\le6$. In genus 9 he uses the same $\\mathrm{Sp}_6$ Mukai model, together with specialness of $\\mathrm{Sp}_6$ and stable rationality of $B\\mathrm{Sp}_6$, to show that $M_9\\times\\mathbb P^{46}$ is rational. Genera 8 and 10 go through moduli $\\mathcal{SA}_n$ of self-associated point sets. Neither paper claims rationality of $M_7$, $M_8$ or $M_{10}$."
+  },
+  {
+   "heading": "Curves through a general point of $\\overline{\\mathcal M}_g$",
+   "story": "mg-hyperbolicity-slopes",
+   "body": "$\\overline{\\mathcal M}_g$ is of general type for $g\\ge22$, so no rational curve passes through a general point. [Farkas](https://arxiv.org/abs/2612.11623) bounds the covering genus, the least genus of a curve through a general point: $\\mathrm{cov.gen}(\\overline{\\mathcal M}_g)\\ge(3g+439)/443$ for $g\\ge140$. Combined with [Bakker–Grushevsky's](https://arxiv.org/abs/2612.02343) slope asymptotics $s(\\overline{\\mathcal M}_g)\\asymp(\\log g)^{-2}$, this improves to $\\mathrm{cov.gen}(\\overline{\\mathcal M}_g)\\ge g(1-\\alpha/\\log g)$ for $g\\gg0$.\n\nTake $f:B\\to\\overline{\\mathcal M}_g$ in a covering family, and let $s$ count the points with singular fibre or nontrivial inertia after stable reduction. Arakelov–Parshin rigidity gives $g(B)\\ge g-(s+1)/3$. The normal sheaf is generically globally generated; computing on the stack with age corrections gives $2g(B)-2\\ge13\\lambda_B-2\\delta_B+\\sum_b(\\mathrm{age}_b-1)$. Writing $13\\lambda-2\\delta$ via a Brill–Noether or Gieseker–Petri divisor of slope near 6, and bounding ages from below with Wiman's bound, yields $2g(B)-2\\ge\\frac{19}{100}\\lambda_B+\\frac{s}{220}$. As the slope tends to zero, $s$ becomes negligible compared with $g(B)$.\n\nFor irreducible $Z$ of codimension $r$ meeting $\\mathcal M_g$, with $g\\ge1250r+1$, $\\mathrm{cov.gen}(Z)\\ge1+\\frac{3g-4-r}{2003}$. Uniruled such $Z$ therefore have dimension at most $3g-4-\\lfloor\\frac{g-1}{1250}\\rfloor$. By comparison, the pentagonal locus, the largest uniform example cited, has dimension $2g+5$. The author used ChatGPT-6 Astra for exploratory computations, reference search and feedback."
+  },
+  {
+   "heading": "Hodge loci in $\\mathcal A_g$: typical density, atypical finiteness",
+   "story": "special-loci-ag-mg",
+   "body": "[Baldi, Binyamini, Daw and Urbanik](https://arxiv.org/abs/2612.07478) treat the boundary case $\\dim V+\\dim Z=\\dim\\mathcal A_g$, for irreducible Hodge-generic $V$ over a number field. Points of $V\\cap T_\\gamma Z$ whose Mumford–Tate group is conjugate to the generic one of $Z$ are analytically dense. As $\\deg T_\\gamma\\to\\infty$, these points make up asymptotically all isolated intersection points. With Khelifa–Urbanik's positive-dimensional case, this proves [Baldi–Klingler–Ullmo's](https://arxiv.org/abs/2107.08838) Conjecture 2.7 in abelian type with $\\mathbb Q$-simple adjoint group. A Pila–Zannier count bounds the atypical points by $O(D^\\epsilon)$. It uses a Masser–Wüstholz-type discriminant bound for Hodge tensors and a Chow height bound for Hecke correspondences. O-minimality gives a polynomial lower bound on distinct intersection points. Example: for any totally real sextic $K$, Jacobians with $\\mathrm{End}^0\\cong K$ are dense in $M_6$.\n\nThe atypical side is treated in Hexagon manuscripts by [Manvir Jaswal](https://hexagonmath.org/abs/2612.00643v1), posted with no human author claimed. They show that a Hodge-generic curve $C\\subset\\mathcal A_g$ over $\\overline{\\mathbb Q}$, $g\\ge3$, has finitely many points isogenous to $E^g$ or simple of type II. Earlier results of Daw–Orr, Bhatta and Papas needed a boundary condition; this one does not. $G$-functions are centred at an interior point, using equations and an interpolation theorem from OpenAI's preprints on curves in $\\mathcal A_2$. A [companion](https://hexagonmath.org/abs/2612.00646v2) bounds Mumford–Tate discriminants polynomially. A [third paper](https://hexagonmath.org/abs/2612.00900v1) extends finiteness to rigid endomorphism classes, and states that Baldi–Binyamini–Daw–Urbanik obtained a similar bound independently."
+  },
+  {
+   "heading": "Monopole localization proves the strong Mochizuki formula",
+   "story": "monopole-localization-surfaces",
+   "body": "Mochizuki's formula expresses rank-2 sheaf integrals on surfaces through Seiberg–Witten invariants and Hilbert-scheme integrals. [Göttsche–Nakajima–Yoshioka](https://arxiv.org/abs/1001.5024) used it to prove Donaldson = Seiberg–Witten, and conjectured a strong form without its stability inequalities. [Kool, Manschot and Thomas](https://arxiv.org/abs/2612.15810) consider quadruples $(E,\\alpha,\\beta,\\epsilon)$ with $\\alpha\\in H^0(E)$, $\\beta\\in\\mathrm{Hom}(E,K_S)$, $\\epsilon:L\\cong\\det E$ and $(\\alpha\\circ\\beta)_0=0$. If stable = semistable, these form a projective DM stack with a $(-2)$-shifted symplectic structure and hence an Oh–Thomas virtual cycle. The scaling $(\\alpha,\\beta)\\mapsto(\\lambda\\alpha,\\lambda^{-1}\\beta)$ fixes the instanton locus and a monopole locus, where $E=A\\oplus B$. When the total integral vanishes for degree reasons, the instanton contribution equals minus the monopole contribution. For $r=2$ and $h^{2,0}(S)>0$, Gholampour–Thomas's results on nested Hilbert schemes evaluate the monopole side in Seiberg–Witten terms. Twisting by a sufficiently positive line bundle brings any insertion into this range, crossing all of Mochizuki's walls at once.\n\nFor $r=2$, $h^{2,0}(S)>0$ and $\\gcd(2,L\\cdot h)=1$, the authors prove the strong form, also for $b_1(S)>0$. They also prove part of [Göttsche–Kool's](https://arxiv.org/abs/2007.11631) Conjecture 2.8 on Segre integrals when $\\mathrm{vd}>0$. Higher rank, strictly semistable classes and $h^{2,0}=0$ are left for future work. According to the authors, ChatGPT-6 Astra Pro simplified the stability condition and found key references."
+  },
+  {
+   "heading": "Also this week",
+   "story": "",
+   "body": "[Sheshmani](https://arxiv.org/abs/2612.11202) (227 pp.) proves the Gaiotto–Strominger–Yin prediction for hyperplane-class rank-0 DT invariants of the quintic. The proof uses Behrend-weighted McKay correspondences at $A_n$ and $D_4$ points. [Dawei Chen](https://arxiv.org/abs/2612.17279) shows that nonhyperelliptic components of abelian strata are varying for $g\\ge6$, completing the classification. [Liu](https://arxiv.org/abs/2612.14318) proves $A^*(\\mathcal M_{5,10})$ tautological. [Maulik–Shen–Yin](https://arxiv.org/abs/2612.10076) prove multiplicative perverse decompositions for compactified Jacobians of planar curves."
+  }
+ ],
+ "index": [
+  {
+   "id": "hexagon:2612.00492",
+   "url": "https://hexagonmath.org/abs/2612.00492v1",
+   "title": "Rationality Of The Moduli Space Of Curves Of Genus Nine",
+   "authors": [
+    "Vlado Vojdanovski"
+   ],
+   "authorship": "ai-generated",
+   "evidence": "Hexagon: authorship mode “no-human-author-claimed”",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": "all",
+   "date": "2026-12-07",
+   "story": "rationality-of-mg"
+  },
+  {
+   "id": "arxiv:2612.07478",
+   "url": "https://arxiv.org/abs/2612.07478",
+   "title": "On the likelihood of likely intersections",
+   "authors": [
+    "Gregorio Baldi",
+    "Gal Binyamini",
+    "Christopher Daw",
+    "David Urbanik"
+   ],
+   "authorship": "undisclosed",
+   "evidence": null,
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": null,
+   "date": "2026-12-07",
+   "story": "special-loci-ag-mg"
+  },
+  {
+   "id": "hexagon:2612.00569",
+   "url": "https://hexagonmath.org/abs/2612.00569v1",
+   "title": "The supersingular locus in Siegel modular varieties of odd genus with Iwahori level structure",
+   "authors": [
+    "Jiangwei Xue"
+   ],
+   "authorship": "ai-generated",
+   "evidence": "Hexagon: authorship mode “no-human-author-claimed”; tools: OpenAI ChatGPT",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": "some",
+   "date": "2026-12-07",
+   "story": "supersingular-loci-siegel"
+  },
+  {
+   "id": "hexagon:2612.00456",
+   "url": "https://hexagonmath.org/abs/2612.00456v1",
+   "title": "Gieseker--Petri and Green on a nodal projective line",
+   "authors": [
+    "Maksym Fedorchuk"
+   ],
+   "authorship": "ai-generated",
+   "evidence": "Hexagon: authorship mode “no-human-author-claimed”; tools: Google Gemini 4 Neon, OpenAI ChatGPT Astra 6.2",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": "all",
+   "date": "2026-12-07",
+   "story": "brill-noether-general-curves"
+  },
+  {
+   "id": "arxiv:2612.11202",
+   "url": "https://arxiv.org/abs/2612.11202",
+   "title": "Surface sheaves on Calabi-Yau threefolds III. Behrend weights on singular sections and the period identity",
+   "authors": [
+    "Artan Sheshmani"
+   ],
+   "authorship": "undisclosed",
+   "evidence": null,
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": null,
+   "date": "2026-12-08",
+   "story": "msw-invariants-compact-cy3"
+  },
+  {
+   "id": "arxiv:2612.09808",
+   "url": "https://arxiv.org/abs/2612.09808",
+   "title": "The conifold gap from the x-y swap: local recursion, the formal quintic, and toric mirrors",
+   "authors": [
+    "Juping Chen",
+    "Linji Chen",
+    "Bohan Fang",
+    "Zhengyu Zong"
+   ],
+   "authorship": "ai-assisted",
+   "evidence": "This work involved extensive, multi-round interaction with generative AI. Codex and Claude assisted with the writing.",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": null,
+   "date": "2026-12-08",
+   "story": "conifold-gap"
+  },
+  {
+   "id": "arxiv:2612.11623",
+   "url": "https://arxiv.org/abs/2612.11623",
+   "title": "The covering genus of the moduli space of curves",
+   "authors": [
+    "Gavril Farkas"
+   ],
+   "authorship": "ai-assisted",
+   "evidence": "ChatGPT-6 Astra was used for exploratory computations, reference search, and interactive feedback on the manuscript.",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": null,
+   "date": "2026-12-08",
+   "story": "mg-hyperbolicity-slopes"
+  },
+  {
+   "id": "arxiv:2612.08882",
+   "url": "https://arxiv.org/abs/2612.08882",
+   "title": "The space of GIT-stable plane quartic curves: cohomology ring, natural maps and comparison with nodal quartics",
+   "authors": [
+    "Maksym Dolgikh"
+   ],
+   "authorship": "ai-edited",
+   "evidence": "were used in the preparation of this paper for proofreading and drafting some parts of the document",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": null,
+   "date": "2026-12-08",
+   "story": null
+  },
+  {
+   "id": "arxiv:2612.10076",
+   "url": "https://arxiv.org/abs/2612.10076",
+   "title": "Multiplicative decomposition theorem via deformation quantizations",
+   "authors": [
+    "Davesh Maulik",
+    "Junliang Shen",
+    "Qizheng Yin"
+   ],
+   "authorship": "undisclosed",
+   "evidence": null,
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": null,
+   "date": "2026-12-08",
+   "story": "compactified-jacobians-planar"
+  },
+  {
+   "id": "arxiv:2612.10126",
+   "url": "https://arxiv.org/abs/2612.10126",
+   "title": "Motivic polynomiality and elliptic Hall operators for plane branches",
+   "authors": [
+    "Alexei Oblomkov"
+   ],
+   "authorship": "ai-assisted",
+   "evidence": "the author used Claude and Claude Code to assist with mathematical discussions, the development and exposition of proofs",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": null,
+   "date": "2026-12-08",
+   "story": "compactified-jacobians-planar"
+  },
+  {
+   "id": "hexagon:2612.00643",
+   "url": "https://hexagonmath.org/abs/2612.00643v1",
+   "title": "Points with extra endomorphisms on curves in $\\mathcal{A}_g$",
+   "authors": [
+    "Manvir Jaswal"
+   ],
+   "authorship": "ai-generated",
+   "evidence": "Hexagon: authorship mode “no-human-author-claimed”; tools: Anthropic Claude Fable 5.2, Anthropic Claude Code, OpenAI GPT-6.2 Astra, OpenAI Codex",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": "none",
+   "date": "2026-12-08",
+   "story": "special-loci-ag-mg"
+  },
+  {
+   "id": "hexagon:2612.00646",
+   "url": "https://hexagonmath.org/abs/2612.00646v2",
+   "title": "Mumford–Tate discriminants and unlikely intersections on curves in Shimura varieties of Hodge type",
+   "authors": [
+    "Manvir Jaswal"
+   ],
+   "authorship": "ai-generated",
+   "evidence": "Hexagon: authorship mode “no-human-author-claimed”; tools: Anthropic Claude Fable 5.2, Anthropic Claude Code, OpenAI GPT-6.2 Astra, OpenAI Codex",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": "none",
+   "date": "2026-12-08",
+   "story": "special-loci-ag-mg"
+  },
+  {
+   "id": "hexagon:2612.00698",
+   "url": "https://hexagonmath.org/abs/2612.00698v1",
+   "title": "Monodromy of Rational Curves on K3 Surfaces of Genera Five and Six",
+   "authors": [
+    "Aarush Sheth"
+   ],
+   "authorship": "undisclosed",
+   "evidence": null,
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": "all",
+   "date": "2026-12-08",
+   "story": "k3-rational-curve-monodromy"
+  },
+  {
+   "id": "hexagon:2612.00619",
+   "url": "https://hexagonmath.org/abs/2612.00619v1",
+   "title": "Every projective scheme over an infinite field is the scheme of lines on a smooth hypersurface",
+   "authors": [
+    "David Ganz"
+   ],
+   "authorship": "ai-generated",
+   "evidence": "Hexagon: authorship mode “no-human-author-claimed”; tools: Anthropic Claude Fable, Anthropic Claude Opus, OpenAI Codex, Google Gemini",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": "none",
+   "date": "2026-12-08",
+   "story": null
+  },
+  {
+   "id": "arxiv:2612.09614",
+   "url": "https://arxiv.org/abs/2612.09614",
+   "title": "Permutation-equivariant String and Dilaton equations in quantum K-theory",
+   "authors": [
+    "Kamyar Amini",
+    "You-Cheng Chou",
+    "Leo Herr",
+    "Y.-P. Lee"
+   ],
+   "authorship": "ai-assisted",
+   "evidence": "the proof of which was also completed with AI support. AI was also used in revisions and audits of the draft.",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": null,
+   "date": "2026-12-08",
+   "story": "permutation-equivariant-qk"
+  },
+  {
+   "id": "arxiv:2612.09822",
+   "url": "https://arxiv.org/abs/2612.09822",
+   "title": "Cut-and-join equations for $G(m,p,n)$",
+   "authors": [
+    "Raphaël Fesler",
+    "Denis Gorodkov"
+   ],
+   "authorship": "ai-edited",
+   "evidence": "AI was used solely to improve the language, clarity, and presentation of the manuscript.",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": null,
+   "date": "2026-12-08",
+   "story": null
+  },
+  {
+   "id": "arxiv:2612.09716",
+   "url": "https://arxiv.org/abs/2612.09716",
+   "title": "Differential operators for the graded Farahat--Higman algebra and the Hilbert scheme of the plane",
+   "authors": [
+    "Jean-Yves Thibon"
+   ],
+   "authorship": "undisclosed",
+   "evidence": null,
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": null,
+   "date": "2026-12-08",
+   "story": null
+  },
+  {
+   "id": "arxiv:2612.13019",
+   "url": "https://arxiv.org/abs/2612.13019",
+   "title": "Circle exchange for stable pairs on balanced local curves",
+   "authors": [
+    "Bernd Johannes Wuebben"
+   ],
+   "authorship": "ai-assisted",
+   "evidence": "the author used LLMs for literature exploration, editorial and coding assistance, and as adversarial readers",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": null,
+   "date": "2026-12-09",
+   "story": "cy5-circle-exchange"
+  },
+  {
+   "id": "arxiv:2612.13018",
+   "url": "https://arxiv.org/abs/2612.13018",
+   "title": "Fan symmetries and exceptional collections on toric Fano varieties",
+   "authors": [
+    "Bernd Johannes Wuebben"
+   ],
+   "authorship": "ai-assisted",
+   "evidence": "The author used LLMs during the development of this work for literature exploration, editorial and coding assistance and as an adversarial reader.",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": null,
+   "date": "2026-12-09",
+   "story": "semisimple-quantum-cohomology"
+  },
+  {
+   "id": "arxiv:2612.13191",
+   "url": "https://arxiv.org/abs/2612.13191",
+   "title": "Rings of hyperelliptic and Siegel modular forms of genus three",
+   "authors": [
+    "Fabien Cléry",
+    "Gerard van der Geer"
+   ],
+   "authorship": "ai-assisted",
+   "evidence": "was halfway carried out when we started using AI to finish it",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": null,
+   "date": "2026-12-09",
+   "story": null
+  },
+  {
+   "id": "arxiv:2612.14318",
+   "url": "https://arxiv.org/abs/2612.14318",
+   "title": "On the Chow ring of the moduli space $\\mathcal{M}_{5,10}$",
+   "authors": [
+    "Yuhan Liu"
+   ],
+   "authorship": "ai-assisted",
+   "evidence": "While preparing this manuscript, the author used GPT-6 Astra in the following ways",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": null,
+   "date": "2026-12-10",
+   "story": "tautological-chow-mgn"
+  },
+  {
+   "id": "arxiv:2612.15142",
+   "url": "https://arxiv.org/abs/2612.15142",
+   "title": "Picard groups of marked and unordered configurations on the projective line in arbitrary characteristic after a table of Grothendieck",
+   "authors": [
+    "Michel Planat"
+   ],
+   "authorship": "ai-assisted",
+   "evidence": "OpenAI ChatGPT (GPT-6.2) was used for an adversarial mathematical review and for developing and drafting the extended results",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": null,
+   "date": "2026-12-10",
+   "story": null
+  },
+  {
+   "id": "arxiv:2612.15246",
+   "url": "https://arxiv.org/abs/2612.15246",
+   "title": "An Open-string Quantum Lefschetz Formula: monotone case",
+   "authors": [
+    "Luís Diogo",
+    "Dmitry Tonkonog",
+    "Renato Vianna",
+    "Weiwei Wu"
+   ],
+   "authorship": "ai-assisted",
+   "evidence": "AI also made substantial contributions to the development and writing of Appendices A and B.",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": null,
+   "date": "2026-12-10",
+   "story": null
+  },
+  {
+   "id": "arxiv:2612.15374",
+   "url": "https://arxiv.org/abs/2612.15374",
+   "title": "Quantum cohomology of quiver Schubert varieties",
+   "authors": [
+    "Linda Chen",
+    "Elana Kalashnikov"
+   ],
+   "authorship": "ai-assisted",
+   "evidence": "It suggested the statement of Lemma 3.1 as a tool for the proof of Theorem B.",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": null,
+   "date": "2026-12-10",
+   "story": "quantum-cohomology-schubert-varieties"
+  },
+  {
+   "id": "hexagon:2612.00902",
+   "url": "https://hexagonmath.org/abs/2612.00902v1",
+   "title": "Wilson rigidity and Fano fourfolds with minimal middle cohomology",
+   "authors": [
+    "Nuno Filipe Cardoso"
+   ],
+   "authorship": "ai-generated",
+   "evidence": "Hexagon: authorship mode “no-human-author-claimed”; tools: OpenAI ChatGPT, Anthropic Claude",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": "some",
+   "date": "2026-12-10",
+   "story": "semisimple-quantum-cohomology"
+  },
+  {
+   "id": "hexagon:2612.00900",
+   "url": "https://hexagonmath.org/abs/2612.00900v1",
+   "title": "Points of rigid type on curves in Shimura varieties of Hodge type",
+   "authors": [
+    "Manvir Jaswal"
+   ],
+   "authorship": "ai-generated",
+   "evidence": "Hexagon: authorship mode “no-human-author-claimed”; tools: Anthropic Claude Fable 5.2, Anthropic Claude Code, OpenAI GPT-6.2 Astra, OpenAI Codex",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": "none",
+   "date": "2026-12-10",
+   "story": "special-loci-ag-mg"
+  },
+  {
+   "id": "arxiv:2612.15064",
+   "url": "https://arxiv.org/abs/2612.15064",
+   "title": "Pink and mixed Hybrid Conjecture for $\\mathcal{A}_g$",
+   "authors": [
+    "Rodolphe Richard"
+   ],
+   "authorship": "undisclosed",
+   "evidence": null,
+   "conditional_on": [
+    "The polynomial height bound for Mordellic orbit points outside the Ueno locus used in §14 (Theorems 1.6, 12.1 and Proposition 14.5).",
+    "The complexity and parameter height estimates in Theorem 14.4 and Lemma 14.7 needed for the Pila–Zannier argument.",
+    "The reduction from orbit density to coverage by positive-dimensional weakly special subvarieties assumed in §15.1, and the orbit factorization needed for the induction.",
+    "For the extension to Kuga-type varieties over abelian-type bases, the functoriality of mixed hybrid orbits under the quotient reductions described in §1.5.2."
+   ],
+   "kind": "theorem",
+   "human_understanding": null,
+   "date": "2026-12-10",
+   "story": "special-loci-ag-mg"
+  },
+  {
+   "id": "arxiv:2612.14163",
+   "url": "https://arxiv.org/abs/2612.14163",
+   "title": "The moduli space of admissible $A_r$-stable curves",
+   "authors": [
+    "Davide Gori",
+    "Ludvig Modin",
+    "Michele Pernice"
+   ],
+   "authorship": "undisclosed",
+   "evidence": null,
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": null,
+   "date": "2026-12-10",
+   "story": "beyond-git-compactifications-mg"
+  },
+  {
+   "id": "arxiv:2612.15810",
+   "url": "https://arxiv.org/abs/2612.15810",
+   "title": "A $(-2)$-shifted symplectic structure for the $PU(r)$ monopole equations",
+   "authors": [
+    "Martijn Kool",
+    "Jan Manschot",
+    "Richard P. Thomas"
+   ],
+   "authorship": "ai-assisted",
+   "evidence": "It contributed enormously in Appendices A and B by simplifying the stability condition (after many iterations)",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": null,
+   "date": "2026-12-11",
+   "story": "monopole-localization-surfaces"
+  },
+  {
+   "id": "arxiv:2612.17279",
+   "url": "https://arxiv.org/abs/2612.17279",
+   "title": "Nonvarying and varying strata of Abelian differentials",
+   "authors": [
+    "Dawei Chen"
+   ],
+   "authorship": "ai-assisted",
+   "evidence": "ChatGPT carried out extensive computations and assisted in developing and checking the arguments",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": null,
+   "date": "2026-12-11",
+   "story": "nonvarying-strata-differentials"
+  },
+  {
+   "id": "arxiv:2612.16413",
+   "url": "https://arxiv.org/abs/2612.16413",
+   "title": "Hilbert schemes, Chern characters of tangent bundles, and quasimodular forms",
+   "authors": [
+    "Zhi-Lan Wang",
+    "Jian Zhou"
+   ],
+   "authorship": "undisclosed",
+   "evidence": null,
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": null,
+   "date": "2026-12-11",
+   "story": "quasimodularity-hilbert-scheme-integrals"
+  },
+  {
+   "id": "arxiv:2612.17045",
+   "url": "https://arxiv.org/abs/2612.17045",
+   "title": "On the cohomology of the Quot schemes of zero-dimensional quotients on curves",
+   "authors": [
+    "Woonam Lim",
+    "Dragos Oprea"
+   ],
+   "authorship": "ai-assisted",
+   "evidence": "ChatGPT also suggested using the primitive decomposition in the proof of Theorem 8",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": null,
+   "date": "2026-12-11",
+   "story": "quot-schemes-curves-cohomology"
+  },
+  {
+   "id": "arxiv:2612.17214",
+   "url": "https://arxiv.org/abs/2612.17214",
+   "title": "q-Mullineux involution from quantum monodromy",
+   "authors": [
+    "Galyna Dobrovolska",
+    "Eugene Gorsky",
+    "Andrey Smirnov"
+   ],
+   "authorship": "ai-assisted",
+   "evidence": "used AI models to assist with language editing, exploratory computations, and discussions of mathematical arguments",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": null,
+   "date": "2026-12-11",
+   "story": null
+  }
+ ],
+ "meta": {
+  "model": "Claude Opus 5.5",
+  "seconds": 303,
+  "exit": 0,
+  "warnings": [],
+  "job": ".work/jobs/weekly-claude-2026-W50-20261216-194515"
+ }
+}

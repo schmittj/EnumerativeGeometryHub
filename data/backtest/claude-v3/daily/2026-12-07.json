@@ -1,0 +1,711 @@
+{
+ "date": "2026-12-07",
+ "lede": "$M_9$ is rational over $\\mathbb C$; supersingular Iwahori locus dimension for odd $g$; dense typical Hodge loci in $\\mathcal A_g$; explicit nodal curve for Gieseker–Petri and Green.",
+ "groups": [
+  {
+   "title": "Rationality of moduli of curves",
+   "items": [
+    {
+     "id": "hexagon:2612.00492",
+     "source": "Hexagon",
+     "url": "https://hexagonmath.org/abs/2612.00492v1",
+     "title": "Rationality Of The Moduli Space Of Curves Of Genus Nine",
+     "authors": [
+      "Vlado Vojdanovski"
+     ],
+     "date": "2026-12-05",
+     "categories": [
+      "math.AG"
+     ],
+     "comments": "",
+     "journal_ref": null,
+     "story": "rationality-of-mg",
+     "takeaway": "The coarse moduli space $M_9$ of smooth complex genus-9 curves is rational, via Mukai's Lagrangian Grassmannian model, a radical-line reduction and a no-name-lemma argument.",
+     "result": "$\\mathbb C(M_9)\\cong\\mathbb C(t_1,\\dots,t_{24})$. In the intermediate steps, $\\mathbb C(M_9)$ is the field of $\\mathrm{SL}_3\\rtimes C_2$-invariants of $\\mathrm{Gr}(4,\\mathrm{Sym}^2\\mathbb C^3\\oplus\\mathrm{Sym}^2(\\mathbb C^3)^*)$, hence a purely transcendental extension of transcendence degree 16 over an 8-dimensional invariant field $K$ of $S_4\\wr C_2$, and $K(u_1,\\dots,u_8)$ is rational.",
+     "method": "A general genus-9 curve is a linear section of $LG(3,6)\\subset\\mathbb P^{13}$, so $\\mathbb C(M_9)=\\mathbb C(\\mathrm{Gr}(9,R))^{\\mathrm{PSp}_6}$ with $R=\\bigwedge^3_0\\mathbb C^6$. The radical line of the wedge pairing on a general 9-plane cuts the group down. General 4-planes become graphs of isomorphisms of rank-4 bundles, linearized by a determinant twist and a Cayley transform. Pencils of conics and the no-name lemma handle $K$.",
+     "context": "Uses the quotient-stack description of [Canning–Larson](https://arxiv.org/abs/2104.05820). In a later preprint, [Ríos Ortiz](https://arxiv.org/abs/2612.18104) (arXiv, 11 December) proves stable rationality of $M_g$ for $g\\le10$, genus 9 also via a Mukai model, extending Kollár–Schreyer's $g\\le6$.",
+     "kind": "theorem",
+     "authorship": "ai-generated",
+     "evidence": "Hexagon: authorship mode “no-human-author-claimed”",
+     "human_understanding": "all",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "parallel",
+       "target": "https://arxiv.org/abs/2612.18104",
+       "note": "Stable rationality of $M_g$, $g\\le10$, also via Mukai model in genus 9"
+      },
+      {
+       "type": "uses",
+       "target": "https://arxiv.org/abs/2104.05820",
+       "note": "Canning–Larson quotient-stack description of nonpentagonal locus"
+      }
+     ],
+     "fact_check": "fixed"
+    }
+   ]
+  },
+  {
+   "title": "Special loci in $\\mathcal A_g$",
+   "items": [
+    {
+     "id": "arxiv:2612.07478",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.07478",
+     "title": "On the likelihood of likely intersections",
+     "authors": [
+      "Gregorio Baldi",
+      "Gal Binyamini",
+      "Christopher Daw",
+      "David Urbanik"
+     ],
+     "date": "2026-12-07",
+     "categories": [
+      "math.NT",
+      "math.AG",
+      "math.LO"
+     ],
+     "comments": "39 pages, 1 figure, comments welcome",
+     "journal_ref": "",
+     "story": "special-loci-ag-mg",
+     "takeaway": "Complementary-dimension typical Hodge loci are analytically dense in positive-dimensional irreducible Hodge-generic $V\\subset\\mathcal A_g$ over $\\overline{\\mathbb Q}$. In $M_6$, $\\mathrm{End}^0(JC)\\cong K$ is dense for any totally real sextic $K$.",
+     "result": "For positive-dimensional irreducible Hodge-generic $V\\subset\\mathcal A_g$ over a number field and special $Z$ of complementary dimension, isolated points of $V\\cap T_\\gamma Z$ with Mumford–Tate group $\\mathbb Q$-conjugate to $Z$'s generic group are analytically dense in $V$ as Hecke correspondences vary. Outside the anomalous locus their proportion among distinct intersection points with $\\deg T_\\gamma\\le D$ tends to one as $D\\to\\infty$. Smooth cubic threefolds whose intermediate Jacobians are isogenous to a product of five pairwise non-isogenous non-CM elliptic curves are analytically dense.",
+     "method": "At level $N\\ge3$, the Pila–Zannier strategy bounds atypical points outside the anomalous locus for $\\deg T_\\gamma\\le D$ by $c(\\epsilon)D^{\\epsilon}$, using a Masser–Wüstholz-type discriminant bound for Hodge tensors and a Chow height bound $c\\deg T_\\gamma\\log\\deg T_\\gamma$ for Hecke correspondences. O-minimality and unirationality of algebraic groups give a polynomial lower bound on distinct intersection points.",
+     "context": "Settles the complementary-dimension case of [Baldi–Klingler–Ullmo's](https://arxiv.org/abs/2107.08838) typical-Hodge-locus density conjecture (Conj. 2.7) for irreducible $V$ in Shimura varieties of abelian type when the adjoint group of the generic Shimura datum of $V$ is $\\mathbb Q$-simple. Positive-dimensional typical intersections are covered by Khelifa–Urbanik.",
+     "kind": "theorem",
+     "authorship": "undisclosed",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "answers",
+       "target": "https://arxiv.org/abs/2107.08838",
+       "note": "Conjecture 2.7 in abelian type, $\\mathbb Q$-simple adjoint group"
+      }
+     ],
+     "fact_check": "fixed"
+    },
+    {
+     "id": "hexagon:2612.00569",
+     "source": "Hexagon",
+     "url": "https://hexagonmath.org/abs/2612.00569v1",
+     "title": "The supersingular locus in Siegel modular varieties of odd genus with Iwahori level structure",
+     "authors": [
+      "Jiangwei Xue"
+     ],
+     "date": "2026-12-06",
+     "categories": [
+      "math.AG",
+      "math.NT"
+     ],
+     "comments": "",
+     "journal_ref": null,
+     "story": "supersingular-loci-siegel",
+     "takeaway": "For odd $g=2r+1$, the supersingular locus of $\\mathcal A_g$ with Iwahori level at $p$ has dimension $r(2r+1)$, via affine Deligne–Lusztig varieties and Kottwitz–Rapoport strata.",
+     "result": "Over $\\overline{\\mathbb F}_p$, with full symplectic level $N\\ge3$ prime to $p$, $\\dim\\mathcal S_I=g(g-1)/2$ for odd $g$, so $\\dim\\mathcal S_I=g\\lfloor g/2\\rfloor$ in all genera. For odd $g\\ge3$, exactly two top-dimensional components lie over each superspecial point of $\\mathcal A_g$ under the forgetful map. One is the full flag variety of $\\mathrm{SL}_g$ and the other is universally homeomorphic to a $\\mathbb P^1$-bundle over a flag bundle on a smooth Hermitian hypersurface. All top-dimensional components in genus 3 are classified.",
+     "method": "Rapoport–Zink uniformization (with a direct field-theoretic argument covering $p=2$) reduces the upper bound to dimensions of affine Deligne–Lusztig varieties $X_x(b)$, $x\\in\\mathrm{Adm}(\\mu)$, bounded by a parabolic reduction formula, a block-by-block root count and quadratic equations for exceptional blocks over all Kottwitz–Rapoport strata meeting $\\mathcal S_I$.",
+     "context": "[Görtz–Yu](https://arxiv.org/abs/0807.1229) determined the dimension for even $g$ and gave bounds $g(g-1)/2\\le\\dim\\mathcal S_I\\le(g^2-1)/2$ for odd $g$. Bonan proved equality with the lower bound in genus 5.",
+     "kind": "theorem",
+     "authorship": "ai-generated",
+     "evidence": "Hexagon: authorship mode “no-human-author-claimed”; tools: OpenAI ChatGPT",
+     "human_understanding": "some",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "answers",
+       "target": "https://arxiv.org/abs/0807.1229",
+       "note": "Lower bound of Görtz–Yu sharp in odd genus"
+      }
+     ],
+     "fact_check": "fixed"
+    }
+   ]
+  },
+  {
+   "title": "Brill–Noether theory and syzygies",
+   "items": [
+    {
+     "id": "hexagon:2612.00456",
+     "source": "Hexagon",
+     "url": "https://hexagonmath.org/abs/2612.00456v1",
+     "title": "Gieseker--Petri and Green on a nodal projective line",
+     "authors": [
+      "Maksym Fedorchuk"
+     ],
+     "date": "2026-12-04",
+     "categories": [
+      "math.AG"
+     ],
+     "comments": "",
+     "journal_ref": null,
+     "story": "brill-noether-general-curves",
+     "takeaway": "For $g\\ge3$, an explicit $g$-nodal rational curve $X$ over $\\mathbb Q$ satisfies Gieseker–Petri and $K_{\\lfloor g/2\\rfloor,1}(X,\\omega_X)=0$. The method reproves generic Petri (any characteristic) and generic Green (characteristic zero).",
+     "result": "Over an algebraically closed field, form $X$ by gluing $b_i\\sim\\rho b_i$ on $\\mathbb P^1$, $i=1,\\dots,g$, with all $2g$ points distinct and nonzero. For $g\\ge2$ in any characteristic, given a valuation $v$ with $0<v(b_1)<\\cdots<v(b_g)$, $v(\\rho)=0$ and $\\mathrm{ord}(\\bar\\rho)>2g-2$, every partial normalization has injective Petri map for every line bundle. In characteristic zero, $g\\ge3$, $\\mathrm{ord}(\\rho)>\\lceil g/2\\rceil$ gives $K_{\\lfloor g/2\\rfloor,1}(X,\\omega_X)=0$ without valuation restrictions. Over $\\mathbb Q$, glue $\\ell^i\\sim2\\ell^i$ for primes $\\ell$ with $\\mathrm{ord}_{\\mathbb F_\\ell^\\times}(2)>2g-2$.",
+     "method": "Sections are polynomials on the normalization subject to gluing conditions; the dilation $f(z)\\mapsto f(\\rho z)$ acts diagonally on monomials, and a degree obstruction for a two-variable polynomial, examined one node (valuation scale) at a time, gives Petri injectivity. For Green, Park's secant-variety comparison reduces vanishing to a leading-coefficient computation.",
+     "context": "Degenerates to an irreducible nodal rational curve, without limit linear series; adapts [Park's secant-variety proof](https://arxiv.org/abs/2212.07584) of generic Green from cusps to nodes. The author writes that the curve arose in exchanges with OpenAI's Astra 6.2.",
+     "kind": "theorem",
+     "authorship": "ai-generated",
+     "evidence": "Hexagon: authorship mode “no-human-author-claimed”; tools: Google Gemini 4 Neon, OpenAI ChatGPT Astra 6.2",
+     "human_understanding": "all",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "uses",
+       "target": "https://arxiv.org/abs/2212.07584",
+       "note": "Park's secant-variety approach to generic Green vanishing"
+      }
+     ],
+     "fact_check": "fixed"
+    }
+   ]
+  }
+ ],
+ "adjacent": [
+  {
+   "id": "arxiv:2612.06355",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.06355",
+   "title": "Unfolding the charts",
+   "authors": [
+    "Andrei Okounkov"
+   ],
+   "line": "Popular article by Andrei Okounkov on John Pardon's work, 2026 Fields Medal."
+  },
+  {
+   "id": "hexagon:2612.00439",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.00439v1",
+   "title": "Riemann hypothesis for higher-rank zeta functions of curves of genus two",
+   "authors": [
+    "Peter Graham"
+   ],
+   "line": "Weng's Riemann hypothesis for genus-two curves in every rank; Lean-checked modulo stated inputs."
+  },
+  {
+   "id": "hexagon:2612.00486",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.00486v1",
+   "title": "The Riemann hypothesis for pure higher-rank zeta functions of curves of genus at least three",
+   "authors": [
+    "Christopher D. Long"
+   ],
+   "line": "Weng's Riemann hypothesis for genus $\\ge3$, all ranks; separate AI run from the genus-two paper."
+  },
+  {
+   "id": "hexagon:2612.00498",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.00498v1",
+   "title": "An annulus theorem and the canonical half-sum for Weng's higher-rank zeta functions",
+   "authors": [
+    "Christopher D. Long"
+   ],
+   "line": "Zero count for Weng's composition under an annulus hypothesis on inverse roots."
+  },
+  {
+   "id": "arxiv:2612.07738",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.07738",
+   "title": "Maximal multipoint Seshadri constants and non-polyhedral nef cones",
+   "authors": [
+    "Antonio Laface",
+    "Luca Ugaglia"
+   ],
+   "line": "Exposition of OpenAI's proof of eventual maximality of multipoint Seshadri constants; non-polyhedral nef cones."
+  },
+  {
+   "id": "arxiv:2612.07607",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.07607",
+   "title": "Thom-Sebastiani sums for fiber products of matrix factorizations and the gluing of toric Landau-Ginzburg models",
+   "authors": [
+    "Victor Ibrahim Santos El Adji"
+   ],
+   "line": "Glued LG mirrors match CCGK Fano-threefold Laurent polynomials in 11 of 14 decided cases."
+  },
+  {
+   "id": "arxiv:2612.07961",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.07961",
+   "title": "Tensor diagrams and Ward identities in unitary matrix models",
+   "authors": [
+    "Alexei Morozov",
+    "Hasib Sifat"
+   ],
+   "line": "Itzykson–Zuber and Brezin–Gross–Witten correlators; Ward identities and Virasoro constraints."
+  },
+  {
+   "id": "hexagon:2612.00412",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.00412v2",
+   "title": "Diagrams of open sets recover n-truncated sheaves exactly when their membership nerves are (n+1)-connected",
+   "authors": [
+    "Floris Alderliefste"
+   ],
+   "line": "Side result: stable-graph types with greatest common refinements classified ($g=0$; $g=1,m\\le3$; $(2,0)$)."
+  },
+  {
+   "id": "hexagon:2612.00380",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.00380v3",
+   "title": "Raynaud's theta divisor of almost every genus-two curve of positive 2-rank over finite fields of characteristic two avoids all nonzero torsion supported at a fixed finite set of odd primes, after Ozman and Pries",
+   "authors": [
+    "Floris Alderliefste"
+   ],
+   "line": "Ordinary Pryms of odd-degree étale covers of genus-two curves in characteristic two."
+  },
+  {
+   "id": "hexagon:2612.00438",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.00438v1",
+   "title": "Veronese varieties through general points in every dimension and degree",
+   "authors": [
+    "Peter Graham"
+   ],
+   "line": "Interpolation for Veronese varieties, answering Landesman–Patel; the number of Veronese images is not determined."
+  },
+  {
+   "id": "hexagon:2612.00468",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.00468v2",
+   "title": "The integral Hodge conjecture for one-cycles holds on principally polarized abelian fourfolds with an automorphism of order three",
+   "authors": [
+    "Floris Alderliefste"
+   ],
+   "line": ""
+  },
+  {
+   "id": "arxiv:2612.06615",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.06615",
+   "title": "Cohomological rank functions on abelian surfaces are piecewise polynomial",
+   "authors": [
+    "Martí Lahoz"
+   ],
+   "line": "Answers Jiang–Pareschi in dimension two; Polishchuk proved piecewise polynomiality independently."
+  },
+  {
+   "id": "arxiv:2612.07360",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.07360",
+   "title": "Geometric and amply tensored stability conditions on curves",
+   "authors": [
+    "Jonas Braun"
+   ],
+   "line": ""
+  },
+  {
+   "id": "arxiv:2612.06938",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.06938",
+   "title": "The Bogomolov-Gieseker inequality for tame normal surface Deligne-Mumford stacks",
+   "authors": [
+    "Yunfeng Jiang",
+    "Promit Kundu"
+   ],
+   "line": ""
+  },
+  {
+   "id": "arxiv:2612.07842",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.07842",
+   "title": "Permutahedral Classes and the Hodge-Riemann Relations for Matroids",
+   "authors": [
+    "Spencer Backman"
+   ],
+   "line": "Kähler package for matroid Chow rings inside one Bergman fan."
+  },
+  {
+   "id": "arxiv:2612.07241",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.07241",
+   "title": "Liouville Blocks from Spectral Networks Part II: Penner-type Matrix Models and CFT-abelianisation",
+   "authors": [
+    "Lotte Hollands",
+    "Subrabalan Murugesan"
+   ],
+   "line": ""
+  }
+ ],
+ "revisions": [],
+ "triage": [
+  {
+   "id": "arxiv:2612.06355",
+   "tier": "adjacent",
+   "why": "popular article on Pardon"
+  },
+  {
+   "id": "arxiv:2612.06475",
+   "tier": "out",
+   "why": "real Harnack curves, coefficient signs"
+  },
+  {
+   "id": "arxiv:2612.06531",
+   "tier": "out",
+   "why": "entire curves, A^1-connectedness"
+  },
+  {
+   "id": "arxiv:2612.06540",
+   "tier": "out",
+   "why": "real approximation theory"
+  },
+  {
+   "id": "arxiv:2612.06574",
+   "tier": "out",
+   "why": "sums of squares"
+  },
+  {
+   "id": "arxiv:2612.06579",
+   "tier": "out",
+   "why": "zeta functions of finite schemes"
+  },
+  {
+   "id": "arxiv:2612.06596",
+   "tier": "out",
+   "why": "noncommutative algebra"
+  },
+  {
+   "id": "arxiv:2612.06615",
+   "tier": "adjacent",
+   "why": "stability conditions, no counts"
+  },
+  {
+   "id": "arxiv:2612.06709",
+   "tier": "out",
+   "why": "anabelian geometry"
+  },
+  {
+   "id": "arxiv:2612.06713",
+   "tier": "out",
+   "why": "rationality of a fourfold"
+  },
+  {
+   "id": "arxiv:2612.06795",
+   "tier": "out",
+   "why": "tropical Nevanlinna theory"
+  },
+  {
+   "id": "arxiv:2612.06868",
+   "tier": "out",
+   "why": "combinatorics of tropical fans"
+  },
+  {
+   "id": "arxiv:2612.06938",
+   "tier": "adjacent",
+   "why": "Bogomolov–Gieseker, stability conditions"
+  },
+  {
+   "id": "arxiv:2612.06985",
+   "tier": "out",
+   "why": "Sudoku combinatorics"
+  },
+  {
+   "id": "arxiv:2612.07050",
+   "tier": "out",
+   "why": "orbit closures of algebras"
+  },
+  {
+   "id": "arxiv:2612.07255",
+   "tier": "out",
+   "why": "polynomial optimization"
+  },
+  {
+   "id": "arxiv:2612.07360",
+   "tier": "adjacent",
+   "why": "stability conditions on curves"
+  },
+  {
+   "id": "arxiv:2612.07402",
+   "tier": "out",
+   "why": "toric topology"
+  },
+  {
+   "id": "arxiv:2612.07478",
+   "tier": "core",
+   "why": "special loci in A_g and M_g"
+  },
+  {
+   "id": "arxiv:2612.07513",
+   "tier": "out",
+   "why": "Lie algebras of section rings"
+  },
+  {
+   "id": "arxiv:2612.07548",
+   "tier": "out",
+   "why": "representation theory"
+  },
+  {
+   "id": "arxiv:2612.07607",
+   "tier": "adjacent",
+   "why": "LG mirrors, no counts proved"
+  },
+  {
+   "id": "arxiv:2612.07738",
+   "tier": "adjacent",
+   "why": "Seshadri constants, nef cones"
+  },
+  {
+   "id": "arxiv:2612.07842",
+   "tier": "adjacent",
+   "why": "matroid Chow rings"
+  },
+  {
+   "id": "arxiv:2612.07904",
+   "tier": "out",
+   "why": "plane curve singularities"
+  },
+  {
+   "id": "arxiv:2612.07241",
+   "tier": "adjacent",
+   "why": "Liouville theory, physics"
+  },
+  {
+   "id": "arxiv:2612.07886",
+   "tier": "out",
+   "why": "machine learning review"
+  },
+  {
+   "id": "arxiv:2612.07961",
+   "tier": "adjacent",
+   "why": "matrix models, Virasoro constraints"
+  },
+  {
+   "id": "hexagon:2612.00546",
+   "tier": "out",
+   "why": "exceptional collections, Fano"
+  },
+  {
+   "id": "hexagon:2612.00590",
+   "tier": "out",
+   "why": "algebraic statistics"
+  },
+  {
+   "id": "hexagon:2612.00586",
+   "tier": "out",
+   "why": "standard conjectures"
+  },
+  {
+   "id": "hexagon:2612.00570",
+   "tier": "out",
+   "why": "rational points modular curves"
+  },
+  {
+   "id": "hexagon:2612.00569",
+   "tier": "core",
+   "why": "supersingular locus dimension in A_g"
+  },
+  {
+   "id": "hexagon:2612.00550",
+   "tier": "out",
+   "why": "immanants, motives"
+  },
+  {
+   "id": "hexagon:2612.00542",
+   "tier": "out",
+   "why": "Frobenius lifts"
+  },
+  {
+   "id": "hexagon:2612.00539",
+   "tier": "out",
+   "why": "undecidability, rational points"
+  },
+  {
+   "id": "hexagon:2612.00501",
+   "tier": "out",
+   "why": "ball quotients"
+  },
+  {
+   "id": "hexagon:2612.00498",
+   "tier": "adjacent",
+   "why": "Weng zeta, semistable bundles"
+  },
+  {
+   "id": "hexagon:2612.00492",
+   "tier": "core",
+   "why": "rationality of M_9"
+  },
+  {
+   "id": "hexagon:2612.00486",
+   "tier": "adjacent",
+   "why": "Weng zeta, semistable bundles"
+  },
+  {
+   "id": "hexagon:2612.00479",
+   "tier": "out",
+   "why": "complexity theory"
+  },
+  {
+   "id": "hexagon:2612.00470",
+   "tier": "out",
+   "why": "formal groups of CY hypersurfaces"
+  },
+  {
+   "id": "hexagon:2612.00463",
+   "tier": "out",
+   "why": "fewnomials"
+  },
+  {
+   "id": "hexagon:2612.00468",
+   "tier": "adjacent",
+   "why": "cycles on abelian fourfolds"
+  },
+  {
+   "id": "hexagon:2612.00466",
+   "tier": "out",
+   "why": "Gaussian mixtures"
+  },
+  {
+   "id": "hexagon:2612.00456",
+   "tier": "core",
+   "why": "Gieseker–Petri and Green, Brill–Noether"
+  },
+  {
+   "id": "hexagon:2612.00437",
+   "tier": "out",
+   "why": "Gaussian mixtures"
+  },
+  {
+   "id": "hexagon:2612.00438",
+   "tier": "adjacent",
+   "why": "Veronese interpolation"
+  },
+  {
+   "id": "hexagon:2612.00436",
+   "tier": "out",
+   "why": "phylogenetic toric ideals"
+  },
+  {
+   "id": "hexagon:2612.00439",
+   "tier": "adjacent",
+   "why": "Weng zeta, semistable bundles"
+  },
+  {
+   "id": "hexagon:2612.00425",
+   "tier": "out",
+   "why": "fewnomials"
+  },
+  {
+   "id": "hexagon:2612.00423",
+   "tier": "out",
+   "why": "jet schemes of immanants"
+  },
+  {
+   "id": "hexagon:2612.00412",
+   "tier": "adjacent",
+   "why": "topos theory, stable-graph side result"
+  },
+  {
+   "id": "hexagon:2612.00409",
+   "tier": "out",
+   "why": "o-minimal stratifications"
+  },
+  {
+   "id": "hexagon:2612.00393",
+   "tier": "out",
+   "why": "fewnomial maps"
+  },
+  {
+   "id": "hexagon:2612.00380",
+   "tier": "adjacent",
+   "why": "Pryms in characteristic two"
+  },
+  {
+   "id": "hexagon:2612.00381",
+   "tier": "out",
+   "why": "étale reconstruction"
+  },
+  {
+   "id": "github:openai/math/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+   "tier": "out",
+   "why": "4-manifold topology"
+  },
+  {
+   "id": "github:openai/math/Gluing-sweep-operators-and-skein-width-in-dimension-four-December-4-2026",
+   "tier": "out",
+   "why": "4-manifold topology"
+  },
+  {
+   "id": "github:openai/math/A-smoothly-knotted-two-sphere-with-infinite-cyclic-knot-group-December-4-2026",
+   "tier": "out",
+   "why": "4-manifold topology"
+  },
+  {
+   "id": "github:openai/math/Polynomial-monopole-degrees-and-infinitely-many-exotic-four-spheres-December-4-2026",
+   "tier": "out",
+   "why": "4-manifold topology"
+  },
+  {
+   "id": "github:openai/math/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026",
+   "tier": "out",
+   "why": "4-manifold topology"
+  },
+  {
+   "id": "github:openai/math/The-connected-sum-monoid-of-smooth-homotopy-four-spheres-December-4-2026",
+   "tier": "out",
+   "why": "4-manifold topology"
+  }
+ ],
+ "new_stories": {
+  "rationality-of-mg": {
+   "title": "Birational type of $M_g$",
+   "summary": "Rationality, stable rationality and unirationality of the moduli space $M_g$ of curves in low genus, typically via Mukai models and invariant theory."
+  },
+  "special-loci-ag-mg": {
+   "title": "Special and Hodge loci in $\\mathcal A_g$, $M_g$",
+   "summary": "Distribution of special subvarieties, Hodge loci and Jacobians with extra endomorphisms or Hodge classes inside $\\mathcal A_g$ and the Torelli locus: density, finiteness and Zilber–Pink-type statements."
+  },
+  "supersingular-loci-siegel": {
+   "title": "Supersingular loci of Siegel modular varieties",
+   "summary": "Dimensions, irreducible components and cycle classes of supersingular and other Newton/Ekedahl–Oort loci in $\\mathcal A_g$ in characteristic $p$, with parahoric level, via Deligne–Lusztig and affine Deligne–Lusztig varieties."
+  },
+  "brill-noether-general-curves": {
+   "title": "Brill–Noether theory and syzygies of curves",
+   "summary": "Petri, Brill–Noether and Green-type statements for general and special curves, proved via degenerations, limit linear series, tropical methods or K3 surfaces."
+  }
+ },
+ "meta": {
+  "model": "Claude Opus 5.5",
+  "engine": "claude",
+  "seconds": 242,
+  "exit": 0,
+  "warnings": [],
+  "candidates": 63,
+  "collector_errors": [],
+  "job": ".work/jobs/claude-2026-12-07-20261216-181826",
+  "factcheck": {
+   "model": "GPT-6.3 Astra",
+   "seconds": 185,
+   "job": ".work/jobs/check-codex-2026-12-07-20261216-182230",
+   "log": [
+    "hexagon:2612.00492.result: '$\\mathbb C(M_9)\\cong\\mathbb C(t_1,\\dots,t_{24})$. Intermediate steps: $\\mathbb C(M_9)$ is the field of $\\mathrm{SL}_3\\rt' -> '$\\mathbb C(M_9)\\cong\\mathbb C(t_1,\\dots,t_{24})$. In the intermediate steps, $\\mathbb C(M_9)$ is the field of $\\mathrm{S'",
+    "hexagon:2612.00492.method: 'A general genus-9 curve is a linear section of $LG(3,6)\\subset\\mathbb P^{13}$, so $\\mathbb C(M_9)=\\mathbb C(\\mathrm{Gr}(' -> 'A general genus-9 curve is a linear section of $LG(3,6)\\subset\\mathbb P^{13}$, so $\\mathbb C(M_9)=\\mathbb C(\\mathrm{Gr}('",
+    "hexagon:2612.00492.context: 'Uses the quotient-stack description of [Canning–Larson](https://arxiv.org/abs/2104.05820). Independently, [Ríos Ortiz](h' -> 'Uses the quotient-stack description of [Canning–Larson](https://arxiv.org/abs/2104.05820). In a later preprint, [Ríos Or'",
+    "hexagon:2612.00492: problem: “Degree-16 extension” suggests finite degree. Proposition 5.1 gives $K(z_1,\\dots,z_{16})$ with sixteen algebraically independent variables.",
+    "hexagon:2612.00492: problem: §§2.1–2.2 take $R$ to be the primitive third exterior power and restrict to 9-planes of pairing rank eight. The graph description also requires an open set (§3).",
+    "hexagon:2612.00492: problem: Neither §1 nor Ríos Ortiz (§1, Thm 3.2) states independence. The latter establishes stable rationality and was submitted on 11 December, after this issue.",
+    "arxiv:2612.07478.takeaway: 'Complementary-dimension typical Hodge loci are analytically dense in Hodge-generic $V\\subset\\mathcal A_g$ over $\\overlin' -> 'Complementary-dimension typical Hodge loci are analytically dense in positive-dimensional irreducible Hodge-generic $V\\s'",
+    "arxiv:2612.07478.result: 'For $V\\subset\\mathcal A_g$ irreducible, Hodge generic, over a number field, and special $Z$ with $\\dim V+\\dim Z=\\dim\\mat' -> 'For positive-dimensional irreducible Hodge-generic $V\\subset\\mathcal A_g$ over a number field and special $Z$ of complem'",
+    "arxiv:2612.07478.method: 'Pila–Zannier strategy: atypical points number at most $c(\\epsilon)D^{\\epsilon}$, using a Masser–Wüstholz-type discrimina' -> 'At level $N\\ge3$, the Pila–Zannier strategy bounds atypical points outside the anomalous locus for $\\deg T_\\gamma\\le D$ '",
+    "arxiv:2612.07478.context: 'Settles the complementary-dimension case of [Baldi–Klingler–Ullmo's](https://arxiv.org/abs/2107.08838) typical-Hodge-loc' -> 'Settles the complementary-dimension case of [Baldi–Klingler–Ullmo's](https://arxiv.org/abs/2107.08838) typical-Hodge-loc'",
+    "arxiv:2612.07478: problem: Theorem 1.3 assumes irreducibility. The statistical theorem (§3, Thm 3.1) takes $V$ positive-dimensional and works at level $N\\ge3$.",
+    "arxiv:2612.07478: problem: Equation (1.1) requires conjugacy over $\\mathbb Q$ to the generic Mumford–Tate group of $Z$.",
+    "arxiv:2612.07478: problem: Theorems 3.1 and 6.1 count distinct points outside the anomalous locus cumulatively for $\\deg T_\\gamma\\le D$. The proportion tends to one as $D\\to\\infty$.",
+    "arxiv:2612.07478: problem: Corollary 1.9 concerns smooth cubic threefolds whose intermediate Jacobians are isogenous to a product of five elliptic curves.",
+    "arxiv:2612.07478: problem: Theorem 1.4 imposes $\\mathbb Q$-simplicity on the adjoint group of the generic Shimura datum of $V$. The summary placed the hypothesis on the ambient group.",
+    "hexagon:2612.00569.result: 'Over $\\overline{\\mathbb F}_p$, prime-to-$p$ level $N\\ge3$: $\\dim\\mathcal S_I=g(g-1)/2$ for odd $g$, so $\\dim\\mathcal S_I' -> 'Over $\\overline{\\mathbb F}_p$, with full symplectic level $N\\ge3$ prime to $p$, $\\dim\\mathcal S_I=g(g-1)/2$ for odd $g$,'",
+    "hexagon:2612.00569.method: 'Rapoport–Zink uniformization (with a direct field-theoretic argument covering $p=2$) reduces the upper bound to dimensio' -> 'Rapoport–Zink uniformization (with a direct field-theoretic argument covering $p=2$) reduces the upper bound to dimensio'",
+    "hexagon:2612.00569.context: '[Görtz–Yu](https://arxiv.org/abs/0807.1229) determined the dimension for even $g$ and gave bounds $g(g-1)/2\\le\\dim\\mathc' -> '[Görtz–Yu](https://arxiv.org/abs/0807.1229) determined the dimension for even $g$ and gave bounds $g(g-1)/2\\le\\dim\\mathc'",
+    "hexagon:2612.00569: problem: §6 limits its classification in genus 3 to three-dimensional components. Theorems 1–2 use fixed full symplectic prime-to-$p$ level $N\\ge3$.",
+    "hexagon:2612.00569: problem: The root count in §3, (10), leaves an excess of $q$ for exceptional blocks. Quadratic equations remove it in §4.",
+    "hexagon:2612.00569: problem: “Equality” was ambiguous between two bounds. The paragraph after Theorem 1 credits Bonan with attaining the lower bound in genus 5.",
+    "hexagon:2612.00456.takeaway: 'Explicit rational $g$-nodal curve over $\\mathbb Q$ satisfying Gieseker–Petri (any characteristic) and critical Green van' -> 'For $g\\ge3$, an explicit $g$-nodal rational curve $X$ over $\\mathbb Q$ satisfies Gieseker–Petri and $K_{\\lfloor g/2\\rflo'",
+    "hexagon:2612.00456.result: '$X$: $\\mathbb P^1$ with $b_i$ glued to $\\rho b_i$, $i=1,\\dots,g$. If the $b_i$ have increasing valuations and the residu' -> 'Over an algebraically closed field, form $X$ by gluing $b_i\\sim\\rho b_i$ on $\\mathbb P^1$, $i=1,\\dots,g$, with all $2g$ '",
+    "hexagon:2612.00456: problem: Prop. 3.2 proves Petri for the explicit rational example in characteristic zero. The arbitrary-characteristic assertion concerns general smooth curves (Thm 1.1). Both conclusions apply together for $g\\ge3$.",
+    "hexagon:2612.00456: problem: Prop. 2.1 assumes $g\\ge2$, an algebraically closed valued field, strictly increasing positive valuations and a unit $\\rho$ with residue of order $>2g-2$.",
+    "hexagon:2612.00456: problem: Thm 1.2 requires all $2g$ branch points distinct and nonzero, with no valuation restriction. The order condition is on $\\rho$ itself."
+   ]
+  }
+ }
+}

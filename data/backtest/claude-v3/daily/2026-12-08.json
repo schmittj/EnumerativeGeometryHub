@@ -1,0 +1,1197 @@
+{
+ "date": "2026-12-08",
+ "lede": "Proof of the GSY modularity prediction for the quintic; covering genus of $\\overline{\\mathcal M}_g$ at least $(1-o(1))g$; multiplicative perverse decompositions for compactified Jacobians.",
+ "groups": [
+  {
+   "title": "Enumerative invariants of the quintic",
+   "items": [
+    {
+     "id": "arxiv:2612.11202",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.11202",
+     "title": "Surface sheaves on Calabi-Yau threefolds III. Behrend weights on singular sections and the period identity",
+     "authors": [
+      "Artan Sheshmani"
+     ],
+     "date": "2026-12-08",
+     "categories": [
+      "math.AG"
+     ],
+     "comments": "227 pages, comments are welcome",
+     "journal_ref": "",
+     "story": "msw-invariants-compact-cy3",
+     "takeaway": "The Gaiotto–Strominger–Yin prediction holds: the rank-0 DT series of the quintic with hyperplane-class support equals $Z^{\\mathrm{GSY}}$, via Behrend-weighted McKay correspondences at $A_n$, $D_4$ points.",
+     "result": "Theorem I: the period series of the hyperplane sections is $\\mathcal N_X=\\eta^{55}Z^{\\mathrm{GSY}}$, so $h^{\\mathrm{DT}}_1=Z^{\\mathrm{GSY}}$ (a weight $-3/2$ vector-valued modular form for $\\rho_5$) is equivalent to the period identity $\\eta^{55}h^{\\mathrm{DT}}_1=\\mathcal N_X$. Corollary 12.28 proves the identity; by deformation invariance it suffices to treat a very general quintic, where the remaining local inputs sit at $A_n$ points and at finitely many sections with a $D_4$ point.",
+     "method": "The difference is an Euler integral over the discriminant, reduced to local McKay correspondences. At $A_n$ points a Calabi–Yau torus identifies the Behrend function with that of a critical locus. At $D_4$ points the moduli space is locally, up to a smooth factor, the critical locus of a potential on matrix lines on the semi-universal $D_4$ surface.",
+     "context": "Part III of a series; [Part II](https://arxiv.org/abs/2611.26217) computed nine coefficients including the whole polar part and reduced the $\\tau\\mapsto-1/\\tau$ law to this identity. Wall-crossing tests of rank-0 DT modularity for one-parameter CY3s: [Alexandrov–Feyzbakhsh–Klemm–Pioline–Schimannek](https://arxiv.org/abs/2612.02600).",
+     "kind": "theorem",
+     "authorship": "undisclosed",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "extends",
+       "target": "https://arxiv.org/abs/2611.26217",
+       "note": "Proves the period identity to which Part II reduced modularity"
+      },
+      {
+       "type": "parallel",
+       "target": "arxiv:2612.02600",
+       "note": "Modularity of rank-0 DT invariants of compact CY3s, different method"
+      }
+     ],
+     "fact_check": "fixed"
+    },
+    {
+     "id": "arxiv:2612.09808",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.09808",
+     "title": "The conifold gap from the x-y swap: local recursion, the formal quintic, and toric mirrors",
+     "authors": [
+      "Juping Chen",
+      "Linji Chen",
+      "Bohan Fang",
+      "Zhengyu Zong"
+     ],
+     "date": "2026-12-08",
+     "categories": [
+      "math.AG",
+      "math-ph"
+     ],
+     "comments": "61 pages",
+     "journal_ref": "",
+     "story": "conifold-gap",
+     "takeaway": "Conifold gap for topological-recursion free energies via an $x$–$y$-swap moment selection rule; applied to the root-specialized formal quintic and one-node toric mirror curves.",
+     "result": "For $g,N\\ge2$, Theorem 1.1’s deformations of $x=v^{N-1}/(N-1)+1/v$, $y=v$ have $F_g-C_gt^{2-2g}$ formally regular in $\\varepsilon$, $C_g=B_{2g}/(2g(2g-2))$. For $t=-\\varepsilon^Nu$ with $u$ a holomorphic unit and $F_g$ jointly meromorphic, the remainder is jointly holomorphic in $(\\varepsilon,s)$. For Euler-twisted $\\mathcal O(5)$ on $\\mathbb P^4$ with weights at the fifth roots of unity, local spectral data realize the Givental potential in a conifold frame, giving $F^c_g=C_gt^{2-2g}+H_g(t)$ with $H_g$ convergent. Under Theorem 4.1’s framing, polarization and transverse toric node hypotheses, $H_g(0,s)$ is the regular vacuum.",
+     "method": "On reference curves with unramified $y$, the swap formula of Alexandrov–Bychkov–Dunin-Barkowski–Kazarian–Shadrin forces correlator moments to vanish below a weight that low-order deformations cannot supply, removing subleading poles; a residue computation gives $C_g$, and local stationary phase gives convergence at fixed genus.",
+     "context": "[Chang–Guo–You–Zhang](https://arxiv.org/abs/2609.13921) proved the compact-quintic gap via MSP fields. The authors write that transfer from the formal to the compact quintic follows with a companion note that is AI-audited without human verification.",
+     "kind": "theorem",
+     "authorship": "ai-assisted",
+     "evidence": "This work involved extensive, multi-round interaction with generative AI. Codex and Claude assisted with the writing.",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "parallel",
+       "target": "https://arxiv.org/abs/2609.13921",
+       "note": "Compact-quintic conifold gap via MSP fields; here via topological recursion"
+      }
+     ],
+     "fact_check": "fixed"
+    }
+   ]
+  },
+  {
+   "title": "Moduli spaces of curves",
+   "items": [
+    {
+     "id": "arxiv:2612.11623",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.11623",
+     "title": "The covering genus of the moduli space of curves",
+     "authors": [
+      "Gavril Farkas"
+     ],
+     "date": "2026-12-08",
+     "categories": [
+      "math.AG"
+     ],
+     "comments": "17 pages",
+     "journal_ref": "",
+     "story": "mg-hyperbolicity-slopes",
+     "takeaway": "For $g\\ge140$, curves through a general point of $\\overline{\\mathcal M}_g$ have genus $\\ge(3g+439)/443$; with Bakker–Grushevsky's slope asymptotics, $\\liminf_g \\mathrm{cov.gen}(\\overline{\\mathcal M}_g)/g\\ge1$.",
+     "result": "Theorem 1.1: $\\mathrm{cov.gen}(\\overline{\\mathcal M}_g)\\ge\\frac{3g+439}{443}$ for $g\\ge140$. Theorem 1.2: $\\mathrm{cov.gen}(\\overline{\\mathcal M}_g)\\ge g(1-\\alpha/\\log g)$ for $g\\gg0$. Theorem 1.3: an irreducible $Z\\subseteq\\overline{\\mathcal M}_g$ of codimension $r$ meeting $\\mathcal M_g$, with $g\\ge1250r+1$, has $\\mathrm{cov.gen}(Z)\\ge1+\\frac{3g-4-r}{2003}$; so for $g\\ge1250$ a uniruled such $Z$ has $\\dim Z\\le3g-4-\\lfloor\\frac{g-1}{1250}\\rfloor$.",
+     "method": "A curve $B\\to\\overline{\\mathcal M}_g$ through a general point is made, after base change and stable reduction, into a family; ages of automorphisms at points of nontrivial inertia (bounded via Wiman's inequality) give $2g(B)-2\\ge13\\lambda_B-2\\delta_B+\\sum(\\mathrm{age}_b-1)$, and divisors of small slope bound $\\delta_B/\\lambda_B$.",
+     "context": "Answers with a linear bound Farkas's 2006 question asking for a logarithmic one. Theorem 1.2 uses [Bakker–Grushevsky](https://arxiv.org/abs/2612.02343): the slope of $\\overline{\\mathcal M}_g$ has order $(\\log g)^{-2}$. Complements Landesman–Litt on local systems on very general curves.",
+     "kind": "theorem",
+     "authorship": "ai-assisted",
+     "evidence": "ChatGPT-6 Astra was used for exploratory computations, reference search, and interactive feedback on the manuscript.",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "uses",
+       "target": "https://arxiv.org/abs/2612.02343",
+       "note": "Asymptotic slope of $\\overline{\\mathcal M}_g$ gives Theorem 1.2"
+      }
+     ],
+     "fact_check": "fixed"
+    },
+    {
+     "id": "arxiv:2612.08882",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.08882",
+     "title": "The space of GIT-stable plane quartic curves: cohomology ring, natural maps and comparison with nodal quartics",
+     "authors": [
+      "Maksym Dolgikh"
+     ],
+     "date": "2026-12-08",
+     "categories": [
+      "math.AG"
+     ],
+     "comments": "",
+     "journal_ref": "",
+     "takeaway": "Rational cohomology ring and mixed Hodge structure of the space of GIT-stable plane quartics, and maps induced by quotients and orbits. No division theorem holds.",
+     "result": "$H^*(U/\\mathbb C^\\times)$ is nonzero exactly in degrees 0, 2, 4, 7, 9, 11, 12, 14, 16, generated by $a\\in H^2$, $k_7,k'\\in H^7$, $l_9$, $k_{12}$, $l_{14}$, with $a^3=0$. The orbit map $GL_3(\\mathbb C)\\to U$ to the space of equations reaches only the degree-5 generator of $H^*(GL_3(\\mathbb C))$. The cohomology ring of the moduli space of nodal quartics is the quotient of that of GIT-stable quartics by one class of degree 4.",
+     "method": "Leray spectral sequences of the quotient maps, using orbit pullbacks as edge maps and the moduli ring and equivariant Euler class from [Dolgikh–Gorinov](https://arxiv.org/abs/2611.41202), compared with the nodal case.",
+     "context": "Third of three papers; nodal quartics were treated by [Berdnikov–Gorinov–Konovalov](https://arxiv.org/abs/1402.5946), where a division theorem holds for $SL_3$.",
+     "kind": "theorem",
+     "authorship": "ai-edited",
+     "evidence": "were used in the preparation of this paper for proofreading and drafting some parts of the document",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "fact_check": "fixed"
+    }
+   ]
+  },
+  {
+   "title": "Compactified Jacobians of planar curves",
+   "items": [
+    {
+     "id": "arxiv:2612.10076",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.10076",
+     "title": "Multiplicative decomposition theorem via deformation quantizations",
+     "authors": [
+      "Davesh Maulik",
+      "Junliang Shen",
+      "Qizheng Yin"
+     ],
+     "date": "2026-12-08",
+     "categories": [
+      "math.AG"
+     ],
+     "comments": "72 pages",
+     "journal_ref": "",
+     "story": "compactified-jacobians-planar",
+     "takeaway": "Deformation quantization proves convolution purity, hence multiplicative decompositions, for Lagrangian compactified Jacobian fibrations; consequences confirm Maulik–Yun, Bae–Maulik–Shen–Yin and Oblomkov–Yun conjectures.",
+     "result": "Theorem 0.6: for dualizable abelian fibrations, convolution purity gives a multiplicative decomposition. Theorem 0.7 gives one for Lagrangian $\\overline J_{\\mathcal C}\\to B$ with smooth holomorphic symplectic total space, for flat projective families of locally planar integral curves over connected complex manifolds. Theorem 0.8: for every reduced planar singularity, $H^*(\\overline J_\\Sigma,\\mathbb Q)$ is a bigraded algebra splitting the perverse filtration. Theorem 0.9: fine compactified Jacobians of a locally planar reduced curve for nondegenerate stability conditions have isomorphic rational cohomology rings.",
+     "method": "Dualizable abelian fibrations with Arinkin's Poincaré sheaf; purity of the convolution object, proved via deformation quantization, replaces Axioms C+ and D (Theorem 2.4). For Theorem 0.9, the degeneration to the $\\phi$-independent perverse graded ring of [Bae–Maulik–Shen–Yin](https://arxiv.org/abs/2509.05577) is shown to be an isomorphism.",
+     "context": "Also gives an explicit cohomology ring presentation for $x^p-y^q=0$ with $p,q$ coprime, enhancing [Oblomkov–Yun](https://arxiv.org/abs/1710.05391), and generalized Beauville decompositions; a local analogue of the multiplicative decomposition for Hitchin systems.",
+     "kind": "theorem",
+     "authorship": "undisclosed",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "answers",
+       "target": "https://arxiv.org/abs/2509.05577",
+       "note": "Confirms Conjecture 0.9 on cohomology rings of fine compactified Jacobians"
+      }
+     ],
+     "fact_check": "fixed"
+    },
+    {
+     "id": "arxiv:2612.10126",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.10126",
+     "title": "Motivic polynomiality and elliptic Hall operators for plane branches",
+     "authors": [
+      "Alexei Oblomkov"
+     ],
+     "date": "2026-12-08",
+     "categories": [
+      "math.AG",
+      "math.RT"
+     ],
+     "comments": "92 pages; comments are welcome",
+     "journal_ref": "",
+     "story": "compactified-jacobians-planar",
+     "takeaway": "Motivic classes of generating lattices, invariant chains, admissible flags of split plane branches are integral polynomials in $\\mathbb L$ fixed by discrete data, via quadratic-transform recursion.",
+     "result": "Theorem 1.1: for each multiplicity sequence $\\underline\\mu$ and $n\\ge1$ there is $\\mathcal P_{\\underline\\mu,n}\\in\\mathbb Z[Q,T]$ with $\\sum_c[E^c_A(O^n)]T^c=\\mathcal P_{\\underline\\mu,n}(\\mathbb L,T)$ for every split plane branch $A$ over any field with $\\mathrm{ms}(A)=\\underline\\mu$; it has $T$-degree $n\\delta$ and top coefficient $Q^{n^2\\delta}$. Theorem 1.2: the punctual Quot series of $O^n$ is $\\mathcal P/\\prod_{i=0}^{n-1}(1-\\mathbb L^iT)$. An elliptic Hall slope-operator formula computes a refinement $\\mathcal P(Q,T,a)$ recording admissible-flag length in $a$, recovering $\\mathcal P(Q,T)$ at $a=0$.",
+     "method": "Saturation sends a lattice to one over the quadratic transform; its fibre is described by an associated graded chain and a generating subspace, and iterated. The transfer operator is identified on a homogeneous regular semisimple family via the homogeneous affine Springer formula.",
+     "context": "Refines Oblomkov's earlier finite-field total counts to classes in $K_0(\\mathrm{Var}_k)$ with colength retained, and extends Huang–Jiang–Oblomkov's computations for torus branches $k[[t^e,t^d]]$ to all split plane branches.",
+     "kind": "theorem",
+     "authorship": "ai-assisted",
+     "evidence": "the author used Claude and Claude Code to assist with mathematical discussions, the development and exposition of proofs",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "fact_check": "fixed"
+    }
+   ]
+  },
+  {
+   "title": "Unlikely intersections in $\\mathcal A_g$",
+   "items": [
+    {
+     "id": "hexagon:2612.00643",
+     "source": "Hexagon",
+     "url": "https://hexagonmath.org/abs/2612.00643v1",
+     "title": "Points with extra endomorphisms on curves in $\\mathcal{A}_g$",
+     "authors": [
+      "Manvir Jaswal"
+     ],
+     "date": "2026-12-07",
+     "categories": [
+      "math.NT"
+     ],
+     "comments": "",
+     "journal_ref": null,
+     "story": "special-loci-ag-mg",
+     "takeaway": "A Hodge-generic curve in $\\mathcal A_g$ ($g\\ge3$, over $\\overline{\\mathbb Q}$) has finitely many points isogenous to $E^g$ or simple of type II; no boundary condition; via $G$-functions.",
+     "result": "Theorem 1.2 gives finiteness on an irreducible Hodge-generic curve $C\\subset\\mathcal A_g$ over $\\overline{\\mathbb Q}$, $g\\ge3$, for each type $M$ generating $\\mathrm{End}(V)$ with some symplectic conjugate. Here $M$ is generated by Rosati-symmetric endomorphisms on $V=H_1(A_s,\\mathbb C)$, up to symplectic conjugacy. Theorem 1.3 characterizes these types by an exclusion list. They include $A_s$ isogenous to $E^g$ (CM or not) and simple $A_s$ with $\\mathrm{End}^0$ of type II or non-commutative type IV.",
+     "method": "Pila–Zannier strategy with $G$-functions centred at a point of $C$, whatever its reduction; the height bound uses the paired equations and interpolation theorem of OpenAI's preprints on curves in $\\mathcal A_2$.",
+     "context": "Earlier unconditional results of Daw–Orr, Bhatta and Papas needed the Baily–Borel closure of $C$ to meet the boundary. For $g=3$ Daw–Papas proved finiteness for points isogenous to $E^3$ on smooth $C$ containing a point isogenous to $E_1\\times E_2\\times E_3$ ($E_1$ CM, $E_2,E_3/\\mathbb Q$ geometrically non-isogenous non-CM), assuming Lang–Trotter for $(E_2,E_3)$.",
+     "kind": "theorem",
+     "authorship": "ai-generated",
+     "evidence": "Hexagon: authorship mode “no-human-author-claimed”; tools: Anthropic Claude Fable 5.2, Anthropic Claude Code, OpenAI GPT-6.2 Astra, OpenAI Codex",
+     "human_understanding": "none",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "overlaps",
+       "target": "hexagon:2612.00646",
+       "note": "Same author; Zilber–Pink for curves in $\\mathcal A_g$"
+      }
+     ],
+     "fact_check": "fixed"
+    },
+    {
+     "id": "hexagon:2612.00646",
+     "source": "Hexagon",
+     "url": "https://hexagonmath.org/abs/2612.00646v2",
+     "title": "Mumford–Tate discriminants and unlikely intersections on curves in Shimura varieties of Hodge type",
+     "authors": [
+      "Manvir Jaswal"
+     ],
+     "date": "2026-12-07",
+     "categories": [
+      "math.NT"
+     ],
+     "comments": "",
+     "journal_ref": null,
+     "story": "special-loci-ag-mg",
+     "takeaway": "Mumford–Tate discriminants in $\\mathcal A_g(\\overline{\\mathbb Q})$ are polynomially bounded in degree and Faltings height, reducing Zilber–Pink for curves over $\\overline{\\mathbb Q}$ to height bounds via Bruhat–Tits buildings.",
+     "result": "Theorem 1.1: the Mumford–Tate discriminant $\\Delta(s)$ is bounded polynomially in $[\\mathbb Q(s):\\mathbb Q]$ and $h_F(A_s)$, constants depending only on $g$, with no condition on $\\mathrm{End}(A_s)$. On an irreducible complex curve Hodge generic in a special $S\\subseteq\\mathcal A_g$, points on special subvarieties of codimension $\\ge2$ in $S$ with $\\Delta\\le T$ number $O(T^\\varepsilon)$. With Daw–Orr's height bound: finiteness of points with $\\mathrm{End}\\ne\\mathbb Z$ on Hodge-generic curves over $\\overline{\\mathbb Q}$, $g\\ge3$, whose Baily–Borel closure meets the zero-dimensional boundary stratum.",
+     "method": "After a bounded extension, Deligne's absolute Hodge theorem puts the $\\ell$-adic Galois image in $\\mathrm{MT}(A_s)(\\mathbb Q_\\ell)$. For $\\ell>\\ell_0(g)$ it fixes a facet barycenter in the Bruhat–Tits building over a tame splitting field. After further tame extension this becomes a hyperspecial vertex with self-dual integral Lie algebra.",
+     "kind": "theorem",
+     "authorship": "ai-generated",
+     "evidence": "Hexagon: authorship mode “no-human-author-claimed”; tools: Anthropic Claude Fable 5.2, Anthropic Claude Code, OpenAI GPT-6.2 Astra, OpenAI Codex",
+     "human_understanding": "none",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "fact_check": "fixed"
+    }
+   ],
+   "connection": "Both treat Zilber–Pink for Hodge-generic curves in $\\mathcal A_g$ over $\\overline{\\mathbb Q}$, $g\\ge3$. One proves finiteness for specified endomorphism types without a boundary condition, and the other reduces the conjecture for these curves to polynomial height bounds."
+  },
+  {
+   "title": "Rational curves on K3s and hypersurfaces",
+   "items": [
+    {
+     "id": "hexagon:2612.00698",
+     "source": "Hexagon",
+     "url": "https://hexagonmath.org/abs/2612.00698v1",
+     "title": "Monodromy of Rational Curves on K3 Surfaces of Genera Five and Six",
+     "authors": [
+      "Aarush Sheth"
+     ],
+     "date": "2026-12-07",
+     "categories": [
+      "math.AG"
+     ],
+     "comments": "",
+     "journal_ref": null,
+     "story": "k3-rational-curve-monodromy",
+     "takeaway": "Rational curves in primitive genus-5 and genus-6 K3 linear systems have full symmetric monodromy, $S_{176256}$ and $S_{1073720}$, via double transitivity from two del Pezzo sections.",
+     "result": "Theorem 1.1: over a dense open of the moduli of primitively polarized complex K3 surfaces of genus 5 (resp. 6), monodromy of the rational curves in $|L|$ is $S_{176256}$ (resp. $S_{1073720}$). Theorem 1.2: for a general del Pezzo $Y$ of degree 4 or 5 and general $E\\in|-K_Y|$, restriction to $E$ from the normalized closure of integral rational nodal curves in $|-2K_Y|$ has degree 16608, resp. 79416. The normal subgroup generated by divisorial inertia away from the discriminant acts transitively.",
+     "method": "Harris's method: K3s as quadric sections of a threefold $V$ with $-K_V=2H$; two hyperplane sections give del Pezzos meeting along $E$, so ordered pairs of distinct rational sections form an irreducible cover; over a general point of the cuspidal divisor exactly two sections coalesce, giving a transposition.",
+     "context": "Full monodromy was known through genus 3 (Zhan) and in genera 3, 4 ([Saini](https://arxiv.org/abs/2011.10181)); transitivity in genera 5, 6 follows from Ciliberto–Dedieu's irreducibility of the universal Severi variety.",
+     "kind": "theorem",
+     "authorship": "undisclosed",
+     "human_understanding": "all",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "fact_check": "fixed"
+    },
+    {
+     "id": "hexagon:2612.00619",
+     "source": "Hexagon",
+     "url": "https://hexagonmath.org/abs/2612.00619v1",
+     "title": "Every projective scheme over an infinite field is the scheme of lines on a smooth hypersurface",
+     "authors": [
+      "David Ganz"
+     ],
+     "date": "2026-12-07",
+     "categories": [
+      "math.AG",
+      "math.GR",
+      "math.LO",
+      "math.NT",
+      "cs.CC"
+     ],
+     "comments": "",
+     "journal_ref": null,
+     "takeaway": "Every projective scheme over an infinite field is the scheme of lines of a smooth hypersurface; over $\\mathbb Q$, two-pointed conic evaluation fibres realize any projective scheme.",
+     "result": "Theorem 1.1: for projective $W/\\mathbb Q$ one can choose a smooth projective hypersurface $Y$ of any sufficiently large degree and distinct $p,q\\in Y(\\mathbb Q)$ with stack fibre $W\\simeq\\overline{\\mathcal M}_{0,2}(Y,2)\\times_{Y\\times Y}(p,q)$. Theorem 7.1: after a linear embedding, any projective $S\\subset\\mathbb P^m_{\\mathbb Q}$ lies in a smooth hypersurface $H$ with stable-map stacks $\\overline{\\mathcal M}_{0,n}(S,e)\\simeq\\overline{\\mathcal M}_{0,n}(H,e)$ for $1\\le e\\le D$, $n\\ge0$. Testing smooth hypersurfaces with a given rational point for rational lines is computably equivalent to Hilbert's tenth problem over $\\mathbb Q$.",
+     "context": "The paper contrasts this with Vakil's Murphy's law, which concerns singularity types up to smooth equivalence; here the whole fibre of the stable-map functor is prescribed.",
+     "kind": "theorem",
+     "authorship": "ai-generated",
+     "evidence": "Hexagon: authorship mode “no-human-author-claimed”; tools: Anthropic Claude Fable, Anthropic Claude Opus, OpenAI Codex, Google Gemini",
+     "human_understanding": "none",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "fact_check": "fixed"
+    }
+   ]
+  },
+  {
+   "title": "Descendants, Hurwitz numbers, Hilbert schemes",
+   "items": [
+    {
+     "id": "arxiv:2612.09614",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.09614",
+     "title": "Permutation-equivariant String and Dilaton equations in quantum K-theory",
+     "authors": [
+      "Kamyar Amini",
+      "You-Cheng Chou",
+      "Leo Herr",
+      "Y.-P. Lee"
+     ],
+     "date": "2026-12-08",
+     "categories": [
+      "math.AG",
+      "math.KT"
+     ],
+     "comments": "50 pages",
+     "journal_ref": "",
+     "story": "permutation-equivariant-qk",
+     "takeaway": "String and dilaton equations in permutation-equivariant quantum K-theory, all genera and cycle types, as pushforward identities for forgetting several markings; also for stable maps.",
+     "result": "For $2g-2+|I|>0$ and $G\\subseteq S_I$ preserving $\\mathbf q$, Theorem 0.1 gives $(\\pi_J)_*\\mathcal U^{\\mathrm{up}}(\\mathbf q)=\\mathcal U(\\mathbf q)(\\mathcal A+\\mathcal W(\\mathbf q))^{\\otimes J}$ in completed $K^0_{G\\times S_J}(\\overline{\\mathcal M}_{g,I})\\otimes\\Lambda$ over a rational $\\lambda$-algebra $\\Lambda$, $\\mathcal A=1-\\mathcal H^\\vee$. Theorem 0.2: a dilaton analogue summing over set partitions of $J$ with free-Lie-algebra representations. Theorem 0.3: both hold in coherent $G_0$ for stable maps to smooth projective complex targets with the virtual structure sheaf. Application: $\\chi(\\overline{\\mathcal H}_{g,1};1/(1-qL))$ in closed form for $g\\ge2$, including $\\overline{\\mathcal M}_{2,1}$.",
+     "method": "Forgetting a whole cycle of markings is equivariant; contributions of the core and of rational tails are separated. A second proof of the string equation uses Hassett weighted curves and wall-crossing.",
+     "context": "Lee proved the ordinary K-theoretic string and dilaton equations in all genera; earlier permutation-equivariant versions treated particular genus-0 cases (Givental, Milanov, Tang) and genus-1 balanced sectors for the point (Tang).",
+     "kind": "theorem",
+     "authorship": "ai-assisted",
+     "evidence": "the proof of which was also completed with AI support. AI was also used in revisions and audits of the draft.",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "fact_check": "fixed"
+    },
+    {
+     "id": "arxiv:2612.09822",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.09822",
+     "title": "Cut-and-join equations for $G(m,p,n)$",
+     "authors": [
+      "Raphaël Fesler",
+      "Denis Gorodkov"
+     ],
+     "date": "2026-12-08",
+     "categories": [
+      "math.CO"
+     ],
+     "comments": "33 pages, comments are welcome",
+     "journal_ref": "",
+     "takeaway": "Cut-and-join equations for Hurwitz numbers of complex reflection groups $G(m,p,n)$, by splitting the centre into eigenspaces of the cyclic action permuting split conjugacy classes.",
+     "result": "Theorem A: $Z[G(m,p,n)]=\\bigoplus_kV_k$, eigenspaces of conjugation by $\\mathrm{diag}(e^{2\\pi i/m},1,\\dots,1)$; with $k\\in\\mathbb Z/p\\mathbb Z$ and $\\mathfrak p_k=p/\\gcd(p,k)$, each nonzero $V_k$ embeds into $Z[G(m/\\mathfrak p_k,1,n/\\mathfrak p_k)]$, where multiplication by sums of reflections of prescribed types acts by projected cut-and-join operators. Theorem B makes these explicit as rescaled differential operators. Only $V_0$ contributes to the generating function’s cut-and-join equations (Theorem C). For $G(m,m,n)$, a model by ribbon decompositions.",
+     "context": "Extends the wreath-product case $G(m,1,n)$, where conjugacy classes of the group do not split.",
+     "kind": "theorem",
+     "authorship": "ai-edited",
+     "evidence": "AI was used solely to improve the language, clarity, and presentation of the manuscript.",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "fact_check": "fixed"
+    },
+    {
+     "id": "arxiv:2612.09716",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.09716",
+     "title": "Differential operators for the graded Farahat--Higman algebra and the Hilbert scheme of the plane",
+     "authors": [
+      "Jean-Yves Thibon"
+     ],
+     "date": "2026-12-08",
+     "categories": [
+      "math.CO"
+     ],
+     "comments": "82 pages",
+     "journal_ref": "",
+     "takeaway": "Differential operators on the graded Farahat–Higman algebra implement cup products in $H^*(\\mathrm{Hilb}^n(\\mathbb A^2),\\mathbb Q)$ for all $n$ via Lehn–Sorger; top connection coefficients become punctual Hilbert scheme intersection numbers.",
+     "result": "Recovers Lehn's tautological Chern character operator from a Lascoux–Thibon vertex operator; gives operators for Chern and Segre classes and for classes of the tangent bundle; introduces an equivariant deformation of Macdonald's Lagrange basis; reproves Hikita's model via MacMahon's bisymmetric functions; interprets Macdonald's top connection coefficients as intersection numbers on $\\mathrm{Hilb}^n_0(\\mathbb A^2)$.",
+     "kind": "theorem",
+     "authorship": "undisclosed",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "fact_check": "fixed"
+    }
+   ]
+  }
+ ],
+ "adjacent": [
+  {
+   "id": "arxiv:2612.10067",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.10067",
+   "title": "Positivity of Hodge bundles and rigidity of modular morphisms in positive characteristic",
+   "authors": [
+    "Haochen Cheng"
+   ],
+   "line": "Char $p$: large monodromy does not force an ample Hodge bundle; Torelli infinitesimally rigid, $g\\ge3$."
+  },
+  {
+   "id": "arxiv:2612.08870",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.08870",
+   "title": "Special Double Coverings of Hyperelliptic Curves",
+   "authors": [
+    "Dishant Saikia"
+   ],
+   "line": "Klein-four towers over hyperelliptic curves; direct proof of Prym injectivity in the Naranjo–Ortega range."
+  },
+  {
+   "id": "arxiv:2612.10122",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.10122",
+   "title": "Cyclic Triple Covers of Elliptic Curves and a Hermitian Modular Fourfold I: The Prym Map",
+   "authors": [
+    "Ryunosuke Nakano"
+   ],
+   "line": "Prym map identifies these covers with a divisor complement in a Hermitian modular fourfold."
+  },
+  {
+   "id": "arxiv:2612.10128",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.10128",
+   "title": "Cyclic Triple Covers of Elliptic Curves and a Hermitian Modular Fourfold II: Theta Constants and Periods",
+   "authors": [
+    "Ryunosuke Nakano"
+   ],
+   "line": "Theta constants, a weight-108 modular form cutting out the Prym image, and period formulas."
+  },
+  {
+   "id": "arxiv:2612.09782",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.09782",
+   "title": "Genus localization and geometric rigidity of pseudoholomorphic curves",
+   "authors": [
+    "Zhe Zhang"
+   ],
+   "line": "Gives two-sided genus ranges for nonzero BPS invariants of primitive classes in symplectic CY 6-manifolds."
+  },
+  {
+   "id": "arxiv:2612.10570",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.10570",
+   "title": "Period and index of the generic polarized K3 surfaces",
+   "authors": [
+    "Qixiao Ma"
+   ],
+   "line": "Brauer obstruction has period $\\gcd(g+1,12)$; index $2\\gcd(g^2-1,12)$, for $g\\ge3$."
+  },
+  {
+   "id": "arxiv:2612.11080",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.11080",
+   "title": "On the linear growth conjecture for del Pezzo fibrations",
+   "authors": [
+    "Sho Tanimoto"
+   ],
+   "line": "Approximate linear growth for cubic and quartic del Pezzo surfaces over $\\mathbb F_q(B)$, large $p$, $q$."
+  },
+  {
+   "id": "arxiv:2612.08658",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.08658",
+   "title": "Riemann Relations",
+   "authors": [
+    "Eberhard Freitag",
+    "Riccardo Salvati Manni"
+   ],
+   "line": "121-page exposition from Riemann, Igusa and Mumford to recent developments."
+  },
+  {
+   "id": "arxiv:2612.08930",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.08930",
+   "title": "Hodge points from two-parameter Calabi-Yau motives",
+   "authors": [
+    "Ilia Gaiur",
+    "Vasily Golyshev",
+    "Matt Kerr",
+    "Eric Pichon-Pharabod"
+   ],
+   "line": "Thirteen Hodge points of two-parameter CY operators, plus two orphan operators."
+  },
+  {
+   "id": "arxiv:2612.09443",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.09443",
+   "title": "Representations of quantum cluster algebras via branes and mirror symmetry",
+   "authors": [
+    "Yat-Hin Suen",
+    "YuTung Yau"
+   ],
+   "line": ""
+  },
+  {
+   "id": "arxiv:2612.10756",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.10756",
+   "title": "Chow rings and Hodge theory of Bruhat intervals",
+   "authors": [
+    "Yibo Gao",
+    "Tao Gui",
+    "Shixuan Zeng",
+    "Shanwei Zhang"
+   ],
+   "line": "Kähler package for Chow rings of Bruhat intervals; combinatorial invariance of Kazhdan–Lusztig polynomials."
+  },
+  {
+   "id": "arxiv:2612.08112",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.08112",
+   "title": "Matroid Chow Polynomials and Constructible Building Sets",
+   "authors": [
+    "Edward Xiong"
+   ],
+   "line": ""
+  },
+  {
+   "id": "arxiv:2612.11453",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.11453",
+   "title": "A Schubert Sandwich: $\\#\\mathrm P$-Hardness and Conditional Completeness",
+   "authors": [
+    "Reuven Hodges",
+    "Hanzhang Yin"
+   ],
+   "line": "Parity of Schubert coefficients is $\\oplus\\mathrm P$-complete; conditional $\\#\\mathrm P$-completeness."
+  },
+  {
+   "id": "arxiv:2612.08734",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.08734",
+   "title": "Tropical algebraic dimensions",
+   "authors": [
+    "Shu Kawaguchi",
+    "Kazuhiko Yamaki"
+   ],
+   "line": ""
+  },
+  {
+   "id": "arxiv:2612.08825",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.08825",
+   "title": "Real surfaces with amoebas of maximal volume",
+   "authors": [
+    "Mounir Nisse"
+   ],
+   "line": ""
+  },
+  {
+   "id": "arxiv:2612.09770",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.09770",
+   "title": "Quadratic triangulations of smooth reflexive polytopes",
+   "authors": [
+    "Daniel Corey",
+    "Sam Payne"
+   ],
+   "line": "Smooth reflexive polytopes of dimension at most nine have regular unimodular flag triangulations."
+  },
+  {
+   "id": "hexagon:2612.00691",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.00691v2",
+   "title": "Classification of compact hyper-K\\\"ahler fourfolds, II",
+   "authors": [
+    "Buer Baji"
+   ],
+   "line": "Claims every compact hyper-Kähler fourfold is of $K3^{[2]}$ or generalized Kummer deformation type."
+  },
+  {
+   "id": "hexagon:2612.00677",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.00677v2",
+   "title": "Conditional existence of Kulikov models",
+   "authors": [
+    "Qiyue Tang"
+   ],
+   "line": "Kulikov models for K3 surfaces over $p$-adic fields, assuming a semistable reduction input."
+  }
+ ],
+ "revisions": [],
+ "triage": [
+  {
+   "id": "arxiv:2612.08112",
+   "tier": "adjacent",
+   "why": "matroid Chow rings, combinatorics"
+  },
+  {
+   "id": "arxiv:2612.08319",
+   "tier": "out",
+   "why": "divisors on blow-ups, no enumerative statement"
+  },
+  {
+   "id": "arxiv:2612.08447",
+   "tier": "out",
+   "why": "Sarkisov links, birational geometry"
+  },
+  {
+   "id": "arxiv:2612.08548",
+   "tier": "out",
+   "why": "monodromy conjecture for singularities"
+  },
+  {
+   "id": "arxiv:2612.08658",
+   "tier": "adjacent",
+   "why": "exposition on theta functions"
+  },
+  {
+   "id": "arxiv:2612.08671",
+   "tier": "out",
+   "why": "torsion points, arithmetic"
+  },
+  {
+   "id": "arxiv:2612.08734",
+   "tier": "adjacent",
+   "why": "tropical abelian varieties, no counts"
+  },
+  {
+   "id": "arxiv:2612.08825",
+   "tier": "adjacent",
+   "why": "real algebraic geometry, amoebas"
+  },
+  {
+   "id": "arxiv:2612.08870",
+   "tier": "adjacent",
+   "why": "Prym maps of special covers"
+  },
+  {
+   "id": "arxiv:2612.08882",
+   "tier": "core",
+   "why": "cohomology ring of moduli of quartics"
+  },
+  {
+   "id": "arxiv:2612.08930",
+   "tier": "adjacent",
+   "why": "Hodge theory of CY operators"
+  },
+  {
+   "id": "arxiv:2612.08947",
+   "tier": "out",
+   "why": "NCCRs of singularities"
+  },
+  {
+   "id": "arxiv:2612.08987",
+   "tier": "out",
+   "why": "fundamental groups of surfaces"
+  },
+  {
+   "id": "arxiv:2612.09096",
+   "tier": "out",
+   "why": "analytic number theory"
+  },
+  {
+   "id": "arxiv:2612.09107",
+   "tier": "out",
+   "why": "commutative algebra"
+  },
+  {
+   "id": "arxiv:2612.09118",
+   "tier": "out",
+   "why": "supercongruences"
+  },
+  {
+   "id": "arxiv:2612.09133",
+   "tier": "out",
+   "why": "complex analytic linearization"
+  },
+  {
+   "id": "arxiv:2612.09166",
+   "tier": "out",
+   "why": "singularity spectra"
+  },
+  {
+   "id": "arxiv:2612.09176",
+   "tier": "out",
+   "why": "tame fundamental groups"
+  },
+  {
+   "id": "arxiv:2612.09194",
+   "tier": "out",
+   "why": "Milnor fibres, symmetric spaces"
+  },
+  {
+   "id": "arxiv:2612.09199",
+   "tier": "out",
+   "why": "birational automorphism groups"
+  },
+  {
+   "id": "arxiv:2612.09273",
+   "tier": "out",
+   "why": "motivic cohomology char p"
+  },
+  {
+   "id": "arxiv:2612.09301",
+   "tier": "out",
+   "why": "stability of tangent extensions"
+  },
+  {
+   "id": "arxiv:2612.09364",
+   "tier": "out",
+   "why": "discrete integrable maps"
+  },
+  {
+   "id": "arxiv:2612.09366",
+   "tier": "out",
+   "why": "invariant theory"
+  },
+  {
+   "id": "arxiv:2612.09441",
+   "tier": "out",
+   "why": "Waring-type decompositions"
+  },
+  {
+   "id": "arxiv:2612.09443",
+   "tier": "adjacent",
+   "why": "mirror symmetry for cluster quantization, no counts"
+  },
+  {
+   "id": "arxiv:2612.09544",
+   "tier": "out",
+   "why": "shtukas"
+  },
+  {
+   "id": "arxiv:2612.09552",
+   "tier": "out",
+   "why": "Galois representations"
+  },
+  {
+   "id": "arxiv:2612.09578",
+   "tier": "out",
+   "why": "ACM bundles"
+  },
+  {
+   "id": "arxiv:2612.09614",
+   "tier": "core",
+   "why": "permutation-equivariant quantum K-theory"
+  },
+  {
+   "id": "arxiv:2612.09716",
+   "tier": "core",
+   "why": "cohomology of Hilbert schemes of points"
+  },
+  {
+   "id": "arxiv:2612.09721",
+   "tier": "out",
+   "why": "Lagrangian mean curvature flow"
+  },
+  {
+   "id": "arxiv:2612.09758",
+   "tier": "out",
+   "why": "vector bundles on toric varieties"
+  },
+  {
+   "id": "arxiv:2612.09770",
+   "tier": "adjacent",
+   "why": "polytope combinatorics"
+  },
+  {
+   "id": "arxiv:2612.09782",
+   "tier": "adjacent",
+   "why": "symplectic genus bounds, BPS application"
+  },
+  {
+   "id": "arxiv:2612.09808",
+   "tier": "core",
+   "why": "conifold gap, topological recursion, quintic"
+  },
+  {
+   "id": "arxiv:2612.09822",
+   "tier": "core",
+   "why": "Hurwitz numbers of reflection groups"
+  },
+  {
+   "id": "arxiv:2612.09891",
+   "tier": "out",
+   "why": "incidence configurations"
+  },
+  {
+   "id": "arxiv:2612.09898",
+   "tier": "out",
+   "why": "wrapped Fukaya categories"
+  },
+  {
+   "id": "arxiv:2612.09908",
+   "tier": "out",
+   "why": "class field theory"
+  },
+  {
+   "id": "arxiv:2612.09965",
+   "tier": "out",
+   "why": "semigroups of hypersurfaces"
+  },
+  {
+   "id": "arxiv:2612.10067",
+   "tier": "adjacent",
+   "why": "maps to A_g in char p"
+  },
+  {
+   "id": "arxiv:2612.10076",
+   "tier": "core",
+   "why": "compactified Jacobians, perverse filtrations"
+  },
+  {
+   "id": "arxiv:2612.10088",
+   "tier": "out",
+   "why": "formal vector fields"
+  },
+  {
+   "id": "arxiv:2612.10122",
+   "tier": "adjacent",
+   "why": "Prym map to Hermitian modular fourfold"
+  },
+  {
+   "id": "arxiv:2612.10126",
+   "tier": "core",
+   "why": "Quot schemes of plane branches"
+  },
+  {
+   "id": "arxiv:2612.10128",
+   "tier": "adjacent",
+   "why": "theta constants for Prym image"
+  },
+  {
+   "id": "arxiv:2612.10140",
+   "tier": "out",
+   "why": "Ulrich bundles"
+  },
+  {
+   "id": "arxiv:2612.10164",
+   "tier": "out",
+   "why": "perfectoid purity"
+  },
+  {
+   "id": "arxiv:2612.10166",
+   "tier": "out",
+   "why": "spherical functors"
+  },
+  {
+   "id": "arxiv:2612.10202",
+   "tier": "out",
+   "why": "quadratic lattices"
+  },
+  {
+   "id": "arxiv:2612.10477",
+   "tier": "out",
+   "why": "polyomino enumeration"
+  },
+  {
+   "id": "arxiv:2612.10570",
+   "tier": "adjacent",
+   "why": "moduli of polarized K3, Brauer class"
+  },
+  {
+   "id": "arxiv:2612.10751",
+   "tier": "out",
+   "why": "balanced metrics"
+  },
+  {
+   "id": "arxiv:2612.10756",
+   "tier": "adjacent",
+   "why": "Chow rings, Coxeter combinatorics"
+  },
+  {
+   "id": "arxiv:2612.10790",
+   "tier": "out",
+   "why": "derived splinters"
+  },
+  {
+   "id": "arxiv:2612.10840",
+   "tier": "out",
+   "why": "additive combinatorics"
+  },
+  {
+   "id": "arxiv:2612.10934",
+   "tier": "out",
+   "why": "noncrossing partitions"
+  },
+  {
+   "id": "arxiv:2612.11080",
+   "tier": "adjacent",
+   "why": "geometric Manin, del Pezzo fibrations"
+  },
+  {
+   "id": "arxiv:2612.11149",
+   "tier": "out",
+   "why": "combinatorial number theory"
+  },
+  {
+   "id": "arxiv:2612.11167",
+   "tier": "out",
+   "why": "Morse inequalities, Kähler geometry"
+  },
+  {
+   "id": "arxiv:2612.11191",
+   "tier": "out",
+   "why": "toric resolutions of singularities"
+  },
+  {
+   "id": "arxiv:2612.11202",
+   "tier": "core",
+   "why": "rank-0 DT invariants of quintic"
+  },
+  {
+   "id": "arxiv:2612.11382",
+   "tier": "out",
+   "why": "fewnomial systems"
+  },
+  {
+   "id": "arxiv:2612.11453",
+   "tier": "adjacent",
+   "why": "complexity of Schubert coefficients"
+  },
+  {
+   "id": "arxiv:2612.11569",
+   "tier": "out",
+   "why": "flexible varieties"
+  },
+  {
+   "id": "arxiv:2612.11623",
+   "tier": "core",
+   "why": "covering genus of Mbar_g"
+  },
+  {
+   "id": "arxiv:2612.11666",
+   "tier": "out",
+   "why": "line arrangements"
+  },
+  {
+   "id": "arxiv:2612.08213",
+   "tier": "out",
+   "why": "Coulomb branches, physics"
+  },
+  {
+   "id": "arxiv:2612.09610",
+   "tier": "out",
+   "why": "string theory"
+  },
+  {
+   "id": "arxiv:2612.11331",
+   "tier": "out",
+   "why": "Schwarzian theory, physics"
+  },
+  {
+   "id": "hexagon:2612.00317",
+   "tier": "out",
+   "why": "hyperplane arrangements"
+  },
+  {
+   "id": "hexagon:2612.00720",
+   "tier": "out",
+   "why": "non-Kähler cohomology"
+  },
+  {
+   "id": "hexagon:2612.00707",
+   "tier": "out",
+   "why": "hyperbolic polynomials"
+  },
+  {
+   "id": "hexagon:2612.00704",
+   "tier": "out",
+   "why": "automorphisms of products"
+  },
+  {
+   "id": "hexagon:2612.00632",
+   "tier": "out",
+   "why": "cluster algebras"
+  },
+  {
+   "id": "hexagon:2612.00698",
+   "tier": "core",
+   "why": "monodromy of rational curves on K3"
+  },
+  {
+   "id": "hexagon:2612.00691",
+   "tier": "adjacent",
+   "why": "hyper-Kähler classification"
+  },
+  {
+   "id": "hexagon:2612.00684",
+   "tier": "out",
+   "why": "log canonical thresholds"
+  },
+  {
+   "id": "hexagon:2612.00681",
+   "tier": "out",
+   "why": "Galois representations"
+  },
+  {
+   "id": "hexagon:2612.00679",
+   "tier": "out",
+   "why": "differential geometry"
+  },
+  {
+   "id": "hexagon:2612.00677",
+   "tier": "adjacent",
+   "why": "K3 degenerations, conditional"
+  },
+  {
+   "id": "hexagon:2612.00669",
+   "tier": "out",
+   "why": "apolar schemes"
+  },
+  {
+   "id": "hexagon:2612.00663",
+   "tier": "out",
+   "why": "minimal log discrepancies"
+  },
+  {
+   "id": "hexagon:2612.00656",
+   "tier": "out",
+   "why": "arithmetic of modular curves"
+  },
+  {
+   "id": "hexagon:2612.00655",
+   "tier": "out",
+   "why": "nonliftable surfaces"
+  },
+  {
+   "id": "hexagon:2612.00654",
+   "tier": "out",
+   "why": "algebraic cycles, Albanese equivalence"
+  },
+  {
+   "id": "hexagon:2612.00649",
+   "tier": "out",
+   "why": "representations of curve groups char p"
+  },
+  {
+   "id": "hexagon:2612.00646",
+   "tier": "core",
+   "why": "Zilber–Pink in A_g"
+  },
+  {
+   "id": "hexagon:2612.00643",
+   "tier": "core",
+   "why": "Zilber–Pink in A_g"
+  },
+  {
+   "id": "hexagon:2612.00633",
+   "tier": "out",
+   "why": "Tate–Shafarevich groups"
+  },
+  {
+   "id": "hexagon:2612.00631",
+   "tier": "out",
+   "why": "higher Chow groups"
+  },
+  {
+   "id": "hexagon:2612.00629",
+   "tier": "out",
+   "why": "profinite surface groups"
+  },
+  {
+   "id": "hexagon:2612.00619",
+   "tier": "core",
+   "why": "genus-zero stable map spaces on hypersurfaces"
+  },
+  {
+   "id": "arxiv:2610.08644",
+   "tier": "out",
+   "why": "isoperimetry, author-name false match"
+  },
+  {
+   "id": "arxiv:2611.41429",
+   "tier": "out",
+   "why": "representation theory, false match"
+  },
+  {
+   "id": "arxiv:2611.41644",
+   "tier": "out",
+   "why": "point counts, false match"
+  },
+  {
+   "id": "arxiv:2612.03591",
+   "tier": "out",
+   "why": "additive combinatorics, false match"
+  }
+ ],
+ "new_stories": {
+  "conifold-gap": {
+   "title": "Conifold gap for higher-genus free energies",
+   "summary": "Proving that higher-genus Gromov–Witten / topological-recursion free energies near a conifold point have only the universal leading pole, for the quintic, local surfaces and toric mirror curves."
+  },
+  "mg-hyperbolicity-slopes": {
+   "title": "Slopes and hyperbolicity of $\\overline{\\mathcal M}_g$",
+   "summary": "Effective cone and slope of $\\overline{\\mathcal M}_g$ and $\\overline{\\mathcal A}_g$ as $g$ grows, and quantitative non-uniruledness: covering genus and uniruled subvarieties of moduli spaces."
+  },
+  "compactified-jacobians-planar": {
+   "title": "Cohomology of compactified Jacobians",
+   "summary": "Perverse filtrations, multiplicative decompositions and cohomology rings of compactified Jacobians of planar curve singularities and their families, and motivic/Quot-scheme counts for plane branches."
+  },
+  "k3-rational-curve-monodromy": {
+   "title": "Monodromy of rational curves on K3 surfaces",
+   "summary": "Galois/monodromy groups of the finitely many rational curves in a primitive linear system on a general polarized K3 surface, genus by genus, and of related enumerative problems on del Pezzo surfaces."
+  },
+  "permutation-equivariant-qk": {
+   "title": "Permutation-equivariant quantum K-theory",
+   "summary": "Givental's permutation-equivariant quantum K-theory: $S_n$-equivariant Euler characteristics of tautological classes on $\\overline M_{g,n}$ and stable maps, their string/dilaton equations, reconstruction and explicit potentials."
+  }
+ },
+ "meta": {
+  "model": "Claude Opus 5.5",
+  "engine": "claude",
+  "seconds": 565,
+  "exit": 0,
+  "warnings": [],
+  "candidates": 95,
+  "collector_errors": [],
+  "job": ".work/jobs/claude-2026-12-08-20261216-182534",
+  "factcheck": {
+   "model": "GPT-6.3 Astra",
+   "seconds": 296,
+   "job": ".work/jobs/check-codex-2026-12-08-20261216-183500",
+   "log": [
+    "group 3.connection: 'Both treat Zilber–Pink for Hodge-generic curves in $\\mathcal A_g$, $g\\ge3$: one proves finiteness with no boundary condi' -> 'Both treat Zilber–Pink for Hodge-generic curves in $\\mathcal A_g$ over $\\overline{\\mathbb Q}$, $g\\ge3$. One proves finit'",
+    "arxiv:2612.11202.method: 'The difference of the two sides is an Euler integral over the discriminant, splitting into local McKay correspondences a' -> 'The difference is an Euler integral over the discriminant, reduced to local McKay correspondences. At $A_n$ points a Cal'",
+    "arxiv:2612.11202: problem: The $D_4$ critical-locus description is only up to a smooth factor, which matters for Behrend signs (Theorem N discussion, Theorem 12.27).",
+    "arxiv:2612.09808.result: 'For $g\\ge2$: deformations of the reference curve $x=v^{N-1}/(N-1)+1/v$, $y=v$ within stated degree bounds have $F_g-C_gt' -> 'For $g,N\\ge2$, Theorem 1.1’s deformations of $x=v^{N-1}/(N-1)+1/v$, $y=v$ have $F_g-C_gt^{2-2g}$ formally regular in $\\v'",
+    "arxiv:2612.09808: problem: Degree bounds alone give formal regularity in $\\varepsilon$. Holomorphicity requires analytic hypotheses, and holomorphicity in $t$ also requires descent (Theorems 1.1, 2.1).",
+    "arxiv:2612.09808: problem: The regular-vacuum identity assumes a transverse ordinary node in the dense torus, good framing and conifold-adapted polarization (Theorems 1.3, 4.1).",
+    "arxiv:2612.11623.method: 'A curve $B\\to\\overline{\\mathcal M}_g$ through a general point is made, after base change and stable reduction, into a fa' -> 'A curve $B\\to\\overline{\\mathcal M}_g$ through a general point is made, after base change and stable reduction, into a fa'",
+    "arxiv:2612.11623: problem: Proposition 2.8 sums over nontrivial inertia on the fibre. A branch stabilizer can act trivially there (§2, Definition 2.2).",
+    "arxiv:2612.08882.takeaway: 'Rational cohomology ring and mixed Hodge structure of the space of GIT-stable plane quartics, and maps to equations, mod' -> 'Rational cohomology ring and mixed Hodge structure of the space of GIT-stable plane quartics, and maps induced by quotie'",
+    "arxiv:2612.08882.result: '$H^*(U/\\mathbb C^\\times)$ is nonzero exactly in degrees 0, 2, 4, 7, 9, 11, 12, 14, 16, generated by $a\\in H^2$, $k_7,k'\\' -> '$H^*(U/\\mathbb C^\\times)$ is nonzero exactly in degrees 0, 2, 4, 7, 9, 11, 12, 14, 16, generated by $a\\in H^2$, $k_7,k'\\'",
+    "arxiv:2612.08882.method: 'Leray spectral sequences of the quotient and orbit maps, with the moduli ring and equivariant Euler class from [Dolgikh–' -> 'Leray spectral sequences of the quotient maps, using orbit pullbacks as edge maps and the moduli ring and equivariant Eu'",
+    "arxiv:2612.08882: problem: Only the orbit in the equation space $U$ reaches the degree-five generator. The projective orbit pullback vanishes in positive degrees (Theorem B(3)–(4)).",
+    "arxiv:2612.08882: problem: The Leray sequences are for quotient maps. Orbit pullbacks are edge maps (§1, Strategy of the proofs, and §3.3).",
+    "arxiv:2612.10076.result: 'Theorem 0.6: for dualizable abelian fibrations, convolution purity gives a multiplicative decomposition. Theorem 0.7: if' -> 'Theorem 0.6: for dualizable abelian fibrations, convolution purity gives a multiplicative decomposition. Theorem 0.7 giv'",
+    "arxiv:2612.10076.method: 'Dualizable abelian fibrations with Arinkin's Poincaré sheaf; purity of the convolution object, proved via deformation qu' -> 'Dualizable abelian fibrations with Arinkin's Poincaré sheaf; purity of the convolution object, proved via deformation qu'",
+    "arxiv:2612.10076.context: 'Also gives an explicit presentation for homogeneous singularities, enhancing [Oblomkov–Yun](https://arxiv.org/abs/1710.0' -> 'Also gives an explicit cohomology ring presentation for $x^p-y^q=0$ with $p,q$ coprime, enhancing [Oblomkov–Yun](https:/'",
+    "arxiv:2612.10076: problem: Theorem 0.7 assumes a flat projective family over a connected complex manifold. Theorem 0.8 excludes repeated factors (§0.3.2), and Theorem 0.9 uses rational coefficients.",
+    "arxiv:2612.10076: problem: Convolution purity replaces only Axioms C+ and D. Axioms A, B and C are still required (Theorem 2.4).",
+    "arxiv:2612.10076: problem: The presentation concerns $x^p-y^q=0$ for coprime positive $p,q$ (§6, Theorem 6.13), not arbitrary homogeneous singularities.",
+    "arxiv:2612.10126.takeaway: 'Motivic classes of generating lattices, chains, flags of split plane branches are integral polynomials in $\\mathbb L$ fi' -> 'Motivic classes of generating lattices, invariant chains, admissible flags of split plane branches are integral polynomi'",
+    "arxiv:2612.10126.result: 'Theorem 1.1: for each multiplicity sequence $\\underline\\mu$ and $n\\ge1$ there is $\\mathcal P_{\\underline\\mu,n}\\in\\mathbb' -> 'Theorem 1.1: for each multiplicity sequence $\\underline\\mu$ and $n\\ge1$ there is $\\mathcal P_{\\underline\\mu,n}\\in\\mathbb'",
+    "arxiv:2612.10126: problem: Theorem 1.3 records admissible-flag length in a third variable $a$. Theorem 1.1’s two-variable polynomial sets $a=0$. The chains are invariant (§1).",
+    "hexagon:2612.00643.result: 'Theorem 1.2: for $C\\subset\\mathcal A_g$, $g\\ge3$, over $\\overline{\\mathbb Q}$ in no proper special subvariety, $C$ has f' -> 'Theorem 1.2 gives finiteness on an irreducible Hodge-generic curve $C\\subset\\mathcal A_g$ over $\\overline{\\mathbb Q}$, $'",
+    "hexagon:2612.00643.context: 'Earlier unconditional results of Daw–Orr, Bhatta and Papas needed the Baily–Borel closure of $C$ to meet the boundary; f' -> 'Earlier unconditional results of Daw–Orr, Bhatta and Papas needed the Baily–Borel closure of $C$ to meet the boundary. F'",
+    "hexagon:2612.00643: problem: “Type” means the symplectic conjugacy class of the algebra generated by Rosati-symmetric endomorphisms, potentially smaller than the full endomorphism algebra (§1.1, Theorem 1.2).",
+    "hexagon:2612.00643: problem: “Special smooth curves” misleads. Daw–Papas assume smoothness and a prescribed product point for the elliptic-cube result (discussion after Theorem 1.1(a)).",
+    "hexagon:2612.00646.takeaway: 'Mumford–Tate discriminants of points of $\\mathcal A_g(\\overline{\\mathbb Q})$ are bounded polynomially in degree and Falt' -> 'Mumford–Tate discriminants in $\\mathcal A_g(\\overline{\\mathbb Q})$ are polynomially bounded in degree and Faltings heigh'",
+    "hexagon:2612.00646.result: 'Theorem 1.1: the Mumford–Tate discriminant $\\Delta(s)$ is bounded polynomially in $[\\mathbb Q(s):\\mathbb Q]$ and $h_F(A_' -> 'Theorem 1.1: the Mumford–Tate discriminant $\\Delta(s)$ is bounded polynomially in $[\\mathbb Q(s):\\mathbb Q]$ and $h_F(A_'",
+    "hexagon:2612.00646.method: 'After a bounded extension, Deligne's absolute Hodge theorem puts the $\\ell$-adic Galois image in $\\mathrm{MT}(A_s)(\\math' -> 'After a bounded extension, Deligne's absolute Hodge theorem puts the $\\ell$-adic Galois image in $\\mathrm{MT}(A_s)(\\math'",
+    "hexagon:2612.00646: problem: The counting theorem allows complex curves, but the height reduction and boundary finiteness require curves defined over a number field (Theorem 1.2, Corollaries 1.3, 1.5).",
+    "hexagon:2612.00646: problem: The tame extension and self-dual Lie lattice argument requires $\\ell>\\ell_0(g)$. Small primes are handled separately (§1.4, Lemma 3.1).",
+    "hexagon:2612.00698.result: 'Theorem 1.1: over a dense open of the moduli of primitively polarized complex K3 surfaces of genus 5 (resp. 6), monodrom' -> 'Theorem 1.1: over a dense open of the moduli of primitively polarized complex K3 surfaces of genus 5 (resp. 6), monodrom'",
+    "hexagon:2612.00698.method: 'Harris's method: K3s as quadric sections of a threefold $V$ with $-K_V=2H$; two hyperplane sections give del Pezzos meet' -> 'Harris's method: K3s as quadric sections of a threefold $V$ with $-K_V=2H$; two hyperplane sections give del Pezzos meet'",
+    "hexagon:2612.00698: problem: Theorem 1.2 takes the finite cover from the normalization of the closure of the integral rational nodal locus. Inertia concerns this extension.",
+    "hexagon:2612.00698: problem: Irreducibility requires excluding the diagonal of identical sections. The simple collision is at a general cuspidal point (§1, Corollary 3.3).",
+    "hexagon:2612.00619.result: 'Theorem 1.1: for projective $W/\\mathbb Q$ there are smooth projective $Y$ (a hypersurface of any large degree), very amp' -> 'Theorem 1.1: for projective $W/\\mathbb Q$ one can choose a smooth projective hypersurface $Y$ of any sufficiently large '",
+    "hexagon:2612.00619: problem: Theorem 7.1 is over $\\mathbb Q$, unlike the line-scheme theorem over any infinite field. The inclusion induces an isomorphism of stacks. Theorem 1.1 uses a stack fibre.",
+    "arxiv:2612.09614.result: 'Theorem 0.1: $(\\pi_J)_*\\mathcal U^{\\mathrm{up}}(\\mathbf q)=\\mathcal U(\\mathbf q)(\\mathcal A+\\mathcal W(\\mathbf q))^{\\oti' -> 'For $2g-2+|I|>0$ and $G\\subseteq S_I$ preserving $\\mathbf q$, Theorem 0.1 gives $(\\pi_J)_*\\mathcal U^{\\mathrm{up}}(\\math'",
+    "arxiv:2612.09614.context: 'Lee proved the ordinary K-theoretic string and dilaton equations in all genera; earlier permutation-equivariant versions' -> 'Lee proved the ordinary K-theoretic string and dilaton equations in all genera; earlier permutation-equivariant versions'",
+    "arxiv:2612.09614: problem: Theorems 0.1–0.2 assume stable retained markings and $G$-invariant parameters (§0.1). The stable-map identities use coherent $G_0$ with the virtual sheaf (Theorem 0.3, §4.3).",
+    "arxiv:2612.09614: problem: Tang’s genus-one results concern balanced sectors for the point, not general genus-one permutation-equivariant equations (§0.2, §4.2).",
+    "arxiv:2612.09822.result: 'Theorem A: $Z[G(m,p,n)]=\\bigoplus_kV_k$, eigenspaces of conjugation by $\\mathrm{diag}(e^{2\\pi i/m},1,\\dots,1)$; each non' -> 'Theorem A: $Z[G(m,p,n)]=\\bigoplus_kV_k$, eigenspaces of conjugation by $\\mathrm{diag}(e^{2\\pi i/m},1,\\dots,1)$; with $k\\'",
+    "arxiv:2612.09822: problem: Theorem A concerns central reflection sums, not individual reflections. Theorem B rescales operators on eigenspaces, but only the unscaled $V_0$ enters Theorem C (Remark 4.6).",
+    "arxiv:2612.09716.takeaway: 'Differential operators on the Farahat–Higman algebra implement cup products in $H^*(\\mathrm{Hilb}^n(\\mathbb A^2))$ for a' -> 'Differential operators on the graded Farahat–Higman algebra implement cup products in $H^*(\\mathrm{Hilb}^n(\\mathbb A^2),'",
+    "arxiv:2612.09716: problem: The cup-product identification uses the graded Farahat–Higman algebra and its fixed-weight quotients, not the filtered algebra (§1, Theorem 5.1)."
+   ]
+  }
+ }
+}

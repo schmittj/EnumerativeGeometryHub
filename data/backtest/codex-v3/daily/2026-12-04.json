@@ -1,0 +1,582 @@
+{
+ "date": "2026-12-04",
+ "lede": "Among indecomposable complex ppavs of dimension $g\\ge4$, a positive-dimensional $\\Gamma_{00}$ base locus characterizes Jacobians. Symmetric F-nef divisors are nef on $\\overline{\\mathcal M}_{0,n}$ for $4\\le n\\le74$.",
+ "groups": [
+  {
+   "title": "The Jacobian locus",
+   "items": [
+    {
+     "id": "arxiv:2612.06158",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.06158",
+     "title": "The $Γ_{00}$ conjecture and hyperelliptic Jacobians",
+     "authors": [
+      "Samuel Grushevsky",
+      "Anatoli Shatsila"
+     ],
+     "date": "2026-12-04",
+     "categories": [
+      "math.AG"
+     ],
+     "comments": "",
+     "journal_ref": "",
+     "story": "schottky-theta-base-loci",
+     "takeaway": "Grushevsky and Shatsila characterize Jacobians among indecomposable complex ppavs of dimension $g\\ge4$ by the presence of a curve in $\\operatorname{Bs}(\\Gamma_{00})$.",
+     "result": "Here $\\Gamma_{00}$ consists of sections of $2\\Theta$ vanishing to order at least four at the origin. The authors also show that $A$ is a Jacobian precisely when some nondegenerate irreducible curve in $\\mathbb P(T_0A)$ parametrizes generically reducible Gauss divisors. The hyperelliptic Jacobians are exactly those with Seshadri constant $\\epsilon(A,\\Theta)<2$.",
+     "method": "A curve in the reduced base locus need not itself be a summand of $\\Theta$. Varying theta translates produces a curve $C$ with $\\Theta=C+Y$. When the base locus contains a surface, a second proof bounds the rank of a matrix of Kummer relations by two.",
+     "context": "The curve summand gives the Jacobian by [Schreieder’s criterion](https://arxiv.org/abs/1409.3134). [Nishimura’s withdrawn AI-generated manuscript](https://hexagonmath.org/abs/2612.00275v1) also claimed the surface case. Grushevsky and Shatsila credit ChatGPT 6 Astra with proof ideas and say they wrote the text themselves.",
+     "kind": "theorem",
+     "authorship": "ai-assisted",
+     "evidence": "The ideas of these proofs were discovered by the two of us independently in conversations with AI.",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "parallel",
+       "target": "hexagon:2612.00275",
+       "note": "Both address the surface criterion. Grushevsky and Shatsila also handle curves."
+      },
+      {
+       "type": "uses",
+       "target": "https://arxiv.org/abs/1409.3134",
+       "note": "A curve summand of the theta divisor identifies the Jacobian."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Nef cones of stable curves",
+   "items": [
+    {
+     "id": "hexagon:2612.00361",
+     "source": "Hexagon",
+     "url": "https://hexagonmath.org/abs/2612.00361v1",
+     "title": "The symmetric F-conjecture through 74 markings",
+     "authors": [
+      "Maksym Fedorchuk"
+     ],
+     "date": "2026-12-03",
+     "categories": [
+      "math.AG"
+     ],
+     "comments": "",
+     "journal_ref": null,
+     "story": "symmetric-f-conjecture",
+     "takeaway": "For $4\\le n\\le74$, graph weightings prove nefness of $S_n$-invariant F-nef divisors on $\\overline{\\mathcal M}_{0,n}$ by certifying boundary effectivity under every attaching map.",
+     "result": "Via the Gibney–Keel–Morrison bridge theorem, Fedorchuk’s manuscript deduces the F-conjecture on $\\overline{\\mathcal M}_g$ for $2\\le g\\le74$ in characteristic different from two. For arbitrary positive integers $d,w,x,y,z$, every symmetric F-nef divisor on $\\overline{\\mathcal M}_{0,15d+w+x+y+z}$ pulls back to an effective boundary class on $\\overline{\\mathcal M}_{0,9}$ along the attaching map for $(d,2d,3d,4d,5d,w,x,y,z)$.",
+     "method": "Merging equal parts leaves 17,022 strict partitions of lengths nine through eleven beyond the known cases. Linear programming finds edge weights on complete graphs. Exact integer arithmetic verifies that each cut inequality follows from a nonnegative rational combination of symmetric F-inequalities.",
+     "context": "[Fedorchuk and Mellit](https://arxiv.org/abs/2507.12434) proved the symmetric case through $n=44$ using the strong F-conjecture on $\\overline{\\mathcal M}_{0,8}$. The partition $(1,2,\\ldots,9)$ of $45$ is the smallest one their reduction leaves untreated.",
+     "kind": "theorem",
+     "authorship": "ai-generated",
+     "evidence": "Hexagon: authorship mode “no-human-author-claimed”; tools: OpenAI ChatGPT Astra 6.2",
+     "human_understanding": "all",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "extends",
+       "target": "https://arxiv.org/abs/2507.12434",
+       "note": "Raises the symmetric bound from 44 to 74 by treating strict partitions directly."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Attractor Donaldson–Thomas invariants",
+   "items": [
+    {
+     "id": "arxiv:2612.05298",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.05298",
+     "title": "Refined attractor Donaldson--Thomas invariants of quiver models for local toric del Pezzo surfaces and local $\\mathrm{PdP}_2$",
+     "authors": [
+      "Yexu Xing"
+     ],
+     "date": "2026-12-04",
+     "categories": [
+      "math.AG",
+      "math.RT"
+     ],
+     "comments": "",
+     "journal_ref": "",
+     "story": "local-toric-attractor-dt",
+     "takeaway": "For the chosen quivers of smooth toric del Pezzo surfaces, Xing proves refined attractor DT vanishing outside vertex simples and positive diagonal multiples.",
+     "result": "For $S=\\mathbb P^2,\\mathbb F_0,\\mathbb F_1,\\mathrm{dP}_2,\\mathrm{dP}_3$, the unframed integer invariants are $\\Omega_*(e_i)=1$ and $\\Omega_*(n\\delta)=-y^3-b_2(S)y-y^{-1}$ for $n\\ge1$, where $\\delta$ is the all-ones vector. The weak $\\mathrm{PdP}_2$ model has the same formulas with $b_2=3$ and two additional families with value $-y$, at $n\\delta+e_1+e_3$ and $n\\delta+e_2+e_4+e_5$ for $n\\ge0$.",
+     "method": "Xing perturbs attractor stability to force a common cut on stable factors, then applies a dimension bound. Comparing stack series under deformation to $\\mathrm{dP}_2$ traces the extra terms to odd-length nilpotent chains in an oriented two-cycle.",
+     "context": "Xing confirms [Mozgovoy and Pioline’s Conjectures 6.3–6.5 and 6.8](https://arxiv.org/pdf/2012.14358). For $\\mathrm{PdP}_2$, [Beaujard, Manschot and Pioline](https://arxiv.org/pdf/2004.14466) had suggested the same vanishing as for $\\mathrm{dP}_2$ after equation (C.7). The two models share a skew Euler form.",
+     "kind": "theorem",
+     "authorship": "ai-assisted",
+     "evidence": "The author used OpenAI Codex to explore proof strategies, check calculations and references, draft and revise the manuscript, and prepare the quiver diagrams.",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "answers",
+       "target": "https://arxiv.org/pdf/2012.14358",
+       "note": "Computes the predicted attractor spectra, including both extra families for the weak surface."
+      },
+      {
+       "type": "counterexample",
+       "target": "https://arxiv.org/pdf/2004.14466",
+       "note": "Two families escape the vanishing suggested after equation (C.7)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hilbert schemes and Hurwitz numbers",
+   "items": [
+    {
+     "id": "arxiv:2612.06115",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.06115",
+     "title": "Refined $b$-conjecture, Hurwitz theory and Hilbert schemes",
+     "authors": [
+      "Sergey Mozgovoy"
+     ],
+     "date": "2026-12-04",
+     "categories": [
+      "math.AG",
+      "math.CO"
+     ],
+     "comments": "22 pages",
+     "journal_ref": "",
+     "story": "jack-positivity-hilbert-schemes",
+     "takeaway": "On $\\operatorname{Hilb}^n(\\mathbb A^2)$, Mozgovoy proves two-parameter integrality for normalized equivariant cup products and connected correlators, and conjectures coefficientwise positivity.",
+     "result": "In the basis $p_\\lambda/z_\\lambda$, the structure constants and normalized connected correlators lie in $\\mathbb Z[b,e]$ for $b=t_1+t_2$ and $e=-t_1t_2$. Setting $e=b+1$ recovers the Jack connection and hypermap coefficients at three points. At $t_2=-1$, tautological cup-product operators give disconnected weighted $b$-Hurwitz numbers as signed matrix coefficients.",
+     "method": "Classes supported on the punctual Hilbert scheme give an integral dual basis. For connected correlators, a logarithmic derivative on $\\mathbb P^2$ isolates one torus fixed point while preserving integrality.",
+     "context": "The specialization recovers [Ben Dali’s matching–Jack integrality](https://arxiv.org/abs/2203.14879). For [Chapuy and Dołęga’s weighted numbers](https://arxiv.org/abs/2004.07824), the tautological action gives a geometric counterpart to the [Jucys–Murphy approach of Fesler, Hahn, Karev and Markwig](https://arxiv.org/abs/2508.06188).",
+     "kind": "theorem",
+     "authorship": "ai-assisted",
+     "evidence": "An LLM was used for exploratory discussions and editorial assistance",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "extends",
+       "target": "https://arxiv.org/abs/2203.14879",
+       "note": "Specializing the cup-product coefficients recovers one-parameter integrality."
+      },
+      {
+       "type": "uses",
+       "target": "https://arxiv.org/abs/2004.07824",
+       "note": "Realizes the weighted deformation of Hurwitz numbers by tautological operators."
+      },
+      {
+       "type": "parallel",
+       "target": "https://arxiv.org/abs/2508.06188",
+       "note": "Both develop operator descriptions of deformed Hurwitz numbers."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Conformal blocks on stable curves",
+   "items": [
+    {
+     "id": "arxiv:2612.05264",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.05264",
+     "title": "Three-Point Conformal Blocks in Type $A$ via Theta Bases and Laurent Phenomenon Algebras",
+     "authors": [
+      "Jiarui Fei"
+     ],
+     "date": "2026-12-04",
+     "categories": [
+      "math.AG",
+      "math.AC",
+      "math.CO",
+      "math.RT"
+     ],
+     "comments": "43 pages, comments are welcome",
+     "journal_ref": "",
+     "story": "conformal-blocks-toric-degenerations",
+     "takeaway": "For $\\mathrm{SL}_N$ with $N\\ge2$, Fei computes conformal block ranks on stable pointed complex curves of any genus by counting lattice points in glued cones.",
+     "result": "For each ordered triple of dominant integral weights, one theta basis of tensor invariants respects every level. For $N\\ge4$ each basis vector enters at level $\\max\\{x,x-y,x-u\\}$ in integral affine coordinates. All three bounds are necessary already for weights $(4\\rho,4\\rho,4\\rho)$ at level $4N-3$, with $\\rho$ the half-sum of positive roots.",
+     "method": "For $N\\ge3$, tropicalizing Pfaffians on a mirror built from the half-spin cone gives vanishing orders along the vacuum divisor. Matching dual weights across internal edges of a trivalent graph at a common level yields a normal Gorenstein toric degeneration.",
+     "context": "Fei refines [Manon’s factorization degeneration](https://arxiv.org/abs/0910.0577), toric for $\\mathrm{SL}_2$, to a toric model in all type $A$ ranks. [Manon’s $\\mathrm{SL}_3$ construction](https://arxiv.org/abs/1206.2535) also gives polyhedral counting rules.",
+     "kind": "theorem",
+     "authorship": "ai-assisted",
+     "evidence": "The author used ChatGPT 6.0 to explore proof arguments and revise the exposition.",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "uses",
+       "target": "https://arxiv.org/abs/0910.0577",
+       "note": "The glued cone gives a second flat degeneration of the factorization algebra."
+      },
+      {
+       "type": "overlaps",
+       "target": "https://arxiv.org/abs/1206.2535",
+       "note": "Both give toric degenerations and polyhedral dimension formulas in rank two."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adjacent": [
+  {
+   "id": "hexagon:2612.00275",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.00275v1",
+   "title": "A proof of the van Geemen-van der Geer conjecture on the base locus of $\\Gamma_{00}$",
+   "authors": [
+    "Ryo Nishimura"
+   ],
+   "line": "[withdrawn] Withdrawn. Claimed the Jacobian criterion for indecomposable complex ppavs ($g\\ge4$) with a base surface."
+  },
+  {
+   "id": "arxiv:2612.05309",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.05309",
+   "title": "On the generalized Franchetta conjecture for double EPW sextics",
+   "authors": [
+    "Robert Laterveer"
+   ],
+   "line": "Generically defined rational Chow classes inject into cohomology in codimensions three and four."
+  },
+  {
+   "id": "arxiv:2612.04754",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.04754",
+   "title": "Topological 5d $\\mathcal{N} = 2$ Gauge Theory with Surface Operators: From a Surface Unknot Detector, to ECH = HM = HF, and $A_\\infty$-n-categories of Knots and Branes",
+   "authors": [
+    "Arif Er",
+    "Meng-Chwan Tan"
+   ],
+   "line": "The proposed Casson-type invariant counts Lagrangian intersections in parabolic Higgs moduli."
+  },
+  {
+   "id": "arxiv:2612.05084",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.05084",
+   "title": "Refinements of Bernstein-Kushnirenko estimate after Philippon and Sombra",
+   "authors": [
+    "Pinaki Mondal"
+   ],
+   "line": "Toric intersection products account for roots at infinity and non-isolated components."
+  },
+  {
+   "id": "arxiv:2612.04977",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.04977",
+   "title": "Rational Hodge splitting and Galois uniqueness for a Hulek-Verrill threefold",
+   "authors": [
+    "Yan Xiao",
+    "Zongai Wu"
+   ],
+   "line": "At $\\varphi=-1/7$, two crossing subfamilies induce a splitting into rational Hodge planes."
+  },
+  {
+   "id": "hexagon:2612.00359",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.00359v1",
+   "title": "Alien Hodge Motives II: Unitarity, Temperedness and the Hodge-Type Standard Conjecture",
+   "authors": [
+    "Vincent Liu"
+   ],
+   "line": "On generic automorphic summands, temperedness controls positivity of basic-locus intersection forms."
+  },
+  {
+   "id": "hexagon:2612.00362",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.00362v1",
+   "title": "Alien Hodge Motives IV: Spectral Transfer and the Hodge Standard Conjecture in Positive Characteristic",
+   "authors": [
+    "Vincent Liu"
+   ],
+   "line": "Liftable correspondences transfer positivity to algebraic classes on smooth cubic fourfolds in positive characteristic."
+  },
+  {
+   "id": "hexagon:2612.00360",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.00360v1",
+   "title": "Alien Hodge Motives III: Motivic Unification",
+   "authors": [
+    "Vincent Liu"
+   ],
+   "line": "For primitive Tate classes, finite-place data alone cannot decide positivity in rank at least four."
+  },
+  {
+   "id": "hexagon:2612.00291",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.00291v2",
+   "title": "The Piggy Bank Theorem: integral Hodge classes on Fermat varieties at the primes that do not divide the degree, for every degree and every dimension, and for their products",
+   "authors": [
+    "Rafael Amichis Luengo"
+   ],
+   "line": "For the degree-$m$ join correspondence, $\\Gamma^t\\circ\\Gamma=-m$ on tensor products of primitive middle cohomology."
+  }
+ ],
+ "revisions": [],
+ "triage": [
+  {
+   "id": "arxiv:2612.04424",
+   "tier": "out",
+   "why": "Four-manifold gauge partition functions and torsion backgrounds"
+  },
+  {
+   "id": "arxiv:2612.04433",
+   "tier": "out",
+   "why": "Arithmetic point counts and weak approximation"
+  },
+  {
+   "id": "arxiv:2612.04784",
+   "tier": "out",
+   "why": "Recursive graph width parameters"
+  },
+  {
+   "id": "arxiv:2612.04806",
+   "tier": "out",
+   "why": "Classification of irregular surfaces via irrational pencils"
+  },
+  {
+   "id": "arxiv:2612.04852",
+   "tier": "out",
+   "why": "Exotic smooth structures and symplectic configurations"
+  },
+  {
+   "id": "arxiv:2612.04977",
+   "tier": "adjacent",
+   "why": "Special Hodge splitting in a Calabi–Yau family"
+  },
+  {
+   "id": "arxiv:2612.05084",
+   "tier": "adjacent",
+   "why": "Toric intersection theory for polynomial systems"
+  },
+  {
+   "id": "arxiv:2612.05189",
+   "tier": "out",
+   "why": "Sums of squares of ternary forms"
+  },
+  {
+   "id": "arxiv:2612.05264",
+   "tier": "core",
+   "why": "Conformal block ranks on stable pointed curves"
+  },
+  {
+   "id": "arxiv:2612.05298",
+   "tier": "core",
+   "why": "Refined quiver DT invariants for local surfaces"
+  },
+  {
+   "id": "arxiv:2612.05309",
+   "tier": "adjacent",
+   "why": "Generically defined Chow classes on hyperkähler fourfolds"
+  },
+  {
+   "id": "arxiv:2612.05428",
+   "tier": "out",
+   "why": "Digit patterns of integer divisors"
+  },
+  {
+   "id": "arxiv:2612.05676",
+   "tier": "out",
+   "why": "Logarithmic derivations of hyperplane arrangements"
+  },
+  {
+   "id": "arxiv:2612.05987",
+   "tier": "out",
+   "why": "Horizontal KdV cohomology without intersection numbers"
+  },
+  {
+   "id": "arxiv:2612.05994",
+   "tier": "out",
+   "why": "Cyclicity of central division algebras"
+  },
+  {
+   "id": "arxiv:2612.06103",
+   "tier": "out",
+   "why": "Classification of commuting rational dynamical systems"
+  },
+  {
+   "id": "arxiv:2612.06104",
+   "tier": "out",
+   "why": "Ambient birational extensions of K3 automorphisms"
+  },
+  {
+   "id": "arxiv:2612.06115",
+   "tier": "core",
+   "why": "Equivariant Hilbert scheme intersections and weighted Hurwitz numbers"
+  },
+  {
+   "id": "arxiv:2612.06146",
+   "tier": "out",
+   "why": "Inverse problem for elasticity tensors"
+  },
+  {
+   "id": "arxiv:2612.06158",
+   "tier": "core",
+   "why": "Theta base loci characterize the Jacobian locus"
+  },
+  {
+   "id": "arxiv:2612.06174",
+   "tier": "out",
+   "why": "Neural network realization spaces for singularities"
+  },
+  {
+   "id": "arxiv:2612.06212",
+   "tier": "out",
+   "why": "Mean curvature inequalities for embedded surfaces"
+  },
+  {
+   "id": "arxiv:2612.04754",
+   "tier": "adjacent",
+   "why": "Knot invariants from parabolic Higgs moduli"
+  },
+  {
+   "id": "arxiv:2612.06085",
+   "tier": "out",
+   "why": "Singularity reconstruction from five-dimensional gauge data"
+  },
+  {
+   "id": "arxiv:2612.06200",
+   "tier": "out",
+   "why": "Neural network optimization under rescaling"
+  },
+  {
+   "id": "hexagon:2612.00367",
+   "tier": "out",
+   "why": "Reconstruction of plane equations in fixed coordinates"
+  },
+  {
+   "id": "hexagon:2612.00371",
+   "tier": "out",
+   "why": "Music theory, graph invariants and arithmetic uniformization"
+  },
+  {
+   "id": "hexagon:2612.00370",
+   "tier": "out",
+   "why": "General proof assistant and categorical foundations"
+  },
+  {
+   "id": "hexagon:2612.00368",
+   "tier": "out",
+   "why": "Extremal node construction on a single surface"
+  },
+  {
+   "id": "hexagon:2612.00365",
+   "tier": "out",
+   "why": "Geometric representation theory of spherical varieties"
+  },
+  {
+   "id": "hexagon:2612.00362",
+   "tier": "adjacent",
+   "why": "Intersection forms on algebraic cycles in positive characteristic"
+  },
+  {
+   "id": "hexagon:2612.00361",
+   "tier": "core",
+   "why": "Nef cones of moduli spaces of stable curves"
+  },
+  {
+   "id": "hexagon:2612.00360",
+   "tier": "adjacent",
+   "why": "Positivity of intersection forms on primitive Tate classes"
+  },
+  {
+   "id": "hexagon:2612.00359",
+   "tier": "adjacent",
+   "why": "Basic-locus intersection matrices on Shimura varieties"
+  },
+  {
+   "id": "hexagon:2612.00320",
+   "tier": "out",
+   "why": "Degree bounds for polynomial positivity certificates"
+  },
+  {
+   "id": "hexagon:2612.00304",
+   "tier": "out",
+   "why": "Nash equilibrium bounds in finite games"
+  },
+  {
+   "id": "hexagon:2612.00294",
+   "tier": "out",
+   "why": "Maximum equilibrium count in three-player games"
+  },
+  {
+   "id": "hexagon:2612.00291",
+   "tier": "adjacent",
+   "why": "Chow correspondences and integral Hodge classes on Fermat varieties"
+  },
+  {
+   "id": "hexagon:2612.00283",
+   "tier": "out",
+   "why": "Differential topology of fold maps"
+  },
+  {
+   "id": "hexagon:2612.00275",
+   "tier": "adjacent",
+   "why": "Withdrawn parallel claim about the Jacobian locus"
+  },
+  {
+   "id": "hexagon:2612.00268",
+   "tier": "out",
+   "why": "Polynomial invariants of power sums"
+  },
+  {
+   "id": "hexagon:2612.00262",
+   "tier": "out",
+   "why": "Arithmetic of finite braid group quotients"
+  },
+  {
+   "id": "hexagon:2612.00260",
+   "tier": "out",
+   "why": "Profinite Galois actions on genus-zero fundamental groups"
+  },
+  {
+   "id": "hexagon:2612.00257",
+   "tier": "out",
+   "why": "Effective descent of families and abelian schemes"
+  },
+  {
+   "id": "arxiv:2609.10148",
+   "tier": "out",
+   "why": "Unrelated sumset withdrawal, author name mismatch"
+  },
+  {
+   "id": "arxiv:2611.20013",
+   "tier": "out",
+   "why": "Analytic degree of Toda equations, author name mismatch"
+  }
+ ],
+ "new_stories": {
+  "schottky-theta-base-loci": {
+   "title": "Theta base loci and the Schottky problem",
+   "summary": "Which conditions on theta linear systems and their base loci characterize Jacobians and hyperelliptic Jacobians among indecomposable principally polarized abelian varieties?"
+  },
+  "symmetric-f-conjecture": {
+   "title": "The symmetric F-conjecture and nef cones",
+   "summary": "When does testing symmetric divisors on F-curves suffice for nefness on $\\overline{\\mathcal M}_{0,n}$, and what bounds follow for $\\overline{\\mathcal M}_g$?"
+  },
+  "local-toric-attractor-dt": {
+   "title": "Attractor invariants of local toric surfaces",
+   "summary": "Which dimension vectors support refined attractor DT invariants for quivers with potential of local toric surfaces, and how does the support change under deformation?"
+  },
+  "jack-positivity-hilbert-schemes": {
+   "title": "Jack positivity and Hilbert scheme correlators",
+   "summary": "Do equivariant cup products and connected correlators on Hilbert schemes of the plane give coefficientwise positive refinements of the matching–Jack and $b$-conjectures?"
+  },
+  "conformal-blocks-toric-degenerations": {
+   "title": "Toric degenerations of conformal block algebras",
+   "summary": "How can bases compatible with the level filtration turn factorization into toric degenerations and lattice-point formulas for conformal block ranks?"
+  }
+ },
+ "meta": {
+  "model": "GPT-6.3 Astra",
+  "engine": "codex",
+  "seconds": 301,
+  "exit": 0,
+  "warnings": [],
+  "candidates": 44,
+  "collector_errors": [],
+  "job": ".work/jobs/codex-2026-12-04-20261216-181219"
+ }
+}

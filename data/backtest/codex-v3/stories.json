@@ -1,0 +1,367 @@
+{
+ "gv-gw-local-curves": {
+  "title": "GV/GW correspondence for local curves",
+  "summary": "When do Maulik–Toda invariants of rank-two bundles with canonical determinant agree with local Gromov–Witten theory, and how do they vary with the bundle?",
+  "created": "2026-12-03"
+ },
+ "del-pezzo-sheaf-poincare": {
+  "title": "Poincaré polynomials of del Pezzo sheaf moduli",
+  "summary": "How does anticanonical degree control the cohomology of moduli of pure one-dimensional sheaves and the normalized BPS invariants of local del Pezzo surfaces?",
+  "created": "2026-12-03"
+ },
+ "msw-compact-cy3": {
+  "title": "MSW invariants of compact Calabi–Yau threefolds",
+  "summary": "Can wall-crossing determine enough rank-zero Donaldson–Thomas invariants to test S-duality and reconstruct the predicted modular or mock modular series at each D4 charge?",
+  "created": "2026-12-03"
+ },
+ "orbifold-quantum-semisimplicity": {
+  "title": "Semisimplicity for orbifold surfaces",
+  "summary": "Which rational surfaces with quotient singularities have generically semisimple big quantum cohomology on their canonical stacks, as predicted by the orbifold Dubrovin conjecture?",
+  "created": "2026-12-03"
+ },
+ "grassmannian-quantum-mirrors": {
+  "title": "Grassmannian quantum cohomology from mirror critical loci",
+  "summary": "How do Laurent polynomial and cluster charts recover the entire quantum cohomology ring when critical points fall outside a chosen torus?",
+  "created": "2026-12-03"
+ },
+ "dt-pt-m5-index": {
+  "title": "Vertex formulas for the M5-brane index",
+  "summary": "Do Donaldson–Thomas and stable-pair vertices on three-space compute the giant graviton expansions of the six-dimensional superconformal index?",
+  "created": "2026-12-03"
+ },
+ "schottky-theta-base-loci": {
+  "title": "Theta base loci and the Schottky problem",
+  "summary": "Which conditions on theta linear systems and their base loci characterize Jacobians and hyperelliptic Jacobians among indecomposable principally polarized abelian varieties?",
+  "created": "2026-12-04"
+ },
+ "symmetric-f-conjecture": {
+  "title": "The symmetric F-conjecture and nef cones",
+  "summary": "When does testing symmetric divisors on F-curves suffice for nefness on $\\overline{\\mathcal M}_{0,n}$, and what bounds follow for $\\overline{\\mathcal M}_g$?",
+  "created": "2026-12-04"
+ },
+ "local-toric-attractor-dt": {
+  "title": "Attractor invariants of local toric surfaces",
+  "summary": "Which dimension vectors support refined attractor DT invariants for quivers with potential of local toric surfaces, and how does the support change under deformation?",
+  "created": "2026-12-04"
+ },
+ "jack-positivity-hilbert-schemes": {
+  "title": "Jack positivity and Hilbert scheme correlators",
+  "summary": "Do equivariant cup products and connected correlators on Hilbert schemes of the plane give coefficientwise positive refinements of the matching–Jack and $b$-conjectures?",
+  "created": "2026-12-04"
+ },
+ "conformal-blocks-toric-degenerations": {
+  "title": "Toric degenerations of conformal block algebras",
+  "summary": "How can bases compatible with the level filtration turn factorization into toric degenerations and lattice-point formulas for conformal block ranks?",
+  "created": "2026-12-04"
+ },
+ "rationality-low-genus-curves": {
+  "title": "Rationality of moduli of low-genus curves",
+  "summary": "Which coarse moduli spaces of smooth curves admit rational parametrizations via explicit quotients of canonical models?",
+  "created": "2026-12-07"
+ },
+ "nodal-petri-green": {
+  "title": "Nodal degenerations for Petri maps and syzygies",
+  "summary": "Which singular canonical curves detect Petri injectivity and Green vanishing under smoothing, and in which characteristics?",
+  "created": "2026-12-07"
+ },
+ "stable-graph-intersections": {
+  "title": "Intersections of stable-graph strata",
+  "summary": "When are intersections of closed strata in the moduli of stable curves irreducible, and how do graph contractions index their components?",
+  "created": "2026-12-07"
+ },
+ "torelli-hecke-intersections": {
+  "title": "Hecke intersections of the Torelli locus",
+  "summary": "Which Mumford–Tate groups occur on analytically dense sets of Jacobians, and how often do extra Hodge tensors appear in Hecke intersections?",
+  "created": "2026-12-07"
+ },
+ "minimal-classes-ppav": {
+  "title": "Minimal curve classes on special abelian varieties",
+  "summary": "On which loci of principally polarized abelian varieties is the minimal curve class integrally algebraic, and what multiples occur elsewhere?",
+  "created": "2026-12-07"
+ },
+ "prym-ordinarity-cyclic-covers": {
+  "title": "Ordinarity of Pryms of cyclic covers",
+  "summary": "How do the characteristic, the base curve’s $p$-rank and the cover degree govern torsion on Raynaud’s theta divisor and the $p$-rank of the Prym?",
+  "created": "2026-12-07"
+ },
+ "iwahori-supersingular-locus": {
+  "title": "Supersingular components at Iwahori level",
+  "summary": "How do the dimension and components of the supersingular locus in Siegel moduli vary with level and with the underlying abelian variety?",
+  "created": "2026-12-07"
+ },
+ "veronese-interpolation": {
+  "title": "Interpolation and counts for Veronese varieties",
+  "summary": "How many projective translates of a Veronese variety contain the expected number of general points, and how does the answer depend on characteristic?",
+  "created": "2026-12-07"
+ },
+ "conifold-gap": {
+  "title": "Conifold gaps in higher genus",
+  "summary": "Which spectral degenerations force all subleading poles to vanish in the geometric period, and when does the gap transfer to compact targets?",
+  "created": "2026-12-08"
+ },
+ "covering-genus-mg": {
+  "title": "Covering genus of curve moduli",
+  "summary": "How small can the genus of a moving curve through a general point of $\\overline M_g$ or a low-codimension subvariety be?",
+  "created": "2026-12-08"
+ },
+ "compactified-jacobian-perverse": {
+  "title": "Perverse splittings for compactified Jacobians",
+  "summary": "When does the perverse filtration split multiplicatively, and which cohomology rings survive changes of stability condition or passage to a family?",
+  "created": "2026-12-08"
+ },
+ "plane-branch-quot": {
+  "title": "Motivic Quot series of plane branches",
+  "summary": "Which local curve invariants determine the classes of normalization-module Quot schemes and flags, and how do elliptic Hall operators compute them?",
+  "created": "2026-12-08"
+ },
+ "permutation-equivariant-quantum-k": {
+  "title": "Permutation-equivariant quantum K-theory",
+  "summary": "How do pushforwards forgetting cycles of markings determine descendant Euler characteristics and their symmetric-group characters in higher genus?",
+  "created": "2026-12-08"
+ },
+ "k3-rational-curve-monodromy": {
+  "title": "Monodromy of rational curves on K3 surfaces",
+  "summary": "Does geometric monodromy realize every permutation of rational curves in a primitive linear system as the polarized K3 surface varies?",
+  "created": "2026-12-08"
+ },
+ "elliptic-triple-prym": {
+  "title": "Prym inversion for cyclic triple elliptic covers",
+  "summary": "How do Hermitian modular forms distinguish periods of smooth triple covers of elliptic curves and recover the branching and cube root?",
+  "created": "2026-12-08"
+ },
+ "unlikely-intersections-ag-curves": {
+  "title": "Unlikely intersections on curves in $\\mathcal A_g$",
+  "summary": "Which special loci meet a Hodge-generic curve only finitely often, and when can height estimates dispense with assumptions on degeneration?",
+  "created": "2026-12-08"
+ },
+ "pt-circle-independence": {
+  "title": "Circle independence of stable-pair indices",
+  "summary": "When do different circle actions on a Calabi–Yau fivefold give the same modified stable-pair series on their threefold fixed loci after exchanging Euler characteristics and equivariant weights?",
+  "created": "2026-12-09"
+ },
+ "hyperelliptic-hodge-rings": {
+  "title": "Hodge rings on hyperelliptic moduli",
+  "summary": "Which invariants of binary forms extend across the boundary of stable hyperelliptic curves as sections of powers of the Hodge line, and which come from Siegel modular forms?",
+  "created": "2026-12-09"
+ },
+ "equivariant-gamma-ii": {
+  "title": "Equivariant Gamma II for Fano varieties",
+  "summary": "How do group actions on primitive idempotents at fixed semisimple quantum parameters determine equivariant exceptional collections, especially when Euler eigenvalues coincide?",
+  "created": "2026-12-09"
+ },
+ "legendrian-secant-counts": {
+  "title": "Secant counts for Legendrian varieties",
+  "summary": "How does the number of secant lines through a general point constrain the degree of the dual of a Legendrian variety? Which bounds survive singularities?",
+  "created": "2026-12-09"
+ },
+ "tautological-chow-smooth-pointed": {
+  "title": "Tautological generation on $\\mathcal M_{g,n}$",
+  "summary": "For which pairs $(g,n)$ do the $\\psi$ and $\\kappa$ classes generate the entire rational Chow ring of smooth pointed curves?",
+  "created": "2026-12-10"
+ },
+ "admissible-a-stable-curves": {
+  "title": "Compactifications by admissible $A_r$-stable curves",
+  "summary": "Which open stacks of $A_r$-stable curves admit proper good moduli spaces, and when are those spaces schemes or projective?",
+  "created": "2026-12-10"
+ },
+ "torsion-packets": {
+  "title": "Torsion packets on curves",
+  "summary": "How many equivalence classes of size at least two under $P\\sim Q$ if $[P-Q]$ is torsion can a genus-$g$ curve carry? How large are their loci in $\\mathcal M_g$?",
+  "created": "2026-12-10"
+ },
+ "biran-lift-potentials": {
+  "title": "Disk potentials of Biran lifts",
+  "summary": "How do relative invariants and point descendants determine Maslov index two disk counts after lifting a Lagrangian from a symplectic divisor?",
+  "created": "2026-12-10"
+ },
+ "quantum-schubert-presentations": {
+  "title": "Quantum presentations for smooth Schubert varieties",
+  "summary": "Which smooth Fano Schubert varieties admit determinantal quantum relations that identify localized quantum cohomology with the Jacobi ring of a Lie-theoretic mirror?",
+  "created": "2026-12-10"
+ },
+ "hodge-atoms-irrationality": {
+  "title": "Irrationality via quantum multiplication",
+  "summary": "Which Hodge representations in generalized eigenspaces of quantum multiplication cannot occur on lower-dimensional blowup centers?",
+  "created": "2026-12-10"
+ },
+ "canonical-hyperplane-reconstruction": {
+  "title": "Reconstruction from canonical hyperplane sections",
+  "summary": "When do self-associated points determine a unique canonical curve, K3 surface or homogeneous linear section up to projective equivalence?",
+  "created": "2026-12-10"
+ },
+ "abelian-strata-picard": {
+  "title": "Picard groups of Abelian differential strata",
+  "summary": "When does the tautological line generate the rational Picard group of an open projectivized stratum? Which special loci account for additional divisor classes?",
+  "created": "2026-12-11"
+ },
+ "rank-two-instanton-integrals": {
+  "title": "Rank-two instanton integrals on surfaces",
+  "summary": "How do monopole contributions express virtual Segre numbers and instanton contributions to Vafa–Witten invariants in terms of Seiberg–Witten classes and Hilbert schemes?",
+  "created": "2026-12-11"
+ },
+ "hilbert-scheme-quasimodularity": {
+  "title": "Quasimodularity of Hilbert scheme integrals",
+  "summary": "Which tangent and tautological insertions give quasimodular series on Hilbert schemes of surface points? When do the series lie in Okounkov’s algebra of multiple $q$-zeta values?",
+  "created": "2026-12-11"
+ },
+ "curve-quot-cohomology": {
+  "title": "Tautological cohomology of Quot schemes on curves",
+  "summary": "Which relations present the cohomology of zero-dimensional Quot schemes in Atiyah–Bott generators, and how do these generators detect the perverse filtration of the support map?",
+  "created": "2026-12-11"
+ },
+ "rational-open-closed-maps": {
+  "title": "Rational structures in open–closed Floer theory",
+  "summary": "How do fields of definition of bounding cochains control descent of open–closed maps and comparison with algebraic rational structures on mirrors?",
+  "created": "2026-12-11"
+ },
+ "hilbert-plane-quantum-monodromy": {
+  "title": "Quantum monodromy of plane Hilbert schemes",
+  "summary": "How do wall operators and canonical bases describe local monodromy of the quantum connection of $\\operatorname{Hilb}^m(\\mathbb C^2)$ at roots of unity?",
+  "created": "2026-12-11"
+ },
+ "admissible-affine-coinvariants": {
+  "title": "Coinvariant bundles at admissible affine levels",
+  "summary": "For which genera and insertions do admissible affine vertex algebras give locally free coinvariants across the boundary, and how can one compute their ranks?",
+  "created": "2026-12-14"
+ },
+ "hypertree-cross-ratios": {
+  "title": "Hypertree cross-ratios on pointed rational curves",
+  "summary": "Which graphs recover a labeled configuration on $\\mathbb P^1$ from edge cross-ratios, and how large can exceptional fibers be?",
+  "created": "2026-12-14"
+ },
+ "virtual-cohomology-curve-moduli": {
+  "title": "Virtual first cohomology of curve moduli",
+  "summary": "When does $H^1$ vanish on every finite cover of $\\mathcal M_{g,n}$, and how far does vanishing extend to local systems?",
+  "created": "2026-12-14"
+ },
+ "effective-shimura-optima": {
+  "title": "Effective bounds for optimal subvarieties",
+  "summary": "How do degrees and defining equations control the total size of atypical intersections in Shimura varieties, and when can all optimal subvarieties be listed?",
+  "created": "2026-12-14"
+ },
+ "atypical-noether-lefschetz": {
+  "title": "Atypical Noether–Lefschetz intersections",
+  "summary": "Which Picard-rank jumps exceed the expected codimension in families of K3 surfaces, and how many optimal subvarieties cover them?",
+  "created": "2026-12-14"
+ },
+ "rational-maps-hypersurfaces": {
+  "title": "Rational curves on smooth hypersurfaces",
+  "summary": "How small can the ambient dimension be while spaces of rational curves of every degree remain irreducible, normal and of expected dimension?",
+  "created": "2026-12-14"
+ },
+ "jones-topological-recursion": {
+  "title": "Topological recursion for coloured Jones recurrences",
+  "summary": "Which divisor and theta characteristic make the nonperturbative wave function of a knot’s $A$-polynomial curve solve its coloured Jones recurrence?",
+  "created": "2026-12-14"
+ },
+ "kac-bps-filtrations": {
+  "title": "Kac polynomials and BPS filtrations",
+  "summary": "How do refinements of Kac polynomials arise from filtrations of BPS Lie algebras of tripled quivers with canonical potential?",
+  "created": "2026-12-14"
+ },
+ "virasoro-gw": {
+  "title": "Virasoro constraints for Gromov–Witten descendants",
+  "summary": "Which targets satisfy the full Virasoro constraints, and can the geometry of stable maps explain them without semisimplicity?",
+  "created": "2026-12-15"
+ },
+ "two-point-gw-rational-connectedness": {
+  "title": "Two-point invariants and rational connectedness",
+  "summary": "When does rational connectedness force a nonvanishing genus-zero primary Gromov–Witten invariant through two points, and how does nonvanishing behave under birational modifications?",
+  "created": "2026-12-15"
+ },
+ "quantum-kirwan-shifts": {
+  "title": "Shift operators under quantum reduction",
+  "summary": "How do shift operators descend through the quantum Kirwan map in cohomology and K-theory, including for orbifold quotients?",
+  "created": "2026-12-15"
+ },
+ "prym-tautological-chow": {
+  "title": "Tautological Chow rings of Prym curves",
+  "summary": "When do pullbacks of $\\kappa$-classes generate the rational Chow ring of $\\mathcal R_g$, and which components of special loci obstruct generation?",
+  "created": "2026-12-15"
+ },
+ "prym-green-syzygies": {
+  "title": "Exceptional genera for Prym–Green",
+  "summary": "In which genera do general Prym-canonical curves have unexpected syzygies, and where do the Koszul dimensions jump?",
+  "created": "2026-12-15"
+ },
+ "banana-fibre-invariants": {
+  "title": "Curve counting on threefolds with banana fibres",
+  "summary": "How do banana fibres contribute to GW and stable-pair partition functions, and which modular laws persist in positive base degree?",
+  "created": "2026-12-15"
+ },
+ "elliptic-tevelev-degrees": {
+  "title": "Genus-one counts with fixed source markings",
+  "summary": "Can geometric counts of elliptic maps with prescribed images and partially fixed source markings be reduced to rational curve counts?",
+  "created": "2026-12-15"
+ },
+ "ksba-virtual-classes": {
+  "title": "Virtual classes on KSBA moduli spaces",
+  "summary": "Which components of stable surface moduli admit computable virtual classes from covering stacks, and what are their tautological intersection numbers?",
+  "created": "2026-12-15"
+ },
+ "k3-generalized-franchetta": {
+  "title": "Generalized Franchetta for polarized K3 surfaces",
+  "summary": "In which genera do all universal codimension-two cycles restrict to multiples of the Beauville–Voisin class on each polarized K3 surface?",
+  "created": "2026-12-15"
+ },
+ "primary-gw-dt": {
+  "title": "Primary GW/DT beyond nef anticanonical bundles",
+  "summary": "Can local curve calculations determine reduced ideal-sheaf invariants and primary GW invariants when some curve components have negative Chern number?",
+  "created": "2026-12-16"
+ },
+ "orbifold-line-toda": {
+  "title": "Toda hierarchies for orbifold lines",
+  "summary": "Which descendant sectors of orbifold projective lines admit matrix models, and how do the two orbifold orders enter their integrable hierarchies?",
+  "created": "2026-12-16"
+ },
+ "quadratic-volume-asymptotics": {
+  "title": "Large-genus asymptotics of quadratic strata",
+  "summary": "How uniformly do normalized quadratic Masur–Veech volumes approach one as the signature and number of poles vary?",
+  "created": "2026-12-16"
+ },
+ "differential-strata-tautological": {
+  "title": "Tautological classes on multiscale compactifications",
+  "summary": "Which Hodge classes are generated by boundary strata of multiscale differentials, and which relations among their classes suffice?",
+  "created": "2026-12-16"
+ },
+ "wp-geodesic-loci": {
+  "title": "Weil–Petersson geodesic loci in curve moduli",
+  "summary": "Which Teichmüller totally geodesic subvarieties are also Weil–Petersson totally geodesic? Must all such loci come from covering constructions, even in dimension two?",
+  "created": "2026-12-16"
+ },
+ "cuspidal-curves-rational-surfaces": {
+  "title": "Cuspidal rational curves on rational surfaces",
+  "summary": "Which cusp types and homology classes occur for index-zero rational curves, and how do their intersections constrain stabilized ellipsoid embeddings?",
+  "created": "2026-12-16"
+ },
+ "two-quadrics-primitive-gw": {
+  "title": "Primitive GW theory of two quadrics",
+  "summary": "How does the special primitive correlator control genus-zero reconstruction and the asymptotic basis of the quantum connection for even-dimensional intersections of two quadrics?",
+  "created": "2026-12-16"
+ },
+ "quantum-spectrum-lefschetz": {
+  "title": "Quantum spectra and Lefschetz decompositions",
+  "summary": "How do grading orbits in small quantum cohomology determine rectangular blocks, residual categories and their polarizations?",
+  "created": "2026-12-16"
+ },
+ "supersingular-extra-automorphisms": {
+  "title": "Extra automorphisms in supersingular loci",
+  "summary": "How large are the loci of principally polarized abelian varieties with automorphisms beyond inversion, and which Newton strata and small primes admit larger families?",
+  "created": "2026-12-16"
+ },
+ "compactified-jacobian-hall": {
+  "title": "Hall actions on compactified Jacobians",
+  "summary": "Does Fourier–Mukai autoduality rotate generalized Hecke and Wilson operators on compactified Jacobians, including over singular curves?",
+  "created": "2026-12-16"
+ },
+ "quantum-k-schubert-positivity": {
+  "title": "Positivity in quantum K-theoretic Schubert calculus",
+  "summary": "For which homogeneous spaces do sign-adjusted structure constants in equivariant quantum K-theory have nonnegative simple-root expansions?",
+  "created": "2026-12-16"
+ },
+ "schubert-structure-constants": {
+  "title": "Schubert constants for complete flags",
+  "summary": "Which positive rules compute products of Schubert classes on complete flags, and how efficiently can one decide whether a coefficient vanishes?",
+  "created": "2026-12-16"
+ }
+}

@@ -21,8 +21,9 @@ from .common import normalize_ws
 
 LIMITS = {"lede": 30, "takeaway": 28, "result": 80, "method": 60, "context": 55, "connection": 30,
           "title": 8, "line": 25, "note": 20}
-INTERNAL = re.compile(r"(?i)\b(watched author|storyline|story line|this story|the story|this line\b|the [\w\s-]{0,30} line\b(?! bundle| of)|"
-                      r"candidates?\b|triage|previous issue|earlier issue|this digest|yesterday's (item|issue))")
+INTERNAL = re.compile(r"(?i)\b(watched authors?|storylines?|story line|this story|continues the [\w\s-]{0,30}line\b|"
+                      r"this line of work|candidate list|triage|previous issue|earlier issue|this digest|"
+                      r"yesterday's (item|issue)|earlier in this (digest|issue))")
 HYPE = re.compile(r"(?i)\b(breakthrough|groundbreaking|remarkable|novel|landmark|first[- ]ever|revolutionar\w*|"
                   r"important|significant(ly)?|exciting|impressive|elegant)\b")
 AUTHORSHIP = {"undisclosed", "ai-edited", "ai-assisted", "ai-generated"}
