@@ -58,3 +58,10 @@ CRON_TZ=Europe/Zurich
   }
 }
 ```
+
+## Access to sources
+
+- arXiv listings: `arxiv.org/catchup/...` (allowed by robots.txt, 15 s crawl delay; 3 requests per day).
+- arXiv full texts: `export.arxiv.org/html|pdf/<id>`, arXiv's endpoint for programmatic access, at most one request every 3 seconds, one connection (`hub/fulltext.py`). About 50-150 papers per day, i.e. 3-10 minutes. Its robots.txt disallows crawlers; we are not crawling but fetching the day's listed papers once, as arXiv's API terms describe. If arXiv objects, switch to arxiv.org with the 15 s delay (slower) or fetch only core items after triage.
+- Hexagon, Zenodo, GitHub, openai/math: public APIs and PDFs, a few parallel requests.
+- Full texts are cached under `.cache/fulltext/` (untracked) and never published.

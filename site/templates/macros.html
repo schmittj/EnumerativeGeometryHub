@@ -44,7 +44,7 @@
       {% for n in it.community_notes or [] %}<dt>Note</dt><dd>{{ n.text|inline }} <span class="muted small">({{ n.by|inline }}{% if n.link %}, <a href="{{ n.link }}">source</a>{% endif %})</span></dd>{% endfor %}
     </dl>
     {% endif %}
-    <div class="actions small">{% if it.story_title %}<a href="{{ it.story_href }}">Story: {{ it.story_title|inline }}</a> · {% endif %}<a href="{{ it.correct_link }}">Correct this</a> · <a href="{{ it.context_link }}">Add context</a></div>
+    <div class="actions small">{% if it.story_title %}<a href="{{ it.story_href }}">More on: {{ it.story_title|inline }}</a> · {% endif %}<a href="{{ it.correct_link }}">Correct this</a> · <a href="{{ it.context_link }}">Add context</a></div>
   </details>
 </article>
 {% endmacro %}

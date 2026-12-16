@@ -19,6 +19,7 @@ import time
 from pathlib import Path
 
 from .common import ROOT, load_stories, read_json, write_json
+from .fulltext import copy_into
 from .validate import validate
 
 ENGINES = {
@@ -64,6 +65,7 @@ def run(date: str, engine: str, tree: Path, check_urls: bool = True, from_job: P
     job = ROOT / ".work" / "jobs" / f"{engine}-{date}-{time.strftime('%Y%m%d-%H%M%S')}"
     (job / "out").mkdir(parents=True)
     (job / "previous").mkdir()
+    copy_into(job, cands)
     write_json(job / "candidates.json", cands)
     shutil.copy(ROOT / "config" / "scope.yaml", job / "scope.yaml")
     write_json(job / "stories.json", stories_for_agent(tree, date))

@@ -124,6 +124,7 @@ def daily(engine: str, dry: bool) -> None:
                                 "--tree", tree], cwd=ROOT)
             if r.returncode != 0:
                 ping(False, f"discovery failed for {today}; continuing without it")
+        subprocess.run([sys.executable, "-m", "hub.fulltext", "--date", today.isoformat()], cwd=ROOT, check=True)
         subprocess.run([sys.executable, "-m", "hub.curate", "--date", today.isoformat(), "--engine", engine,
                         "--tree", tree], cwd=ROOT, check=True)
         checker = os.environ.get("EG_HUB_CHECKER", "codex" if engine == "claude" else "claude")

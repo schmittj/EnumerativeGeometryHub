@@ -14,6 +14,7 @@ import time
 
 from .common import ROOT, read_json, write_json
 from .curate import ENGINES, TIMEOUT, command
+from .fulltext import copy_into
 from .validate import HYPE, url_ok, words
 
 
@@ -37,6 +38,11 @@ def run(week: str, engine: str, tree, check_urls: bool = True) -> dict:
         d.pop("meta", None)
         write_json(job / "daily" / p.name, d)
     shutil.copy(tree / "stories.json", job / "stories.json")
+    ids = {it["id"] for p in dailies for g in read_json(p)["groups"] for it in g["items"]}
+    sub = {"candidates": [c for d in dates if (ROOT / "data" / "candidates" / f"{d}.json").exists()
+                          for c in read_json(ROOT / "data" / "candidates" / f"{d}.json")["candidates"] if c["id"] in ids]}
+    copy_into(job, sub)
+    write_json(job / "fulltext" / "INDEX.json", {c["id"]: c.get("fulltext", "") for c in sub["candidates"]})
     shutil.copy(ROOT / "config" / "scope.yaml", job / "scope.yaml")
     first, last = dt.date.fromisoformat(dailies[0].stem), dt.date.fromisoformat(dailies[-1].stem)
     rng = f"{first.day}–{last.day} {last.strftime('%B %Y')}" if first.month == last.month else \

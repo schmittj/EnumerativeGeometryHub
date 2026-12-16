@@ -20,6 +20,8 @@ from .common import normalize_ws
 
 LIMITS = {"lede": 30, "takeaway": 28, "result": 80, "method": 60, "context": 55, "connection": 30,
           "title": 8, "line": 25, "note": 20}
+INTERNAL = re.compile(r"(?i)\b(watched author|storyline|story line|this story|the story|this line\b|the [\w\s-]{0,30} line\b(?! bundle| of)|"
+                      r"candidates?\b|triage|previous issue|earlier issue|this digest|yesterday's (item|issue))")
 HYPE = re.compile(r"(?i)\b(breakthrough|groundbreaking|remarkable|novel|landmark|first[- ]ever|revolutionar\w*|"
                   r"important|significant(ly)?|exciting|impressive|elegant)\b")
 AUTHORSHIP = {"undisclosed", "ai-edited", "ai-assisted", "ai-generated"}
@@ -47,6 +49,11 @@ def fulltext(c: dict) -> str:
     import time
     key = c["id"]
     if key in _text_cache:
+        return _text_cache[key]
+    from .fulltext import CACHE, safe
+    cached = CACHE / (safe(key) + ".txt")
+    if cached.exists() and cached.stat().st_size > 2000:
+        _text_cache[key] = _norm(cached.read_text())
         return _text_cache[key]
     text = ""
     try:
@@ -164,6 +171,8 @@ def validate(issue: dict, cands: dict, stories: dict, check_urls: bool = True) -
             w.append(f"{where}.{field}: {n} words > {LIMITS[field]}")
         for m in HYPE.finditer(text):
             w.append(f"{where}.{field}: hype word '{m.group(0)}'")
+        for m in INTERNAL.finditer(text):
+            w.append(f"{where}.{field}: internal reference '{m.group(0)}'")
         return text
 
     if issue.get("date") != cands["date"]:

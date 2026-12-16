@@ -13,6 +13,7 @@ from pathlib import Path
 
 from .common import ROOT, normalize_ws, read_json, write_json
 from .curate import ENGINES, TIMEOUT, command
+from .fulltext import copy_into
 from .validate import HYPE, LIMITS, words
 
 FIELDS = ("takeaway", "result", "method", "context")
@@ -22,6 +23,21 @@ def apply(issue: dict, checks: dict) -> list[str]:
     """Apply fixes field by field (limits and hype filter enforced); return a log of changes."""
     by_id = {c.get("id"): c for c in checks.get("checks", [])}
     log = []
+    for gf in checks.get("groups", []):
+        i = gf.get("index")
+        if isinstance(i, int) and 0 <= i < len(issue["groups"]):
+            g = issue["groups"][i]
+            for f in ("title", "connection"):
+                if f in gf:
+                    new = normalize_ws(gf[f] or "")
+                    if new and (words(new) > LIMITS[f] + 5 or HYPE.search(new)):
+                        log.append(f"group {i}.{f}: fix rejected")
+                        continue
+                    log.append(f"group {i}.{f}: '{g.get(f, '')[:120]}' -> '{new[:120]}'")
+                    if new:
+                        g[f] = new
+                    else:
+                        g.pop(f, None)
     for g in issue["groups"]:
         for it in g["items"]:
             c = by_id.get(it["id"])
@@ -55,12 +71,14 @@ def run(date: str, engine: str, tree: Path) -> None:
     cands = read_json(ROOT / "data" / "candidates" / f"{date}.json")
     job = ROOT / ".work" / "jobs" / f"check-{engine}-{date}-{time.strftime('%Y%m%d-%H%M%S')}"
     (job / "out").mkdir(parents=True)
-    slim = {"date": date, "groups": [{"title": g["title"], "items": [
+    slim = {"date": date, "groups": [{"index": gi, "title": g["title"], "connection": g.get("connection", ""), "items": [
         {k: it.get(k) for k in ("id", "title", "url", "takeaway", "result", "method", "context", "conditional_on", "kind")}
-        for it in g["items"]]} for g in issue["groups"]]}
+        for it in g["items"]]} for gi, g in enumerate(issue["groups"])]}
     write_json(job / "issue.json", slim)
-    write_json(job / "candidates.json", [c for c in cands["candidates"]
-                                          if c["id"] in {i["id"] for g in slim["groups"] for i in g["items"]}])
+    core = {i["id"] for g in slim["groups"] for i in g["items"]}
+    sub = {"candidates": [c for c in cands["candidates"] if c["id"] in core]}
+    copy_into(job, sub)
+    write_json(job / "candidates.json", sub["candidates"])
     prompt = (ROOT / "prompts" / "factcheck.md").read_text().replace("{DATE}", date)
     t0 = time.time()
     with open(job / "agent.log", "w") as fh:

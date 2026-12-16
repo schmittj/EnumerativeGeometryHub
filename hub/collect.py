@@ -240,9 +240,10 @@ def _contents_entries(sha: str) -> dict[str, dict]:
         if m:
             fam, fam_text = f"{m.group(1)}. {m.group(2).rstrip('.')}", normalize_ws(m.group(3))
         else:
-            m = re.match(r"(?:&emsp;)?\[(.+?)\]\(preprints/([^/]+)/[^)]*\)\s*(.*)", cell, re.S)
+            m = re.match(r"(?:&emsp;)?\[(.+?)\]\(preprints/([^/]+)/([^)]*)\)\s*(.*)", cell, re.S)
             if m:
-                out[m.group(2)] = {"title": normalize_ws(m.group(1)), "abstract": normalize_ws(m.group(3)),
+                out[m.group(2)] = {"title": normalize_ws(m.group(1)), "abstract": normalize_ws(m.group(4)),
+                                   "file": m.group(3),
                                    "family": fam, "family_text": fam_text}
         i += 1
     return out
@@ -264,6 +265,7 @@ def github_openai_math(since: str, until: str) -> list[dict]:
         out.append({
             "id": f"github:openai/math/{folder}", "source": "openai/math (GitHub)",
             "url": f"https://github.com/openai/math/tree/main/preprints/{folder}",
+            "pdf": f"https://raw.githubusercontent.com/openai/math/main/preprints/{folder}/{e['file']}" if e.get("file", "").endswith(".pdf") else "",
             "title": e["title"], "authors": ["OpenAI (internal model)"],
             "abstract": e["abstract"][:2000], "date": date,
             "comments": f"Result family {e['family']}: {e['family_text'][:600]}",
@@ -306,7 +308,9 @@ def zenodo(since: str, until: str, scope: dict) -> list[dict]:
             if not any(k.search(text) for k in kws):
                 continue
             seen.add(rid)
+            pdfs = [f["links"]["self"] for f in h.get("files") or [] if str(f.get("key", "")).lower().endswith(".pdf")]
             out.append({"id": f"zenodo:{rid}", "source": "Zenodo", "url": f"https://zenodo.org/records/{h['id']}",
+                        "pdf": pdfs[0] if pdfs else "",
                         "title": normalize_ws(m.get("title", "")), "authors": [c.get("name", "") for c in m.get("creators", [])][:12],
                         "abstract": normalize_ws(html.unescape(re.sub(r"<[^>]+>", " ", m.get("description") or "")))[:2500],
                         "date": (h.get("created") or "")[:10], "doi": h.get("doi"),
