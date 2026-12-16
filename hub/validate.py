@@ -60,11 +60,14 @@ def words(s: str) -> int:
     return len(re.sub(r"\$[^$]*\$", "X", s or "").split())
 
 
-BLOCKED_NETS = ["129.132.0.0/16", "82.130.64.0/18", "192.33.87.0/24", "195.176.96.0/19", "2001:67c:10ec::/48"]  # ETH
+BLOCKED_NETS = ["129.132.0.0/16", "82.130.64.0/18", "192.33.87.0/24", "192.33.88.0/21", "192.33.96.0/20",
+                "195.176.96.0/19", "2001:67c:10ec::/48"]  # ETH
 
 
 def _ip_allowed(ip) -> bool:
     import ipaddress
+    if ip.version == 6 and (ip.ipv4_mapped or ip.sixtofour or ip.teredo):
+        return False  # no tunnelled/mapped IPv4 tricks
     if not ip.is_global:
         return False
     return not any(ip in ipaddress.ip_network(n) for n in BLOCKED_NETS)
@@ -113,14 +116,27 @@ class _PinnedHTTPSHandler(urllib.request.HTTPSHandler):
         return self.do_open(_PinnedHTTPSConnection, req, context=self._context)
 
 
-class _SafeRedirect(urllib.request.HTTPRedirectHandler):
-    """Follow redirects only to HTTPS on port 443 (the address is checked again on connect)."""
-    max_redirections = 5
+class _SafeRedirect(urllib.request.BaseHandler):
+    """Follow at most 5 redirects, only to HTTPS on port 443 (the address is checked again on
+    connect); redirect bodies are never read."""
 
-    def redirect_request(self, req, fp, code, msg, headers, newurl):
-        if not _public_https(newurl):
-            raise urllib.error.HTTPError(newurl, 403, "redirect to non-HTTPS target blocked", headers, fp)
-        return super().redirect_request(req, fp, code, msg, headers, newurl)
+    def _redirect(self, req, fp, code, msg, headers):
+        import urllib.parse
+        loc = headers.get("location") or headers.get("uri")
+        fp.close()
+        if not loc:
+            raise urllib.error.HTTPError(req.full_url, code, msg, headers, None)
+        newurl = urllib.parse.urljoin(req.full_url, loc)
+        hops = getattr(req, "_eg_hops", 0) + 1
+        if hops > 5 or not _public_https(newurl):
+            raise urllib.error.HTTPError(newurl, 403, "redirect refused", headers, None)
+        new = urllib.request.Request(newurl, headers={k: v for k, v in req.header_items()
+                                                       if k.lower() not in ("content-length", "content-type", "host")},
+                                     method="HEAD" if req.get_method() == "HEAD" else "GET")
+        new._eg_hops = hops
+        return self.parent.open(new, timeout=req.timeout)
+
+    http_error_301 = http_error_302 = http_error_303 = http_error_307 = http_error_308 = _redirect
 
 
 def safe_opener():
@@ -171,10 +187,12 @@ def provenance(it: dict, c: dict, check_urls: bool) -> tuple[str, str, bool, lis
         return "ai-generated", "Manuscript in the openai/math repository (written by an OpenAI model).", True, w
     hx = c.get("hexagon") or {}
     mode = hx.get("authorshipMode")
+    tools = ", ".join(t for t in (hx.get("tools") or []) if t)
     if mode in HEXAGON_MODE:
-        tools = ", ".join(hx.get("tools") or [])
         ev = f"Hexagon: authorship mode “{mode}”" + (f"; tools: {tools}" if tools else "")
         return HEXAGON_MODE[mode], ev, True, w
+    if c["source"] == "Hexagon" and tools and it.get("authorship") not in ("ai-assisted", "ai-generated"):
+        return "ai-assisted", f"Hexagon: authorship mode “{mode}”; AI tools declared: {tools}", True, w
     a = it.get("authorship", "undisclosed")
     if a not in AUTHORSHIP:
         w.append(f"bad authorship {a!r}")
@@ -260,7 +278,7 @@ def validate(issue: dict, cands: dict, stories: dict, check_urls: bool = True) -
             w += [f"{cid}: {x}" for x in w_]
             ni["authorship"] = a
             if a != "undisclosed":
-                ni["evidence"] = ev
+                ni["evidence"] = normalize_ws(ev)[:400]
             hx = c.get("hexagon") or {}
             if hx.get("status") == "withdrawn" or c.get("withdrawn"):
                 ni["withdrawn"] = True
@@ -286,7 +304,7 @@ def validate(issue: dict, cands: dict, stories: dict, check_urls: bool = True) -
                     else:
                         w.append(f"ERROR {cid}: relation target unknown, dropped: {tgt}")
                         continue
-                rels.append({"type": t, "target": tgt, "note": limit("note", r.get("note", ""), cid)})
+                rels.append({"type": t, "target": str(tgt)[:500], "note": limit("note", r.get("note", ""), cid)})
             if rels:
                 ni["relations"] = rels
             links = []
@@ -296,7 +314,7 @@ def validate(issue: dict, cands: dict, stories: dict, check_urls: bool = True) -
                 if check_urls and not url_ok(l.get("url", "")):
                     w.append(f"ERROR {cid}: link does not resolve, dropped: {l.get('url')}")
                     continue
-                links.append({"label": normalize_ws(l.get("label", "link"))[:40], "url": l["url"]})
+                links.append({"label": normalize_ws(str(l.get("label", "link")))[:40], "url": str(l["url"])[:500]})
             if links:
                 ni["extra_links"] = links
             ng["items"].append(ni)

@@ -16,7 +16,8 @@ def load_scope() -> dict:
 
 
 def normalize_ws(s: str) -> str:
-    return re.sub(r"\s+", " ", s or "").strip()
+    s = re.sub("[\ud800-\udfff]", "", s or "")      # unpaired surrogates would break UTF-8 writes
+    return re.sub(r"\s+", " ", s).strip()
 
 
 def read_json(path: Path, default=None):
@@ -25,7 +26,7 @@ def read_json(path: Path, default=None):
 
 def write_json(path: Path, data) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n")
+    path.write_bytes((json.dumps(data, ensure_ascii=False, indent=1) + "\n").encode("utf-8", "replace"))
 
 
 def story_items(tree: Path) -> dict[str, list[dict]]:

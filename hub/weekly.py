@@ -13,7 +13,7 @@ import subprocess
 import time
 
 from .common import ROOT, read_json, write_json, read_agent_json
-from .curate import ENGINES, TIMEOUT, command
+from .curate import ENGINES, TIMEOUT, command, run_agent
 from .fulltext import copy_into
 from .validate import HYPE, url_ok, words
 
@@ -49,12 +49,7 @@ def run(week: str, engine: str, tree, check_urls: bool = True) -> dict:
         f"{first.day} {first.strftime('%b')} – {last.day} {last.strftime('%b %Y')}"
     prompt = (ROOT / "prompts" / "weekly.md").read_text().replace("{WEEK}", week).replace("{RANGE}", rng)
     t0 = time.time()
-    with open(job / "agent.log", "w") as fh:
-        try:
-            code = subprocess.run(command(engine, job), input=prompt, text=True, cwd=job, stdout=fh,
-                                  stderr=subprocess.STDOUT, timeout=TIMEOUT).returncode
-        except subprocess.TimeoutExpired:
-            code = -1
+    code = run_agent(command(engine, job), prompt, job, job / "agent.log")
     raw = read_agent_json(job / "out" / "weekly.json")
     if raw is None or code != 0:
         raise SystemExit(f"weekly {engine} {week}: no valid output (exit {code}); see {job}/agent.log")

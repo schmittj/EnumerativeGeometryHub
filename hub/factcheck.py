@@ -12,14 +12,14 @@ import time
 from pathlib import Path
 
 from .common import ROOT, normalize_ws, read_json, write_json, read_agent_json
-from .curate import ENGINES, TIMEOUT, command
+from .curate import ENGINES, TIMEOUT, command, run_agent
 from .fulltext import copy_into
-from .validate import HYPE, LIMITS, words
+from .validate import HYPE, LIMITS, provenance, words
 
 FIELDS = ("takeaway", "result", "method", "context")
 
 
-def apply(issue: dict, checks: dict) -> list[str]:
+def apply(issue: dict, checks: dict, cands: dict | None = None) -> list[str]:
     """Apply fixes field by field (limits and hype filter enforced); return a log of changes."""
     by_id = {c.get("id"): c for c in checks.get("checks", [])}
     log = []
@@ -29,7 +29,7 @@ def apply(issue: dict, checks: dict) -> list[str]:
             g = issue["groups"][i]
             for f in ("title", "connection"):
                 if f in gf:
-                    new = normalize_ws(gf[f] or "")
+                    new = normalize_ws(str(gf[f] or ""))[: LIMITS[f] * 40]
                     if new and (words(new) > LIMITS[f] + 5 or HYPE.search(new)):
                         log.append(f"group {i}.{f}: fix rejected")
                         continue
@@ -64,6 +64,15 @@ def apply(issue: dict, checks: dict) -> list[str]:
                 elif f == "kind" and new in ("theorem", "computation", "conjecture", "survey", "exposition",
                                              "formalization", "software"):
                     it["kind"] = new
+            quote = normalize_ws(str(c.get("ai_statement") or ""))[:400]
+            role = {"generated": "ai-generated", "assisted": "ai-assisted", "edited": "ai-edited"}.get(str(c.get("ai_role")))
+            if quote and role and cands is not None and it.get("authorship") in ("undisclosed", "ai-edited"):
+                cand = next((x for x in cands["candidates"] if x["id"] == it["id"]), None)
+                if cand is not None:
+                    a, ev, ok, _ = provenance({"authorship": role, "evidence": quote}, cand, True)
+                    if ok and a != "undisclosed" and a != it.get("authorship"):
+                        log.append(f"{it['id']}.authorship: {it.get('authorship')} -> {a} (quote verified)")
+                        it["authorship"], it["evidence"] = a, ev
             for p in (c.get("problems") if isinstance(c.get("problems"), list) else [])[:10]:
                 log.append(f"{it['id']}: problem: {normalize_ws(p)[:300]}")
     return log
@@ -85,16 +94,11 @@ def run(date: str, engine: str, tree: Path) -> None:
     write_json(job / "candidates.json", sub["candidates"])
     prompt = (ROOT / "prompts" / "factcheck.md").read_text().replace("{DATE}", date)
     t0 = time.time()
-    with open(job / "agent.log", "w") as fh:
-        try:
-            code = subprocess.run(command(engine, job), input=prompt, text=True, cwd=job, stdout=fh,
-                                  stderr=subprocess.STDOUT, timeout=TIMEOUT).returncode
-        except subprocess.TimeoutExpired:
-            code = -1
+    code = run_agent(command(engine, job), prompt, job, job / "agent.log")
     checks = read_agent_json(job / "out" / "checks.json")
     if code != 0 or checks is None:
         raise SystemExit(f"factcheck {engine} {date}: failed (exit {code}); see {job}/agent.log")
-    log = apply(issue, checks)
+    log = apply(issue, checks, cands)
     issue["meta"]["factcheck"] = {"model": ENGINES[engine][1], "seconds": round(time.time() - t0),
                                   "job": str(job.relative_to(ROOT)), "log": log}
     write_json(path, issue)

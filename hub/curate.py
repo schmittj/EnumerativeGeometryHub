@@ -51,6 +51,26 @@ def command(engine: str, job: Path) -> list[str]:
     return cmd
 
 
+def run_agent(cmd: list[str], prompt: str, job: Path, log: Path, timeout: int = TIMEOUT) -> int:
+    """Run an agent in its own process group; on timeout terminate the whole group (the sandbox
+    launcher cleans up on SIGTERM), then kill it. Returns the exit code, -1 on timeout."""
+    import signal
+    with open(log, "w") as fh:
+        p = subprocess.Popen(cmd, stdin=subprocess.PIPE, stdout=fh, stderr=subprocess.STDOUT, cwd=job, text=True,
+                             start_new_session=True)
+        try:
+            p.communicate(prompt, timeout=timeout)
+            return p.returncode
+        except subprocess.TimeoutExpired:
+            os.killpg(p.pid, signal.SIGTERM)
+            try:
+                p.wait(timeout=30)
+            except subprocess.TimeoutExpired:
+                os.killpg(p.pid, signal.SIGKILL)
+                p.wait()
+            return -1
+
+
 def update_stories(stories_meta: dict, issue: dict) -> None:
     """Register new stories (metadata only; items are derived from the daily issues)."""
     for slug, m in issue.get("new_stories", {}).items():
@@ -72,7 +92,7 @@ def run(date: str, engine: str, tree: Path, check_urls: bool = True, from_job: P
         raise SystemExit(f"no candidates for {date}; run hub.collect first")
     stories = load_stories(tree)
     if from_job:
-        return store(date, engine, tree, cands, stories, from_job, -1, 0, check_urls)
+        return store(date, engine, tree, cands, stories, from_job, 0, 0, check_urls, from_job=True)
     job = ROOT / ".work" / "jobs" / f"{engine}-{date}-{time.strftime('%Y%m%d-%H%M%S')}"
     (job / "out").mkdir(parents=True)
     (job / "previous").mkdir()
@@ -91,19 +111,13 @@ def run(date: str, engine: str, tree: Path, check_urls: bool = True, from_job: P
     (job / "PROMPT.md").write_text(prompt)
     log = job / "agent.log"
     t0 = time.time()
-    env = dict(os.environ)
-    with open(log, "w") as fh:
-        try:
-            code = subprocess.run(command(engine, job), input=prompt, text=True, cwd=job, stdout=fh,
-                                  stderr=subprocess.STDOUT, timeout=TIMEOUT, env=env).returncode
-        except subprocess.TimeoutExpired:
-            code = -1
+    code = run_agent(command(engine, job), prompt, job, log)
     return store(date, engine, tree, cands, stories, job, code, round(time.time() - t0), check_urls)
 
 
-def store(date, engine, tree, cands, stories, job, code, secs, check_urls) -> dict:
+def store(date, engine, tree, cands, stories, job, code, secs, check_urls, from_job: bool = False) -> dict:
     log = job / "agent.log"
-    if code != 0 and secs:  # a real run (not --from-job) that did not exit cleanly, incl. timeout (-1)
+    if code != 0 and not from_job:  # the agent did not exit cleanly (timeout = -1): store nothing
         raise SystemExit(f"{engine} {date}: agent exit code {code} (timeout = -1); not storing. Log: {log}")
     raw = read_agent_json(job / "out" / "issue.json")
     if raw is None:

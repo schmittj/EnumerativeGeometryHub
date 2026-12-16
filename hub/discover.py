@@ -11,12 +11,13 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import re
 import shutil
 import subprocess
 import time
 
 from .common import ROOT, load_stories, normalize_ws, read_json, write_json, read_agent_json
-from .curate import ENGINES, TIMEOUT, command
+from .curate import ENGINES, TIMEOUT, command, run_agent
 from .validate import url_ok
 
 
@@ -42,12 +43,7 @@ def run(date: str, engine: str, days: int, tree) -> None:
                                       for k, v in load_stories(tree).items()})
     prompt = (ROOT / "prompts" / "discover.md").read_text().replace("{DATE}", date).replace("{DAYS}", str(days))
     t0 = time.time()
-    with open(job / "agent.log", "w") as fh:
-        try:
-            code = subprocess.run(command(engine, job), input=prompt, text=True, cwd=job, stdout=fh,
-                                  stderr=subprocess.STDOUT, timeout=TIMEOUT).returncode
-        except subprocess.TimeoutExpired:
-            code = -1
+    code = run_agent(command(engine, job), prompt, job, job / "agent.log")
     out = read_agent_json(job / "out" / "discoveries.json")
     if code != 0 or out is None:
         raise SystemExit(f"discover {engine} {date}: failed (exit {code}); see {job}/agent.log")
@@ -59,10 +55,10 @@ def run(date: str, engine: str, days: int, tree) -> None:
             continue
         added.append({
             "id": "web:" + hashlib.sha1(url.encode()).hexdigest()[:12], "source": "Web discovery", "url": url,
-            "title": normalize_ws(it.get("title", ""))[:300] or url, "authors": [normalize_ws(a) for a in it.get("authors") or []][:10],
-            "abstract": normalize_ws(it.get("summary", ""))[:800], "date": it.get("date") or date,
+            "title": normalize_ws(it.get("title", ""))[:300] or url, "authors": [normalize_ws(str(a))[:120] for a in (it.get("authors") or [])[:10]],
+            "abstract": normalize_ws(it.get("summary", ""))[:800], "date": (str(it.get("date") or "")[:10] if re.match(r"\d{4}-\d{2}-\d{2}$", str(it.get("date") or "")[:10]) else date),
             "comments": f"Found by the discovery agent ({ENGINES[engine][1]}) via: {normalize_ws(it.get('found_via', ''))[:120]}. "
-                        f"Kind: {it.get('kind', 'other')}. Summary written by the discovery agent, not by the authors.",
+                        f"Kind: {str(it.get('kind', 'other'))[:30]}. Summary written by the discovery agent, not by the authors.",
         })
         known.add(url)
     cands["candidates"] += added

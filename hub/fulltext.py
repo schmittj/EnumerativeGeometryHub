@@ -73,15 +73,17 @@ def pdf_text(data: bytes) -> str:
                "--symlink", "usr/lib64", "/lib64", "--tmpfs", "/tmp", "--proc", "/proc", "--dev", "/dev",
                "--ro-bind", str(pdf), "/tmp/in.pdf", "--clearenv", "--setenv", "PATH", "/usr/bin",
                "--seccomp", "SECCOMP_FD", "pdftotext", "-q", "-layout", "/tmp/in.pdf", "-"]
-        with open(filt, "rb") as fh:
+        import resource
+        outf = Path(td) / "out.txt"
+        with open(filt, "rb") as fh, open(outf, "wb") as of:
             cmd[cmd.index("SECCOMP_FD")] = str(fh.fileno())
-            p = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, pass_fds=(fh.fileno(),))
+            lim = lambda: resource.setrlimit(resource.RLIMIT_FSIZE, (5_000_000, 5_000_000))  # noqa: E731
             try:
-                out = p.stdout.read(3_000_001)
-            finally:
-                p.kill()
-                p.wait(timeout=30)
-        return out[:3_000_000].decode("utf-8", "replace")
+                subprocess.run(cmd, stdout=of, stderr=subprocess.DEVNULL, pass_fds=(fh.fileno(),), timeout=180,
+                               preexec_fn=lim)
+            except subprocess.TimeoutExpired:
+                return ""
+        return outf.read_bytes()[:3_000_000].decode("utf-8", "replace")
 
 
 def html_text(page: str) -> str:

@@ -44,8 +44,10 @@ ETC_FILES = ["/etc/pki/tls/certs/ca-bundle.crt", "/etc/pki/ca-trust/extracted", 
              "/etc/hosts", "/etc/localtime", "/etc/host.conf", "/etc/ld.so.cache", "/etc/ld.so.conf"]
 BLOCK4 = ["0.0.0.0/8", "10.0.0.0/8", "100.64.0.0/10", "127.0.0.0/8", "169.254.0.0/16", "172.16.0.0/12",
           "192.0.0.0/24", "192.168.0.0/16", "198.18.0.0/15", "224.0.0.0/4", "240.0.0.0/4",
-          "129.132.0.0/16", "82.130.64.0/18", "192.33.87.0/24", "195.176.96.0/19"]   # last four: ETH
-BLOCK6 = ["::/128", "::1/128", "fc00::/7", "fe80::/10", "ff00::/8", "2001:67c:10ec::/48"]   # last: ETH
+          "129.132.0.0/16", "82.130.64.0/18", "192.33.87.0/24", "192.33.88.0/21", "192.33.96.0/20",
+          "195.176.96.0/19"]   # last six: ETH
+BLOCK6 = ["::/128", "::1/128", "::ffff:0:0/96", "64:ff9b::/96", "2002::/16", "2001::/32", "fc00::/7", "fe80::/10",
+          "ff00::/8", "2001:67c:10ec::/48"]   # mapped/translated/tunnelled IPv4; last: ETH
 
 
 def die(msg: str) -> None:
@@ -182,9 +184,15 @@ def main() -> None:
         die(f"missing template {template} or tools {tools}")
     os.umask(0o077)
 
+    import signal
+
+    def _term(*_):
+        raise SystemExit(143)     # unwind: subprocess.run kills the child, finally cleans up
+    signal.signal(signal.SIGTERM, _term)
     lock = open(os.path.join(template, ".lock"), "w")   # one run per engine at a time
     fcntl.flock(lock, fcntl.LOCK_EX)
     tmp = tempfile.mkdtemp(prefix="eg-sbx.")
+    status = 1
     try:
         runhome = os.path.join(tmp, "home")
         shutil.copytree(template, runhome, symlinks=True, ignore=shutil.ignore_patterns(".lock", ".tok.*"))
