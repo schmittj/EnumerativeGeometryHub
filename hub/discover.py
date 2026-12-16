@@ -15,7 +15,7 @@ import shutil
 import subprocess
 import time
 
-from .common import ROOT, load_stories, normalize_ws, read_json, write_json
+from .common import ROOT, load_stories, normalize_ws, read_json, write_json, read_agent_json
 from .curate import ENGINES, TIMEOUT, command
 from .validate import url_ok
 
@@ -48,7 +48,7 @@ def run(date: str, engine: str, days: int, tree) -> None:
                                   stderr=subprocess.STDOUT, timeout=TIMEOUT).returncode
         except subprocess.TimeoutExpired:
             code = -1
-    out = read_json(job / "out" / "discoveries.json")
+    out = read_agent_json(job / "out" / "discoveries.json")
     if code != 0 or out is None:
         raise SystemExit(f"discover {engine} {date}: failed (exit {code}); see {job}/agent.log")
     added, rejected = [], []

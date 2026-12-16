@@ -12,7 +12,7 @@ import shutil
 import subprocess
 import time
 
-from .common import ROOT, read_json, write_json
+from .common import ROOT, read_json, write_json, read_agent_json
 from .curate import ENGINES, TIMEOUT, command
 from .fulltext import copy_into
 from .validate import HYPE, url_ok, words
@@ -55,9 +55,9 @@ def run(week: str, engine: str, tree, check_urls: bool = True) -> dict:
                                   stderr=subprocess.STDOUT, timeout=TIMEOUT).returncode
         except subprocess.TimeoutExpired:
             code = -1
-    raw = read_json(job / "out" / "weekly.json")
-    if raw is None:
-        raise SystemExit(f"weekly {engine} {week}: no output (exit {code}); see {job}/agent.log")
+    raw = read_agent_json(job / "out" / "weekly.json")
+    if raw is None or code != 0:
+        raise SystemExit(f"weekly {engine} {week}: no valid output (exit {code}); see {job}/agent.log")
     warnings = []
     for f, lim in (("intro", 70), ("title", 10)):
         if words(raw.get(f, "")) > lim:
@@ -70,6 +70,9 @@ def run(week: str, engine: str, tree, check_urls: bool = True) -> dict:
                 allowed.add(it["url"])
         for a in d.get("adjacent", []) + d.get("revisions", []):
             allowed.add(a["url"])
+    raw["sections"] = [{"heading": str(x.get("heading", ""))[:150], "story": str(x.get("story", ""))[:80],
+                        "body": str(x.get("body", ""))[:5000]} for x in (raw.get("sections") or [])[:6] if isinstance(x, dict)]
+    raw["intro"], raw["title"] = str(raw.get("intro", ""))[:1500], str(raw.get("title", ""))[:150]
     for s in raw.get("sections", []):
         if words(s.get("body", "")) > 230:
             warnings.append(f"section '{s.get('heading')}': {words(s['body'])} words > 230")

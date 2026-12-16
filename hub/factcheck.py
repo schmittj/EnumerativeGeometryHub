@@ -11,7 +11,7 @@ import subprocess
 import time
 from pathlib import Path
 
-from .common import ROOT, normalize_ws, read_json, write_json
+from .common import ROOT, normalize_ws, read_json, write_json, read_agent_json
 from .curate import ENGINES, TIMEOUT, command
 from .fulltext import copy_into
 from .validate import HYPE, LIMITS, words
@@ -87,7 +87,7 @@ def run(date: str, engine: str, tree: Path) -> None:
                                   stderr=subprocess.STDOUT, timeout=TIMEOUT).returncode
         except subprocess.TimeoutExpired:
             code = -1
-    checks = read_json(job / "out" / "checks.json")
+    checks = read_agent_json(job / "out" / "checks.json")
     if code != 0 or checks is None:
         raise SystemExit(f"factcheck {engine} {date}: failed (exit {code}); see {job}/agent.log")
     log = apply(issue, checks)

@@ -14,6 +14,7 @@ from __future__ import annotations
 
 import json
 import re
+import urllib.error
 import urllib.request
 
 from .common import normalize_ws
@@ -98,6 +99,19 @@ def _public_https(url: str) -> bool:
     return True
 
 
+class _SafeRedirect(urllib.request.HTTPRedirectHandler):
+    """Follow redirects only to public HTTPS hosts (agent-chosen URLs are untrusted)."""
+
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        if not _public_https(newurl):
+            raise urllib.error.HTTPError(newurl, 403, "redirect to non-public or non-HTTPS target blocked", headers, fp)
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+
+def safe_opener():
+    return urllib.request.build_opener(_SafeRedirect)
+
+
 def url_ok(url: str) -> bool:
     """HTTPS to a public host only (agent-chosen URLs are untrusted), status < 400."""
     if url in _url_cache:
@@ -109,7 +123,7 @@ def url_ok(url: str) -> bool:
     for method in ("HEAD", "GET"):
         try:
             req = urllib.request.Request(url, method=method, headers={"User-Agent": "Mozilla/5.0 (link check)"})
-            with urllib.request.urlopen(req, timeout=20) as r:
+            with safe_opener().open(req, timeout=20) as r:
                 ok = r.status < 400
             break
         except Exception:  # noqa: BLE001
@@ -229,8 +243,8 @@ def validate(issue: dict, cands: dict, stories: dict, check_urls: bool = True) -
                 ni["withdrawn"] = True
             if hx.get("humanUnderstanding"):
                 ni["human_understanding"] = hx["humanUnderstanding"]
-            ni["conditional_on"] = [normalize_ws(x) for x in it.get("conditional_on") or [] if x]
-            ni["source_basis"] = it.get("source_basis", "abstract")
+            ni["conditional_on"] = [normalize_ws(str(x))[:300] for x in (it.get("conditional_on") or [])[:6] if x]
+            ni["source_basis"] = "fulltext" if it.get("source_basis") == "fulltext" else "abstract"
             rels = []
             for r in it.get("relations") or []:
                 t, tgt = r.get("type"), r.get("target", "")
@@ -277,6 +291,8 @@ def validate(issue: dict, cands: dict, stories: dict, check_urls: bool = True) -
     missing = [i for i in by_id if i not in triaged and i not in used]
     if missing:
         w.append(f"triage: {len(missing)} of {len(by_id)} candidates not triaged")
-    out["triage"] = issue.get("triage") or []
+    out["triage"] = [{"id": str(t.get("id", ""))[:80], "tier": str(t.get("tier", ""))[:10],
+                      "why": normalize_ws(str(t.get("why", "")))[:120]}
+                     for t in (issue.get("triage") or [])[:1000] if isinstance(t, dict)]
     out["new_stories"] = new_stories
     return out, w

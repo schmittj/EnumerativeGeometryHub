@@ -174,6 +174,9 @@ def main() -> None:
     ap.add_argument("--engine", default=os.environ.get("EG_HUB_ENGINE", "claude"))
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
+    if os.environ.get("EG_HUB_SANDBOX") != "1":
+        raise SystemExit("refusing to run: agents must run sandboxed (set EG_HUB_SANDBOX=1, see ops/SETUP-ada.md)")
+    os.environ.setdefault("EG_JOBS_ROOT", str(ROOT / ".work" / "jobs"))
     (ROOT / ".work").mkdir(exist_ok=True)
     with open(ROOT / ".work" / "run.lock", "w") as lock:
         try:

@@ -54,3 +54,26 @@ def load_stories(tree: Path) -> dict[str, dict]:
         out[slug] = {"title": m["title"], "summary": m.get("summary", ""), "created": m.get("created"),
                      "updated": its[-1]["date"] if its else m.get("created"), "items": its}
     return out
+
+
+def read_agent_json(path: Path, max_bytes: int = 2_000_000):
+    """Read a JSON file written by a sandboxed agent: no symlinks, regular file only, size-capped,
+    never blocking (FIFOs). Returns None if absent or unsafe."""
+    import os
+    import stat
+    try:
+        fd = os.open(path, os.O_RDONLY | os.O_NOFOLLOW | os.O_NONBLOCK | os.O_CLOEXEC)
+    except OSError:
+        return None
+    try:
+        st = os.fstat(fd)
+        if not stat.S_ISREG(st.st_mode) or st.st_size > max_bytes or st.st_nlink != 1:
+            return None
+        data = os.read(fd, max_bytes + 1)
+        if len(data) > max_bytes:
+            return None
+        return json.loads(data.decode("utf-8"))
+    except (ValueError, OSError):
+        return None
+    finally:
+        os.close(fd)

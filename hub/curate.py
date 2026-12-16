@@ -18,7 +18,7 @@ import subprocess
 import time
 from pathlib import Path
 
-from .common import ROOT, load_stories, read_json, write_json
+from .common import ROOT, load_stories, read_json, write_json, read_agent_json
 from .fulltext import copy_into
 from .validate import validate
 
@@ -31,13 +31,23 @@ PROMPT = "daily.md"
 
 
 def command(engine: str, job: Path) -> list[str]:
+    """The agent command line. With EG_HUB_SANDBOX=1 (production on the server) it runs inside
+    ops/agent-sandbox.sh (bubblewrap: no access to the user's home, keys or the repository)."""
     model = ENGINES[engine][0]
     if engine == "claude":
         tools = "Read,Glob,Grep,Write,WebSearch,WebFetch"
-        return ["claude", "-p", "--model", model, "--restricted", "--no-session-persistence",
-                "--tools", tools, "--allowedTools", tools, "--permission-mode", "acceptEdits"]
-    return ["codex", "exec", "--model", model, "-c", "model_reasoning_effort=high", "-c", 'web_search="live"',
-            "--sandbox", "workspace-write", "-C", str(job), "--skip-git-repo-check", "-"]
+        cmd = ["claude", "-p", "--model", model, "--restricted", "--no-session-persistence",
+               "--tools", tools, "--allowedTools", tools, "--permission-mode", "acceptEdits"]
+    else:
+        sandboxed = os.environ.get("EG_HUB_SANDBOX") == "1"
+        # inside ops/agent-sandbox.sh Codex's own sandbox cannot work (no user namespaces); the outer
+        # sandbox is the boundary there. Unsandboxed (local development) Codex keeps its own sandbox.
+        cmd = ["codex", "exec", "--model", model, "-c", "model_reasoning_effort=high", "-c", 'web_search="live"',
+               "-c", 'approval_policy="never"', "--sandbox", "danger-full-access" if sandboxed else "workspace-write",
+               "-C", str(job), "--skip-git-repo-check", "-"]
+    if os.environ.get("EG_HUB_SANDBOX") == "1":
+        cmd = [str(ROOT / "ops" / "agent-sandbox.sh"), str(job), "--"] + cmd
+    return cmd
 
 
 def update_stories(stories_meta: dict, issue: dict) -> None:
@@ -94,7 +104,7 @@ def store(date, engine, tree, cands, stories, job, code, secs, check_urls) -> di
     log = job / "agent.log"
     if code != 0 and secs:  # a real run (not --from-job) that did not exit cleanly, incl. timeout (-1)
         raise SystemExit(f"{engine} {date}: agent exit code {code} (timeout = -1); not storing. Log: {log}")
-    raw = read_json(job / "out" / "issue.json")
+    raw = read_agent_json(job / "out" / "issue.json")
     if raw is None:
         raise SystemExit(f"{engine} {date}: no out/issue.json (exit {code}); log: {log}")
     issue, warnings = validate(raw, cands, stories, check_urls=check_urls)

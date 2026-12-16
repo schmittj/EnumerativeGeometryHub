@@ -29,11 +29,18 @@ UA = "EnumerativeGeometryHub/0.1 (research news digest; https://github.com/schmi
 _last_arxiv = [0.0]
 
 
+MAX_DOWNLOAD = 40_000_000
+
+
 def _get(url: str, timeout: int = 120, headers: dict | None = None) -> tuple[int, bytes, str]:
+    from .validate import safe_opener
     req = urllib.request.Request(url, headers={"User-Agent": UA, **(headers or {})})
     try:
-        with urllib.request.urlopen(req, timeout=timeout) as r:
-            return r.status, r.read(), r.headers.get("Content-Type", "")
+        with safe_opener().open(req, timeout=timeout) as r:
+            body = r.read(MAX_DOWNLOAD + 1)
+            if len(body) > MAX_DOWNLOAD:
+                return 413, b"", ""
+            return r.status, body, r.headers.get("Content-Type", "")
     except urllib.error.HTTPError as e:
         return e.code, b"", ""
 
@@ -49,11 +56,21 @@ def _arxiv_get(url: str) -> tuple[int, bytes, str]:
 
 
 def pdf_text(data: bytes) -> str:
+    """pdftotext on an untrusted PDF, inside a bubblewrap sandbox without network or home when
+    available (a parser bug must not give access to the account)."""
+    import shutil
     with tempfile.NamedTemporaryFile(suffix=".pdf") as f:
         f.write(data)
         f.flush()
-        return subprocess.run(["pdftotext", "-q", "-layout", f.name, "-"], capture_output=True, text=True,
-                              timeout=180).stdout
+        cmd = ["pdftotext", "-q", "-layout", f.name, "-"]
+        if shutil.which("bwrap"):
+            cmd = ["bwrap", "--unshare-all", "--die-with-parent", "--new-session", "--cap-drop", "ALL",
+                   "--ro-bind", "/usr", "/usr", "--symlink", "usr/bin", "/bin", "--symlink", "usr/lib", "/lib",
+                   "--symlink", "usr/lib64", "/lib64", "--tmpfs", "/tmp", "--proc", "/proc", "--dev", "/dev",
+                   "--ro-bind", f.name, "/tmp/in.pdf", "--clearenv", "--setenv", "PATH", "/usr/bin",
+                   "pdftotext", "-q", "-layout", "/tmp/in.pdf", "-"]
+        r = subprocess.run(cmd, capture_output=True, timeout=180)
+        return r.stdout.decode("utf-8", "replace")[:3_000_000]
 
 
 def html_text(page: str) -> str:
