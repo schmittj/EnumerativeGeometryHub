@@ -178,5 +178,45 @@
   "title": "Tautological rings of strata of differentials",
   "summary": "Whether Chow and cohomology rings of compactified strata of differentials (multi-scale compactification) are spanned by tautological classes, genus by genus, and which relations generate them.",
   "created": "2026-12-16"
+ },
+ "tautological-relations-completeness": {
+  "title": "Completeness of tautological relations on $\\overline{\\mathcal{M}}_{g,n}$",
+  "summary": "Whether Pixton's 3-spin relations generate all tautological relations on $\\overline{\\mathcal{M}}_{g,n}$ in Chow or cohomology: candidate counterexamples, and completeness checks for Faber–Zagier relations on $\\mathcal{M}_g$.",
+  "created": "2026-12-17"
+ },
+ "inequalities-tautological-integrals": {
+  "title": "Inequalities for tautological intersection numbers",
+  "summary": "Log-concavity, balancing and extremal values of $\\psi$-, $\\kappa$- and $\\lambda$-integrals on $\\overline{\\mathcal{M}}_{g,n}$, proved via nef classes, Khovanskii–Teissier inequalities and Lorentzian polynomials.",
+  "created": "2026-12-17"
+ },
+ "refined-vafa-witten-surfaces": {
+  "title": "Refined Vafa–Witten invariants of surfaces",
+  "summary": "Computing refined Vafa–Witten and higher-rank Donaldson invariants of algebraic surfaces by residue formulas, $U$-plane integrals and wall-crossing, and the (mock) modularity of their generating functions.",
+  "created": "2026-12-17"
+ },
+ "castelnuovo-bounds-gv": {
+  "title": "Castelnuovo bounds and Gopakumar–Vafa vanishing",
+  "summary": "Sharp genus bounds for degree-$d$ curves on Calabi–Yau threefolds, the resulting vanishing of Gopakumar–Vafa invariants, and the values of the invariants near the bound.",
+  "created": "2026-12-17"
+ },
+ "log-gw-mock-modularity": {
+  "title": "Mock modularity of log Gromov–Witten series",
+  "summary": "Mock modular and Jacobi properties, with holomorphic anomaly equations, of log Gromov–Witten generating series of rational elliptic and $q$-Painlevé surfaces, via mirror algebras or Vafa–Witten theory.",
+  "created": "2026-12-17"
+ },
+ "deformed-monotone-hurwitz": {
+  "title": "Zeros of deformed monotone Hurwitz polynomials",
+  "summary": "Real-rootedness and interlacing conjectures of Coulter, Do and Moskovsky for $t$-deformed monotone Hurwitz numbers, genus by genus, and their large-genus root limits.",
+  "created": "2026-12-17"
+ },
+ "decomposition-forgetful-maps": {
+  "title": "Decomposition theorem for forgetful maps",
+  "summary": "Supports, local systems and multiplicities in the decomposition theorem for forgetful morphisms $\\overline{\\mathcal{M}}_{g,m}\\to\\overline{\\mathcal{M}}_{g,n}$ and their Hassett-space variants.",
+  "created": "2026-12-17"
+ },
+ "cusp-motives-m1n": {
+  "title": "Cusp form motives from $\\mathcal{M}_{1,n}$",
+  "summary": "Realizing motives of level-one cusp forms in compactifications of moduli of pointed genus-one curves, including integral models with good reduction everywhere.",
+  "created": "2026-12-17"
  }
 }

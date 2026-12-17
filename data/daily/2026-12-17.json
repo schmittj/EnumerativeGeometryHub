@@ -1,0 +1,1646 @@
+{
+ "date": "2026-12-17",
+ "lede": "Assuming Bloch–Beilinson, a Chow relation on $\\overline{\\mathcal{M}}_{4,27}$ outside the 3-spin span; Lorentzian tautological integrals; three parallel papers on Vafa–Witten and Donaldson invariants.",
+ "groups": [
+  {
+   "title": "Tautological classes and relations",
+   "items": [
+    {
+     "id": "arxiv:2612.25496",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.25496",
+     "title": "A candidate for a new tautological relation on $\\overline{\\mathcal{M}}_{4,27}$ in Chow",
+     "authors": [
+      "Bochao Kong"
+     ],
+     "date": "2026-12-17",
+     "categories": [
+      "math.AG"
+     ],
+     "comments": "7 pages. Section 4 is a proposal for new infrastructure for the moduli of curves community",
+     "journal_ref": "",
+     "story": "tautological-relations-completeness",
+     "takeaway": "Gluing two copies of a cohomological relation gives $\\mathsf{QQ}$ on $\\overline{\\mathcal{M}}_{4,27}$, outside the 3-spin span; assuming Bloch–Beilinson, $\\mathsf{QQ}=0$ in Chow.",
+     "result": "For $\\mathsf{Q}\\in\\mathsf{S}^9_{2,14}$, the class $\\mathsf{QQ}=\\xi_*(\\mathsf{Q}\\otimes\\pi^*\\mathsf{Q})\\in\\mathsf{S}^{19}_{4,27}$ vanishes in cohomology and is not a 3-spin relation. If the Abel–Jacobi map is injective for smooth projective varieties over $\\overline{\\mathbb{Q}}$, it also vanishes in Chow. So Bloch–Beilinson and Pixton's conjecture that 3-spin relations are complete in Chow cannot both hold.",
+     "method": "The Chow class is determined by $[\\mathsf{Q}]\\times[\\mathsf{Q}]$, and Abel–Jacobi vanishes on products of homologically trivial cycles. Pulling back along $\\xi$ and pushing forward along $\\pi$ recovers $-16\\,\\mathsf{Q}\\otimes\\mathsf{Q}$, which excludes the 3-spin span.",
+     "context": "Uses the relation $\\mathsf{Q}$ of [Canning–Kong–Pandharipande–Petersen–Pixton–Schmitt](https://arxiv.org/abs/2611.17536). Section 4 also reports a GPT-6.3 Astra check that Faber–Zagier relations are complete for $g\\le40$, reviewed only by AI models.",
+     "kind": "theorem",
+     "authorship": "ai-assisted",
+     "evidence": "The author then simply asked GPT-6.3 Astra whether something which works in Chow",
+     "conditional_on": [
+      "Bloch–Beilinson conjecture (for vanishing in Chow)"
+     ],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "uses",
+       "target": "https://arxiv.org/abs/2611.17536",
+       "note": "Glues two copies of the relation on $\\overline{\\mathcal{M}}_{2,14}$"
+      }
+     ],
+     "fact_check": "ok"
+    },
+    {
+     "id": "arxiv:2612.26722",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.26722",
+     "title": "Lorentzian polynomials from tautological intersections on moduli spaces of curves",
+     "authors": [
+      "Baran Hashemi"
+     ],
+     "date": "2026-12-17",
+     "categories": [
+      "math.AG",
+      "math.CO"
+     ],
+     "comments": "Comments are welcome",
+     "journal_ref": "",
+     "story": "inequalities-tautological-integrals",
+     "takeaway": "Exponential generating polynomials of mixed $\\psi$-, $\\kappa$-, $\\lambda$-integrals on $\\overline{\\mathcal{M}}_{g,n}$ are Lorentzian or zero, so transferring degree between two classes is log-concave via nef divisors.",
+     "result": "For $g\\ge2$, a top-degree integral of $\\psi$-powers, $\\kappa_{a_r}$ and $\\lambda_{j_w}$ over $\\mathbb{C}$ is positive iff all $j_w\\le g$, at most one $j_w=g$, and $\\sum j_w\\le3g-3$. For $g\\le1$ the condition is $\\sum j_w\\le g$. Without $\\lambda$-classes, a nonzero polynomial is strictly Lorentzian iff $g\\ne1$ or $n=1$. Sampling $k$ proportionally to $\\int\\psi_1^{2g-2+k}\\lambda_{g-k}$ gives a central limit theorem as $g\\to\\infty$.",
+     "method": "Each $\\kappa_a$ is a pushforward of a $\\psi$-power, and in positive genus each $\\lambda_j$ a pushforward of powers of $c_1(\\mathcal{O}(1))$ from $\\mathbb{P}(\\mathbb{E})$. Brändén–Huh then applies to the volume polynomial of nef divisors on an alteration of the fibre product.",
+     "context": "The balancing inequalities conjectured by Liu and Xu follow; the author notes that [Liu–Xu](https://arxiv.org/abs/2610.39462) posted their own proof on 29 October 2026, while this work was in progress.",
+     "kind": "theorem",
+     "authorship": "ai-assisted",
+     "evidence": "Even though I used AI to brainstorm and to work on proofs",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "parallel",
+       "target": "https://arxiv.org/abs/2610.39462",
+       "note": "Both prove the Liu–Xu balancing conjecture"
+      }
+     ],
+     "fact_check": "fixed"
+    },
+    {
+     "id": "arxiv:2612.26845",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.26845",
+     "title": "Bivariant Chow groups of algebraic stacks",
+     "authors": [
+      "Alessio Cela",
+      "Aitor Iribar López"
+     ],
+     "date": "2026-12-17",
+     "categories": [
+      "math.AG"
+     ],
+     "comments": "Comments are welcome",
+     "journal_ref": "",
+     "takeaway": "Four operational bivariant Chow theories, tested on schemes, algebraic spaces or stacks, coincide over Picard stacks $\\mathfrak{Pic}_{g,n,d}$, $(g,n,d)\\ne(1,0,0)$, via projective covers by quotients.",
+     "result": "For quasi-separated $f:X\\to Y$ between quasi-separated stacks locally of finite type over a field, with affine relative diagonal fibres, the four theories agree for any coefficient ring when $Y$ is Deligne–Mumford with separated diagonal, the stack of coherent sheaves on a quasi-projective variety, $\\mathfrak{M}_{g,n}$ with $(g,n)\\ne(1,0)$, or the stack of vector bundles on prestable curves with $(g,n,d)\\ne(1,0,0)$. DM-type morphisms with relative perfect obstruction theories and sources stratified by global quotients admit virtual pullbacks without quasi-compactness.",
+     "context": "Consequently the equality of the universal DR cycle with Pixton's formula, proved by [Bae–Holmes–Pandharipande–Schmitt–Schwarz](https://arxiv.org/abs/2004.08676) for classes tested on schemes, holds with $\\mathbb{Q}$-coefficients in the stack-tested theory, hence in the Chow groups of $\\mathfrak{Pic}_{g,n,d}$.",
+     "kind": "theorem",
+     "authorship": "ai-assisted",
+     "evidence": "reported here was constructed by AI. The use of flatifications to prove that the comparison maps are isomorphisms",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "extends",
+       "target": "https://arxiv.org/abs/2004.08676",
+       "note": "Upgrades DR equals Pixton's formula to stack-tested operational Chow"
+      }
+     ],
+     "fact_check": "fixed"
+    }
+   ]
+  },
+  {
+   "title": "Vafa–Witten and Donaldson invariants",
+   "items": [
+    {
+     "id": "arxiv:2612.25340",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.25340",
+     "title": "Revisiting supersymmetric localization for refined Vafa--Witten invariants",
+     "authors": [
+      "Osama Khlaif",
+      "Boris Pioline",
+      "Alessandro Tanzini"
+     ],
+     "date": "2026-12-17",
+     "categories": [
+      "hep-th",
+      "math.AG",
+      "math.DG"
+     ],
+     "comments": "44 pages and 3 appendices",
+     "journal_ref": "",
+     "story": "refined-vafa-witten-surfaces",
+     "takeaway": "Refined Vafa–Witten invariants of toric surfaces as Jeffrey–Kirwan residues: an extra mass pole handles even $c_1$ at rank two; rank three is checked on $\\mathbb{P}^2$.",
+     "result": "At rank two and even $c_1$, adding the zero-flux residue at the mass-dependent pole removes all $\\Omega$-background dependence from the sum and recovers the refined rational invariants to the orders checked on $\\mathbb{P}^2$, $\\mathbb{F}_0$, $\\mathbb{F}_1$ and $\\mathrm{dP}_2$. The $U(3)$ prescription reproduces known rank-three invariants of $\\mathbb{P}^2$ through order $\\mathsf{q}^4$, and $\\mathsf{q}^5$ for $c_1\\equiv0\\bmod3$. Residues are matched with torus-fixed sheaves.",
+     "context": "Addresses the even-$c_1$ case left unresolved in the authors' [earlier rank-two computation](https://arxiv.org/abs/2607.18410). Results agree with the [$U$-plane evaluation of Furrer–Khlaif](https://arxiv.org/abs/2612.25290) on $\\mathbb{P}^2$, $\\mathbb{F}_0$ and $\\mathbb{F}_1$.",
+     "kind": "computation",
+     "authorship": "ai-assisted",
+     "evidence": "Claude Code was used as an assistant for coding, computing and preparing a preliminary version of this paper",
+     "conditional_on": [
+      "Jeffrey–Kirwan prescription, with some mass poles excluded by hand"
+     ],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "extends",
+       "target": "https://arxiv.org/abs/2607.18410",
+       "note": "Resolves even first Chern class; adds rank three"
+      },
+      {
+       "type": "parallel",
+       "target": "arxiv:2612.25290",
+       "note": "Same invariants from the U-plane integral"
+      },
+      {
+       "type": "parallel",
+       "target": "arxiv:2612.25324",
+       "note": "JK prescription derived for Donaldson–Witten invariants"
+      }
+     ],
+     "fact_check": "fixed"
+    },
+    {
+     "id": "arxiv:2612.25290",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.25290",
+     "title": "Refined Vafa-Witten invariants from the $U$-plane",
+     "authors": [
+      "Elias Furrer",
+      "Osama Khlaif"
+     ],
+     "date": "2026-12-17",
+     "categories": [
+      "hep-th",
+      "math.AG"
+     ],
+     "comments": "61 pages + appendices",
+     "journal_ref": "",
+     "story": "refined-vafa-witten-surfaces",
+     "takeaway": "Closed mock modular generating functions for rank-two refined Vafa–Witten invariants of rational surfaces, with non-holomorphic completions, from the $U$-plane integral of 5d $\\mathcal{N}=1^*$ theory.",
+     "result": "A one-point residue gives the generating function for all blowups of $\\mathbb{P}^2$ at $J=H$, the pullback of the hyperplane class. Explicit evaluations cover $\\mathbb{P}^2$ and, at $J\\propto-K$, $\\mathbb{F}_0$ and $\\mathbb{F}_1$. For K3 the $U$-plane integral vanishes, and the singularities reproduce the refined formula conjectured by Göttsche–Kool and proved by Thomas, with normalization fixed by comparison.",
+     "method": "The Seiberg–Witten geometry comes from the elliptic Ruijsenaars–Schneider system. Couplings to the flavour background are fixed by assuming pointwise equality of the blowup factors in the ultraviolet and infrared descriptions.",
+     "context": "The rational-surface results are compared with the toric residue computations of [Khlaif–Pioline–Tanzini](https://arxiv.org/abs/2612.25340). The method covers smooth closed oriented simply connected four-manifolds with odd $b_2^+$ (assuming Seiberg–Witten simple type for singularity contributions), but the authors say it does not easily extend beyond rank two.",
+     "kind": "computation",
+     "authorship": "ai-assisted",
+     "evidence": "The authors acknowledge the use of GPT 6 (OpenAI) and Claude Opus 5.5 (Anthropic) to assist with literature review, computations",
+     "conditional_on": [
+      "Pointwise equality of ultraviolet and infrared blowup factors (118) for the flavour couplings",
+      "Expected level-by-level sign cancellation in the Kaluza–Klein towers for the canonical twist",
+      "Relative singularity weights $c_j^{-1}$ in (139), fixed for K3 by imposing S-duality and matching the unrefined limit"
+     ],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "parallel",
+       "target": "arxiv:2612.25340",
+       "note": "Same invariants from toric residues"
+      }
+     ],
+     "fact_check": "fixed"
+    },
+    {
+     "id": "arxiv:2612.25324",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.25324",
+     "title": "Gauge theory meets Klyachko's filtrations: higher rank Donaldson invariants as JK-residues",
+     "authors": [
+      "Giulio Bonelli",
+      "Aleksei Bykov",
+      "Ekaterina Sysoeva",
+      "Alessandro Tanzini"
+     ],
+     "date": "2026-12-17",
+     "categories": [
+      "hep-th",
+      "math-ph",
+      "math.AG"
+     ],
+     "comments": "56 pages, comments welcome",
+     "journal_ref": "",
+     "story": "refined-vafa-witten-surfaces",
+     "takeaway": "A path-integral derivation of Nekrasov's residue formula for equivariant Donaldson invariants of smooth compact toric surfaces in any rank, integrating over Klyachko's (bi)filtrations, with rank-three expansions on $\\mathbb{P}^2$.",
+     "method": "Integrate over all bifiltration data, unstable configurations included, with stability imposed by a moment map. Localization for the maximal torus of $PGL(N)$ then has isolated fixed points and yields Jeffrey–Kirwan residues of products of Nekrasov partition functions.",
+     "context": "The derivation covers irreducible connections. The extension to strictly semistable sectors is stated as an additional assumption. The differential-geometric details are deferred to later work. The origin residues are supplemented by mass-sector contributions for refined Vafa–Witten invariants in [Khlaif–Pioline–Tanzini](https://arxiv.org/abs/2612.25340).",
+     "kind": "computation",
+     "authorship": "ai-edited",
+     "evidence": "AI was used for checking the typesetting of the manuscript.",
+     "conditional_on": [
+      "Jeffrey–Kirwan boundary prescription for strictly semistable sectors",
+      "Sufficiency of the experimentally chosen flux cutoff for the rank-three expansions",
+      "Analytic reduction of the path integral to bifiltrations and cancellation of unstable flux orbits in the full sum"
+     ],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "parallel",
+       "target": "arxiv:2612.25340",
+       "note": "JK residues for refined Vafa–Witten invariants"
+      }
+     ],
+     "fact_check": "fixed"
+    }
+   ],
+   "connection": "The toric residue computations reach rank three for both Donaldson and refined Vafa–Witten invariants, while the $U$-plane calculation of rank-two refined Vafa–Witten invariants needs no torus action."
+  },
+  {
+   "title": "Curve counting and Gromov–Witten theory",
+   "items": [
+    {
+     "id": "hexagon:2612.02636",
+     "source": "Hexagon",
+     "url": "https://hexagonmath.org/abs/2612.02636v1",
+     "title": "Sharp Castelnuovo Bounds and the First Wall for Stable Pairs on Complete Intersection Calabi--Yau Threefolds",
+     "authors": [
+      "Yangcheng Li"
+     ],
+     "date": "2026-12-16",
+     "categories": [
+      "math.AG"
+     ],
+     "comments": "This preprint was uploaded to Zenodo on December 15, 2026. https://doi.org/10.5281/zenodo.25237848. Also available on my personal website: https://liyc-math.github.io/.",
+     "journal_ref": null,
+     "story": "castelnuovo-bounds-gv",
+     "takeaway": "For smooth complete intersection CY3s of degree $\\kappa$, GV invariants near the sharp genus bound are computed when $d\\ge22\\kappa$ (quintic $d\\ge20$), via stable pair spaces.",
+     "result": "Let $G(d)$ be Liu's periodically corrected bound. It is the maximal arithmetic genus of degree-$d$ curves for $d\\ge22\\kappa$, and for all $d>0$ on the quintic. For $d\\ge22\\kappa$ (quintic $d\\ge20$), GV invariants vanish for $g>G(d)$. For $0\\le j<G(d)-G(d-1)$, the stable pair scheme with $\\chi=1-G(d)+j$ is an étale locally trivial projective space bundle over a moduli scheme of rank-one surface sheaves, giving $n_{G(d)-j,d}$ as a linear combination of Behrend-weighted Euler characteristics.",
+     "method": "Extremal curves are bounded through rank-two extensions, with numerical cost depending on the residual degree. Below the first wall every stable pair is supported on a unique hyperplane section, also in infinitesimal families. Leading surface invariants are computed from flags of low-degree curves.",
+     "context": "The corrected bound was proposed by [Liu](https://arxiv.org/abs/2407.20161). The leading coefficients use no modularity assumption; the author notes that [Sheshmani's period identity](https://arxiv.org/abs/2612.11202) gives another route to the surface coefficients for very general quintics.",
+     "kind": "theorem",
+     "authorship": "ai-assisted",
+     "evidence": "Hexagon: authorship mode “mixed”; tools: OpenAI ChatGPT",
+     "human_understanding": "some",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "extends",
+       "target": "https://arxiv.org/abs/2407.20161",
+       "note": "Proves the corrected genus bound in stated ranges"
+      },
+      {
+       "type": "overlaps",
+       "target": "arxiv:2612.11202",
+       "note": "Quintic surface coefficients accessible by both methods"
+      }
+     ],
+     "fact_check": "fixed"
+    },
+    {
+     "id": "arxiv:2612.27129",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.27129",
+     "title": "Mirrors of $q$-Painlevé surfaces and mock modularity",
+     "authors": [
+      "Yuma Mizuno"
+     ],
+     "date": "2026-12-17",
+     "categories": [
+      "math.AG",
+      "math.CV",
+      "math.NT"
+     ],
+     "comments": "46 pages, 4 figures",
+     "journal_ref": "",
+     "story": "log-gw-mock-modularity",
+     "takeaway": "One-point genus-0 log GW series without insertions for rational surfaces with nef anticanonical nodal cycle $D$, $D^2=0$, yield weak mixed mock Jacobi forms via the Gross–Hacking–Keel mirror.",
+     "result": "The series and the theta-basis structure constants converge absolutely for characters $\\chi$ of $\\mathrm{Pic}(Y)$ with $0<|\\chi(D)|<1$. After normalization, the vector of series of height $m$ has weight $-3/2$, index $m$ and depth at most $m-1$, with a completion satisfying an explicit holomorphic anomaly equation.",
+     "method": "The convergent mirror algebra gives a flat projective family of surfaces with a smooth elliptic curve at the boundary. The anomaly equations come from comparing two normal forms of a formal neighbourhood of that curve.",
+     "context": "[Argüz](https://arxiv.org/abs/2602.08153) conjectured mock modularity for such series on elliptic fibrations and, per the author, proved it up to height 3 for the mirror of $\\mathbb{P}^2$. This covers every height for rational elliptic surfaces relative to an $I_n$ fibre.",
+     "kind": "theorem",
+     "authorship": "ai-assisted",
+     "evidence": "The author used LLMs in the research and in preparing the manuscript.",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "extends",
+       "target": "https://arxiv.org/abs/2602.08153",
+       "note": "All heights, rational elliptic surfaces relative to an $I_n$ fibre"
+      }
+     ],
+     "fact_check": "fixed"
+    },
+    {
+     "id": "arxiv:2612.25990",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.25990",
+     "title": "GW-ideals, symplectic blowups and rational connectedness",
+     "authors": [
+      "Bohui Chen",
+      "Cheng-Yong Du",
+      "Fengyu Jiang"
+     ],
+     "date": "2026-12-17",
+     "categories": [
+      "math.SG",
+      "math.AG"
+     ],
+     "comments": "77pages, comments are welcome",
+     "journal_ref": "",
+     "takeaway": "Symplectic rational connectedness, characterized by nonzero primary genus-0 GW tree invariants with two point insertions, passes to symplectic blowups, via GW-stable ideals and virtual localization.",
+     "result": "For a symplectic blowup $Y\\to X$ along $S$ (both $X,S$ closed and connected, $\\mathrm{codim}_{\\mathbb{C}}S\\ge2$), GW-ideals of $H^*(Y;\\mathbb{Q})$ correspond to compatible pairs of GW-ideals on $X$ and $\\mathrm{GW}_{S|X}$-ideals on $S$. Rational connectedness descends if $S$ is sphere-free or the minimal GW-ideal of $X$ restricts to zero on $S$. For $q:\\mathbb{P}_S(N)\\to S$ with $\\mathrm{rk}\\,N\\ge2$ and projective bundle symplectic form of class $\\epsilon h+\\kappa q^*[\\omega_S]$ ($\\epsilon>0$, $\\kappa\\gg0$), symplectic rational connectedness is equivalent to that of $S$ when $\\dim S>0$.",
+     "context": "The criterion uses tree invariants, not a single connected two-point invariant, for which the authors cite blowup results only for special centres. It also recovers Hu–Li–Ruan's birational cobordism invariance of symplectic uniruledness.",
+     "kind": "theorem",
+     "authorship": "ai-assisted",
+     "evidence": "was used in drafting and revising the manuscript and in exploring the localization argument",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "fact_check": "fixed"
+    }
+   ]
+  },
+  {
+   "title": "Masur–Veech volumes and Hurwitz numbers",
+   "items": [
+    {
+     "id": "hexagon:2612.02901",
+     "source": "Hexagon",
+     "url": "https://hexagonmath.org/abs/2612.02901v1",
+     "title": "Large-genus asymptotics for odd strata of quadratic differentials",
+     "authors": [
+      "Helen W. J. Zhang",
+      "Chengdong Zhao"
+     ],
+     "date": "2026-12-16",
+     "categories": [
+      "math.AG"
+     ],
+     "comments": "The project grew out of a longstanding interest in the problem. Early discussions with GPT in May 2026 left the problem open and suggested a possible route through analytic combinatorics. That idea eventually led to a method combining Gaussian contractions with Schur Q-function expansions to organize cylinder-diagram counts and isolate the terms that govern the large-genus asymptotics. As AI models became more capable, the approach gradually took shape. Most of the manuscript was completed during work with GPT-6.2. GPT-6.3 was used in a later review of the arguments and suggested revisions. More than half of the planned formalization is complete. The remaining work is computationally demanding, and we plan to update this record when sufficient computing resources are available.",
+     "journal_ref": null,
+     "story": "masur-veech-volumes",
+     "takeaway": "First two large-genus corrections to normalized Masur–Veech volumes of labelled $D$-dimensional odd quadratic strata, uniform for $O(\\log{D})$ simple poles, via Schur $Q$-functions. The first is $-\\pi^2/(24D)$.",
+     "result": "In the principal stratum with $n$ poles, the ratio of the volume to its conjectured product tends to 1 iff $n=o(g^{2/3})$, and the area Siegel–Veech constant tends to $1/4$ iff $n=o(\\sqrt{g})$. For fixed $n$, the ratio has a full expansion in $1/g$ with coefficients in $\\mathbb{Q}[\\pi^2,n]$. Horizontal cylinder counts on square-tiled surfaces in non-hyperelliptic components of unlabelled odd strata with boundedly many poles satisfy a mod-Poisson law after taking the area cutoff to infinity.",
+     "method": "General odd strata: sum over cylinder pairings with Schur $Q$-function identities, then subtract disconnected and wall terms. Principal strata: uniform asymptotics of the linear Hodge polynomial on a complex disc, with saddle points when $n$ grows.",
+     "context": "[Möller–Prado](https://arxiv.org/abs/2605.27611) identify the completed volume with an intersection on the double ramification cycle. The fixed-$n$ expansion proves a conjecture of [Yang–Zagier–Zhang](https://arxiv.org/abs/2005.02275).",
+     "kind": "theorem",
+     "authorship": "ai-assisted",
+     "evidence": "Hexagon: authorship mode “mixed”; tools: OpenAI ChatGPT",
+     "human_understanding": "some",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "parallel",
+       "target": "arxiv:2612.23334",
+       "note": "Both treat the volume conjecture for odd quadratic strata"
+      },
+      {
+       "type": "answers",
+       "target": "https://arxiv.org/abs/2005.02275",
+       "note": "Full volume expansion for fixed number of poles"
+      }
+     ],
+     "fact_check": "fixed"
+    },
+    {
+     "id": "zenodo:25305651",
+     "source": "Zenodo",
+     "url": "https://zenodo.org/records/25305652",
+     "title": "General-Genus Structure and a Root-Bound-Free Genus-3 Proof for One-Point Deformed Monotone Hurwitz Numbers (Lean 4 Formalization and Preprint)",
+     "authors": [
+      "Abdelli, Khaled"
+     ],
+     "date": "2026-12-16",
+     "categories": null,
+     "comments": "Zenodo Preprint;",
+     "journal_ref": null,
+     "story": "deformed-monotone-hurwitz",
+     "takeaway": "Real-rootedness and interlacing of one-point $t$-deformed monotone Hurwitz polynomials in genus 3, all degrees $d\\ge2$, via Legendre-derivative identities, with a Lean 4 formalization.",
+     "result": "In every genus $g\\ge1$, strict interlacing of the nonzero roots for $(g,d)$ and $(g-1,d+1)$ for all $d\\ge2$ implies strict interlacing in consecutive degrees at genus $g$. For fixed $d\\ge2$, as $g\\to\\infty$, the nonzero roots converge to $-j/(d-1-j)$, $1\\le j\\le d-2$. Real-rootedness for $g\\ge4$ is not proved.",
+     "context": "The manuscript lists the three conjectures as Conjecture 1.1. The author cites their own earlier manuscript for genus 2.",
+     "kind": "theorem",
+     "authorship": "undisclosed",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "answers",
+       "target": "https://arxiv.org/abs/2308.04015",
+       "note": "Genus-3 case of Conjectures 3.13 and 3.14"
+      }
+     ],
+     "fact_check": "fixed"
+    }
+   ]
+  },
+  {
+   "title": "Cohomology of moduli of pointed curves",
+   "items": [
+    {
+     "id": "arxiv:2612.26956",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.26956",
+     "title": "Hodge Modules, Decomposition Theorem, and Moduli of Curves",
+     "authors": [
+      "Shend Zhjeqi"
+     ],
+     "date": "2026-12-17",
+     "categories": [
+      "math.AG"
+     ],
+     "comments": "41 pages, 5 commutative diagrams",
+     "journal_ref": "",
+     "story": "decomposition-forgetful-maps",
+     "takeaway": "Hodge-module decompositions for genus-zero forgetful maps and one- or two-point forgetful maps in any genus; every boundary stratum closure eventually becomes a support.",
+     "result": "For $\\overline{M}_{0,n}\\to\\overline{M}_{0,m}$, the closure of the $\\Gamma$-stratum is a support iff $\\Gamma$ has at most $n-m$ edges, with recursively computed multiplicities. For the universal curve over $\\overline{\\mathcal{M}}_{g,n}$, the only proper supports are separating boundary divisors. In any genus, the $\\Gamma$-stratum closure is a support once at least $3|E(\\Gamma)|$ markings are forgotten.",
+     "method": "Forgetting one point: guess the summands from cycle classes and check stalks by proper base change. Eventual supports: a cycle $(\\overline{M}_{0,5})^{E(\\Gamma)}$ on a normal slice has self-intersection $2^{|E(\\Gamma)|}\\ne0$.",
+     "context": "[Zhang](https://arxiv.org/abs/2608.10461) proved that every stratum closure eventually occurs, via Hassett wall-crossing. The author describes the overlap and adds Hodge-module data, genus-zero multiplicities and the two-point case.",
+     "kind": "theorem",
+     "authorship": "ai-assisted",
+     "evidence": "used ChatGPT to discuss possible approaches to arguments concerning the decomposition theorem, to test formulations, and to improve the exposition",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "overlaps",
+       "target": "https://arxiv.org/abs/2608.10461",
+       "note": "Eventual supports and universal curve, by different methods"
+      }
+     ],
+     "fact_check": "ok"
+    },
+    {
+     "id": "arxiv:2612.26965",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.26965",
+     "title": "Supports for Moduli Spaces of Curves of Genus 1",
+     "authors": [
+      "Shend Zhjeqi"
+     ],
+     "date": "2026-12-17",
+     "categories": [
+      "math.AG"
+     ],
+     "comments": "13 pages, 5 commutative diagrams, 2 appendices",
+     "journal_ref": "",
+     "story": "decomposition-forgetful-maps",
+     "takeaway": "Forgetting $k$ markings onto $\\overline{\\mathcal{M}}_{1,n}$, $n\\ge1$, the $\\Gamma$-stratum closure is a strict support iff $e(\\Gamma)\\le{k}$ (no self-loop) or $e(\\Gamma)+2\\le{k}$ (self-loop).",
+     "result": "Here $e(\\Gamma)$ is the number of edges of the stable graph. The theorem determines supports only, not multiplicities or the variations of Hodge structure on them.",
+     "method": "Without self-loops, cut edges and induct down to genus zero. With a self-loop, smoothing that node induces an isomorphism on top fibre cohomology. Together with mixed-Tate parity and relative hard Lefschetz, this excludes a summand until two more markings are forgotten.",
+     "context": "Refines in genus one the bound of $3e(\\Gamma)$ forgotten markings from the author's [companion paper](https://arxiv.org/abs/2612.26956), whose genus-zero and two-point decompositions it uses.",
+     "kind": "theorem",
+     "authorship": "ai-assisted",
+     "evidence": "was suggested by AI, and by further discussions, a correct proof was generated and the author corrected, cleaned, and modified the arguments",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "uses",
+       "target": "arxiv:2612.26956",
+       "note": "Genus-zero and two-point decompositions as input"
+      }
+     ],
+     "fact_check": "fixed"
+    },
+    {
+     "id": "hexagon:2612.02926",
+     "source": "Hexagon",
+     "url": "https://hexagonmath.org/abs/2612.02926v1",
+     "title": "Level-one cusp motives on smooth projective schemes over the integers",
+     "authors": [
+      "Xuyang Peng"
+     ],
+     "date": "2026-12-16",
+     "categories": [
+      "math.AG",
+      "math.NT"
+     ],
+     "comments": "20 pages. The accompanying Python script reproduces Table 1.",
+     "journal_ref": null,
+     "story": "cusp-motives-m1n",
+     "takeaway": "Smooth projective compactifications $Y_n$ of $M_{1,n}$ over $\\mathbb{Z}$, $n\\ge5$; for $n\\ge6$ the generic fibre's sign part is Scholl's level-one motive, via blowups of Lekili–Polishchuk's space.",
+     "result": "$Y_{11}$ is smooth projective over $\\mathbb{Z}$ of relative dimension 11. Its odd cohomology is the two-dimensional representation of $\\Delta$, so $h^{11,0}=1$, and the rest of its rational relative Chow motive is Tate. In general $h(Y_n)$ over $\\mathbb{Z}$ is a sum of Tate motives and twists of sign summands $A_a$, $11\\le a\\le n$ odd.",
+     "method": "Blow up elliptic $k$-fold point strata, $k\\ge6$, in descending $k$; smoothness over $\\mathbb{Z}$ follows by induction from vertex blowups of affine cones. The motive splits because intersection pairings of generating correspondences reduce to scalar matrices.",
+     "context": "The sign projector on $\\overline{\\mathcal{M}}_{1,n}$ goes back to Consani–Faber. The example answers a question of Wieland on smooth proper schemes over $\\mathbb{Z}$ with a nonzero off-diagonal Hodge number.",
+     "kind": "theorem",
+     "authorship": "ai-generated",
+     "evidence": "Hexagon: authorship mode “no-human-author-claimed”; tools: OpenAI ChatGPT GPT-6.3 Astra",
+     "human_understanding": "none",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "fact_check": "ok"
+    }
+   ]
+  },
+  {
+   "title": "Gamma Conjecture II",
+   "items": [
+    {
+     "id": "hexagon:2612.02777",
+     "source": "Hexagon",
+     "url": "https://hexagonmath.org/abs/2612.02777v1",
+     "title": "Gamma Conjecture II for symplectic flags of rank six",
+     "authors": [
+      "Christopher D. Long"
+     ],
+     "date": "2026-12-16",
+     "categories": [
+      "math.AG"
+     ],
+     "comments": "",
+     "journal_ref": null,
+     "story": "semisimple-quantum-cohomology",
+     "takeaway": "Computer-assisted proof for all rank-six symplectic partial flags; in any rank, the conjecture for a flag reduces to the symplectic Grassmannian of its largest subspace.",
+     "result": "At a tame point of the connected large-radius big quantum germ, with lifted divisor logarithms and an admissible phase, the ordered asymptotic classes are $\\widehat{\\Gamma}\\,\\mathrm{Ch}(E_i)$ for a full exceptional collection, for all 63 nonempty flag types in $\\mathbb{C}^{12}$.",
+     "method": "Compare asymptotic filtrations for relative Grassmannians, including fibres with repeated Euler eigenvalues. On four intermediate maximal quotients, rotation symmetry reduces 641 nonzero columns to 71 outgoing solutions, identified with mutations of exceptional collections by integer certificates.",
+     "context": "The statement for all ranks up to six also uses the author's [paper on ranks four and five](https://hexagonmath.org/abs/2612.02741v1).",
+     "kind": "theorem",
+     "authorship": "ai-generated",
+     "evidence": "Hexagon: authorship mode “no-human-author-claimed”",
+     "human_understanding": "none",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "uses",
+       "target": "hexagon:2612.02741",
+       "note": "Ranks four and five, and the relative comparison"
+      },
+      {
+       "type": "extends",
+       "target": "hexagon:2612.02702",
+       "note": "From consecutive dimensions to arbitrary flag types"
+      }
+     ],
+     "fact_check": "fixed"
+    },
+    {
+     "id": "hexagon:2612.02741",
+     "source": "Hexagon",
+     "url": "https://hexagonmath.org/abs/2612.02741v1",
+     "title": "Gamma Conjecture II for symplectic flags of ranks four and five",
+     "authors": [
+      "Christopher D. Long"
+     ],
+     "date": "2026-12-16",
+     "categories": [
+      "math.AG"
+     ],
+     "comments": "",
+     "journal_ref": null,
+     "story": "semisimple-quantum-cohomology",
+     "takeaway": "Computer-assisted proof for every symplectic partial flag variety of ranks four and five, via Laplace pairings with rigorous error bounds and explicit mutation words.",
+     "method": "On seven nonprojective maximal quotients, asymptotic classes at simple nonzero Euler eigenvalues are computed numerically with certified bounds. The remaining classes lie in a lattice of rank at most four, whose semiorthonormal bases form one mutation orbit up to signs.",
+     "kind": "theorem",
+     "authorship": "ai-generated",
+     "evidence": "Hexagon: authorship mode “no-human-author-claimed”",
+     "human_understanding": "none",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "uses",
+       "target": "hexagon:2612.02702",
+       "note": "Adapts its projective-bundle comparison"
+      }
+     ],
+     "fact_check": "ok"
+    },
+    {
+     "id": "hexagon:2612.02702",
+     "source": "Hexagon",
+     "url": "https://hexagonmath.org/abs/2612.02702v1",
+     "title": "Gamma Conjecture II for complete symplectic flags",
+     "authors": [
+      "Christopher D. Long"
+     ],
+     "date": "2026-12-16",
+     "categories": [
+      "math.AG"
+     ],
+     "comments": "",
+     "journal_ref": null,
+     "story": "semisimple-quantum-cohomology",
+     "takeaway": "Proof in every rank for complete symplectic flags, and for isotropic flags of consecutive dimensions $1,\\dots,k$, by following asymptotic filtrations through projective bundle towers.",
+     "result": "The asymptotic classes are realized by mutations and shifts starting from either the projective bundle collection or Samokhin–van der Kallen's. For every other symplectic partial flag the paper obtains an equivariant exceptional basis of $K$-classes. Lifting it to objects in general is left open.",
+     "kind": "theorem",
+     "authorship": "ai-generated",
+     "evidence": "Hexagon: authorship mode “no-human-author-claimed”",
+     "human_understanding": "none",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "fact_check": "fixed"
+    }
+   ],
+   "connection": "With the paper on ranks four and five, the rank-six paper gives the conjecture for all symplectic partial flags of rank at most six."
+  }
+ ],
+ "adjacent": [
+  {
+   "id": "hexagon:2612.02803",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.02803v1",
+   "title": "Nonbirational Fourier-Mukai partners of cubic fourfolds",
+   "authors": [
+    "Buer Baji"
+   ],
+   "line": "Counterexamples to a conjecture of Huybrechts, using symmetries of genus-0 Gromov–Witten invariants."
+  },
+  {
+   "id": "hexagon:2612.02604",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.02604v1",
+   "title": "A determinant polarization for a rank-two PT moduli space on a quadric-quartic Calabi-Yau threefold",
+   "authors": [
+    "Bingyu Xia"
+   ],
+   "line": "Projectivity for one class of rank two and degree zero; no invariants computed."
+  },
+  {
+   "id": "arxiv:2612.26118",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.26118",
+   "title": "Resurgence of topological string, 4d/5d gauge theories and $τ$-functions",
+   "authors": [
+    "Simon Douaud",
+    "Jie Gu",
+    "Gengbei Guo"
+   ],
+   "line": "Compares Stokes constants with Donaldson–Thomas invariants, analytically and numerically."
+  },
+  {
+   "id": "arxiv:2612.26097",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.26097",
+   "title": "Gamma-integral FJRW periods and critical $L$-values",
+   "authors": [
+    "Wu-yen Chuang",
+    "Yi-Jing Tseng"
+   ],
+   "line": "Sextic Landau–Ginzburg model; values $L(f,3)$ and $L(f,1)$ at the Fermat point."
+  },
+  {
+   "id": "arxiv:2612.26816",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.26816",
+   "title": "Trace coordinates at Infinity and the geometric $P=W$ conjecture",
+   "authors": [
+    "Pengfei Huang",
+    "Tao Su"
+   ],
+   "line": "$\\mathrm{SL}_n$ and $\\mathrm{GL}_n$, genus $g\\ge2$, every degree, including nongeneric central twists."
+  },
+  {
+   "id": "arxiv:2612.27055",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.27055",
+   "title": "Embedded multiple curves and the integrability of ribbons",
+   "authors": [
+    "Enrico Arbarello",
+    "Andrea Bruno",
+    "Margherita Lelli-Chiesa"
+   ],
+   "line": "Short proof of Wahl's extendability theorem for canonical curves; examples with Prym-canonical curves."
+  },
+  {
+   "id": "arxiv:2612.26560",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.26560",
+   "title": "Kuznetsov's conjecture on jumping lines for $V_5$: sharp threshold and counterexamples",
+   "authors": [
+    "Qi Sun"
+   ],
+   "line": "Rank-two instantons: holds for charge at most 6, fails at charge 7."
+  },
+  {
+   "id": "arxiv:2612.26214",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.26214",
+   "title": "Twisted Beauville-Voisin class is Beauville-Voisin",
+   "authors": [
+    "Shenxu Li",
+    "Zhiyuan Li"
+   ],
+   "line": "Twisted and ordinary Shen–Yin–Zhao filtrations on $\\mathrm{CH}_0$ of a K3 surface agree."
+  },
+  {
+   "id": "arxiv:2612.25555",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.25555",
+   "title": "Homological mirror symmetry for the Cox category",
+   "authors": [
+    "Andrew Hanlon",
+    "Jeff Hicks",
+    "Jesse Huang"
+   ],
+   "line": "Three independent proofs of the mirror equivalence for toric varieties sharing a Cox ring."
+  },
+  {
+   "id": "arxiv:2612.26741",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.26741",
+   "title": "Homotopy realization of hyperplane arrangements in stability manifolds of projective varieties",
+   "authors": [
+    "Tianle Mao",
+    "Dongjian Wu"
+   ],
+   "line": "Stability manifolds with nontrivial homotopy groups in every positive degree."
+  },
+  {
+   "id": "arxiv:2612.25799",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.25799",
+   "title": "Functorial divisor rules and moduli of polarised varieties",
+   "authors": [
+    "Caucher Birkar"
+   ],
+   "line": "Projective compactifications of some moduli of polarised K3, abelian and Enriques surfaces."
+  },
+  {
+   "id": "arxiv:2612.25967",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.25967",
+   "title": "Geodesic circles and the curvature of the Weil--Petersson metric",
+   "authors": [
+    "Kefeng Liu",
+    "Xiaolan Nie",
+    "Liangdi Zhang"
+   ],
+   "line": "Gives a $\\kappa_1$ intersection inequality; Kodaira fibrations satisfy $c_1^2/c_2<3-1/64$."
+  },
+  {
+   "id": "hexagon:2612.02775",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.02775v1",
+   "title": "Exact Stringy Denominators for Vector-Bundle Moduli over Curves",
+   "authors": [
+    "Taejun Kim"
+   ],
+   "line": "Semistable bundles of any rank and degree on curves of genus $g\\ge2$."
+  },
+  {
+   "id": "hexagon:2612.02868",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.02868v1",
+   "title": "Negative stringy Hodge numbers for fixed-determinant bundle moduli",
+   "authors": [
+    "Taejun Kim"
+   ],
+   "line": "Odd rank at least 3: four stringy Hodge numbers of $M_r\\times\\mathbb{P}^{r-1}$ equal $-g$."
+  },
+  {
+   "id": "hexagon:2612.02771",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.02771v1",
+   "title": "Stringy E-functions of Albanese fibres of sheaf moduli on abelian surfaces",
+   "authors": [
+    "Taejun Kim"
+   ],
+   "line": "One-dimensional sheaves, Mukai vector $(0,m\\Theta,0)$, every $m\\ge1$."
+  },
+  {
+   "id": "hexagon:2612.02681",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.02681v1",
+   "title": "Simultaneous point splitting and local equations for algebras with Hilbert function (1,d,3)",
+   "authors": [
+    "Robert Barritz"
+   ],
+   "line": "Completed local rings of Hilbert schemes of points at certain graded algebras."
+  },
+  {
+   "id": "hexagon:2612.02699",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.02699v1",
+   "title": "Independent Ceresa classes on a fixed elliptic cube",
+   "authors": [
+    "Christopher D. Long"
+   ],
+   "line": "Infinite-dimensional rational Griffiths group of $E^3$ when $j(E)$ has a suitable pole."
+  }
+ ],
+ "revisions": [],
+ "triage": [
+  {
+   "id": "arxiv:2612.25347",
+   "tier": "out",
+   "why": "Skolem problem, number theory"
+  },
+  {
+   "id": "arxiv:2612.25415",
+   "tier": "out",
+   "why": "Commutative algebra, syzygies of points"
+  },
+  {
+   "id": "arxiv:2612.25496",
+   "tier": "core",
+   "why": "Tautological relations, Pixton's conjecture"
+  },
+  {
+   "id": "arxiv:2612.25510",
+   "tier": "out",
+   "why": "Spanning trees of graph products"
+  },
+  {
+   "id": "arxiv:2612.25555",
+   "tier": "adjacent",
+   "why": "Toric homological mirror symmetry, no counts"
+  },
+  {
+   "id": "arxiv:2612.25572",
+   "tier": "out",
+   "why": "Exotic diffeomorphisms, vanishing cycles"
+  },
+  {
+   "id": "arxiv:2612.25640",
+   "tier": "out",
+   "why": "Twin primes, number theory"
+  },
+  {
+   "id": "arxiv:2612.25799",
+   "tier": "adjacent",
+   "why": "Moduli of polarised varieties, not enumerative"
+  },
+  {
+   "id": "arxiv:2612.25967",
+   "tier": "adjacent",
+   "why": "Weil–Petersson curvature with kappa class inequality"
+  },
+  {
+   "id": "arxiv:2612.25990",
+   "tier": "core",
+   "why": "Genus-zero GW invariants under blowups"
+  },
+  {
+   "id": "arxiv:2612.26046",
+   "tier": "out",
+   "why": "Vanishing theorems, singularities"
+  },
+  {
+   "id": "arxiv:2612.26052",
+   "tier": "out",
+   "why": "Arakelov inequalities, general Hodge theory"
+  },
+  {
+   "id": "arxiv:2612.26097",
+   "tier": "adjacent",
+   "why": "FJRW periods and L-values, not counts"
+  },
+  {
+   "id": "arxiv:2612.26103",
+   "tier": "out",
+   "why": "Representation theory, Schubert torsion"
+  },
+  {
+   "id": "arxiv:2612.26121",
+   "tier": "out",
+   "why": "Set-theoretic complete intersections"
+  },
+  {
+   "id": "arxiv:2612.26207",
+   "tier": "out",
+   "why": "Lifting Galois covers, local Oort groups"
+  },
+  {
+   "id": "arxiv:2612.26214",
+   "tier": "adjacent",
+   "why": "Zero-cycles on K3, twisted sheaves"
+  },
+  {
+   "id": "arxiv:2612.26317",
+   "tier": "out",
+   "why": "Structure of log Calabi–Yau pairs"
+  },
+  {
+   "id": "arxiv:2612.26371",
+   "tier": "out",
+   "why": "Categorical motivic integration"
+  },
+  {
+   "id": "arxiv:2612.26560",
+   "tier": "adjacent",
+   "why": "Moduli of instanton bundles"
+  },
+  {
+   "id": "arxiv:2612.26722",
+   "tier": "core",
+   "why": "Psi, kappa, lambda intersection numbers"
+  },
+  {
+   "id": "arxiv:2612.26741",
+   "tier": "adjacent",
+   "why": "Stability manifolds without counts"
+  },
+  {
+   "id": "arxiv:2612.26816",
+   "tier": "adjacent",
+   "why": "Geometric P=W for character varieties"
+  },
+  {
+   "id": "arxiv:2612.26845",
+   "tier": "core",
+   "why": "Operational Chow for moduli stacks, DR cycles"
+  },
+  {
+   "id": "arxiv:2612.26932",
+   "tier": "out",
+   "why": "Matrix eigenvalues, optimization"
+  },
+  {
+   "id": "arxiv:2612.26936",
+   "tier": "out",
+   "why": "Integral points on Büchi surface"
+  },
+  {
+   "id": "arxiv:2612.26941",
+   "tier": "out",
+   "why": "Complements, MMP"
+  },
+  {
+   "id": "arxiv:2612.26956",
+   "tier": "core",
+   "why": "Decomposition theorem for moduli of curves"
+  },
+  {
+   "id": "arxiv:2612.26965",
+   "tier": "core",
+   "why": "Decomposition theorem supports, genus one"
+  },
+  {
+   "id": "arxiv:2612.26971",
+   "tier": "out",
+   "why": "Noncommutative projective schemes, algorithms"
+  },
+  {
+   "id": "arxiv:2612.27025",
+   "tier": "out",
+   "why": "Poisson geometry of quiver varieties"
+  },
+  {
+   "id": "arxiv:2612.27037",
+   "tier": "out",
+   "why": "Rational parametrization of surfaces"
+  },
+  {
+   "id": "arxiv:2612.27055",
+   "tier": "adjacent",
+   "why": "Ribbons, canonical and Prym-canonical curves"
+  },
+  {
+   "id": "arxiv:2612.27100",
+   "tier": "out",
+   "why": "Unirationality of del Pezzo surfaces"
+  },
+  {
+   "id": "arxiv:2612.27120",
+   "tier": "out",
+   "why": "Rational surface automorphisms"
+  },
+  {
+   "id": "arxiv:2612.27129",
+   "tier": "core",
+   "why": "Log GW series, mock modularity"
+  },
+  {
+   "id": "arxiv:2612.27159",
+   "tier": "out",
+   "why": "Dynamical degrees on hyper-Kähler manifolds"
+  },
+  {
+   "id": "arxiv:2612.25290",
+   "tier": "core",
+   "why": "Refined Vafa–Witten invariants"
+  },
+  {
+   "id": "arxiv:2612.25324",
+   "tier": "core",
+   "why": "Higher-rank Donaldson invariants of toric surfaces"
+  },
+  {
+   "id": "arxiv:2612.25340",
+   "tier": "core",
+   "why": "Refined Vafa–Witten invariants of toric surfaces"
+  },
+  {
+   "id": "arxiv:2612.26118",
+   "tier": "adjacent",
+   "why": "Topological string resurgence, numerical DT comparison"
+  },
+  {
+   "id": "hexagon:2612.02366",
+   "tier": "out",
+   "why": "Arithmetic Shafarevich conjecture"
+  },
+  {
+   "id": "hexagon:2612.03074",
+   "tier": "out",
+   "why": "Quantum isometry groups"
+  },
+  {
+   "id": "hexagon:2612.03069",
+   "tier": "out",
+   "why": "MMP in positive characteristic"
+  },
+  {
+   "id": "hexagon:2612.03064",
+   "tier": "out",
+   "why": "Oda's question for lattice polytopes"
+  },
+  {
+   "id": "hexagon:2612.03058",
+   "tier": "out",
+   "why": "Nonabelian Chabauty, arithmetic"
+  },
+  {
+   "id": "hexagon:2612.03059",
+   "tier": "out",
+   "why": "Selmer groups"
+  },
+  {
+   "id": "hexagon:2612.03057",
+   "tier": "out",
+   "why": "Geometric Bombieri–Lang"
+  },
+  {
+   "id": "hexagon:2612.03047",
+   "tier": "out",
+   "why": "Selberg class"
+  },
+  {
+   "id": "hexagon:2612.03043",
+   "tier": "out",
+   "why": "Tensor ranks over finite fields"
+  },
+  {
+   "id": "hexagon:2612.03031",
+   "tier": "out",
+   "why": "Section conjecture"
+  },
+  {
+   "id": "hexagon:2612.03021",
+   "tier": "out",
+   "why": "Arithmetic dynamics"
+  },
+  {
+   "id": "hexagon:2612.02995",
+   "tier": "out",
+   "why": "Height pairings on abelian varieties"
+  },
+  {
+   "id": "hexagon:2612.02991",
+   "tier": "out",
+   "why": "Incidence divisors, algebraic cycles"
+  },
+  {
+   "id": "hexagon:2612.02987",
+   "tier": "out",
+   "why": "Heights in hyperplane pencils"
+  },
+  {
+   "id": "hexagon:2612.02949",
+   "tier": "out",
+   "why": "Outer Galois actions, CM elliptic curves"
+  },
+  {
+   "id": "hexagon:2612.02945",
+   "tier": "out",
+   "why": "Integral cycles on abelian varieties"
+  },
+  {
+   "id": "hexagon:2612.02974",
+   "tier": "out",
+   "why": "Wild ramification"
+  },
+  {
+   "id": "hexagon:2612.02944",
+   "tier": "out",
+   "why": "Group schemes"
+  },
+  {
+   "id": "hexagon:2612.02942",
+   "tier": "out",
+   "why": "Complexity of Hasse invariants"
+  },
+  {
+   "id": "hexagon:2612.02939",
+   "tier": "out",
+   "why": "q-hypergeometric systems"
+  },
+  {
+   "id": "hexagon:2612.02940",
+   "tier": "out",
+   "why": "Binary geometries for polygons"
+  },
+  {
+   "id": "hexagon:2612.02934",
+   "tier": "out",
+   "why": "Gog–Magog combinatorics"
+  },
+  {
+   "id": "hexagon:2612.02901",
+   "tier": "core",
+   "why": "Masur–Veech volumes, Siegel–Veech constants"
+  },
+  {
+   "id": "hexagon:2612.02909",
+   "tier": "out",
+   "why": "Topological Hochschild homology"
+  },
+  {
+   "id": "hexagon:2612.02828",
+   "tier": "out",
+   "why": "Chow rank of permanent, complexity"
+  },
+  {
+   "id": "hexagon:2612.02889",
+   "tier": "out",
+   "why": "Complex hyperbolic braid quotients"
+  },
+  {
+   "id": "hexagon:2612.02923",
+   "tier": "out",
+   "why": "Effective abc"
+  },
+  {
+   "id": "hexagon:2612.02922",
+   "tier": "out",
+   "why": "Height inequalities"
+  },
+  {
+   "id": "hexagon:2612.02920",
+   "tier": "out",
+   "why": "Wronskians, function-field abc"
+  },
+  {
+   "id": "hexagon:2612.02926",
+   "tier": "core",
+   "why": "Motives of compactified genus-one moduli"
+  },
+  {
+   "id": "hexagon:2612.02917",
+   "tier": "out",
+   "why": "Logarithmic jets, function-field abc"
+  },
+  {
+   "id": "hexagon:2612.02925",
+   "tier": "out",
+   "why": "Affine surfaces, étale maps"
+  },
+  {
+   "id": "hexagon:2612.02919",
+   "tier": "out",
+   "why": "Incidence divisors on abelian varieties"
+  },
+  {
+   "id": "hexagon:2612.02916",
+   "tier": "out",
+   "why": "Height inequalities"
+  },
+  {
+   "id": "hexagon:2612.02881",
+   "tier": "out",
+   "why": "Sato–Tate"
+  },
+  {
+   "id": "hexagon:2612.02879",
+   "tier": "out",
+   "why": "Automorphy of elliptic curves"
+  },
+  {
+   "id": "hexagon:2612.02872",
+   "tier": "out",
+   "why": "Summation polynomials of elliptic curves"
+  },
+  {
+   "id": "hexagon:2612.02869",
+   "tier": "out",
+   "why": "Frobenius liftings, toric fibrations"
+  },
+  {
+   "id": "hexagon:2612.02865",
+   "tier": "out",
+   "why": "Degree of one secant variety"
+  },
+  {
+   "id": "hexagon:2612.02868",
+   "tier": "adjacent",
+   "why": "Stringy Hodge numbers of bundle moduli"
+  },
+  {
+   "id": "hexagon:2612.02866",
+   "tier": "out",
+   "why": "Ball quotients and sporadic groups"
+  },
+  {
+   "id": "hexagon:2612.02850",
+   "tier": "out",
+   "why": "Positive tropical Grassmannian, Gröbner bases"
+  },
+  {
+   "id": "hexagon:2612.02859",
+   "tier": "out",
+   "why": "Lychrel numbers"
+  },
+  {
+   "id": "hexagon:2612.02845",
+   "tier": "out",
+   "why": "Positive geometry of orthogonal Grassmannian"
+  },
+  {
+   "id": "hexagon:2612.02843",
+   "tier": "out",
+   "why": "Positroid-type strata, singularities"
+  },
+  {
+   "id": "hexagon:2612.02846",
+   "tier": "out",
+   "why": "Stringy Hodge numbers, singularities"
+  },
+  {
+   "id": "hexagon:2612.02816",
+   "tier": "out",
+   "why": "Critical varieties in Grassmannians"
+  },
+  {
+   "id": "hexagon:2612.02826",
+   "tier": "out",
+   "why": "Hodge loci and flux tadpoles"
+  },
+  {
+   "id": "hexagon:2612.02814",
+   "tier": "out",
+   "why": "Dynamical André–Oort"
+  },
+  {
+   "id": "hexagon:2612.02809",
+   "tier": "out",
+   "why": "Hodge classes in flux landscape"
+  },
+  {
+   "id": "hexagon:2612.02807",
+   "tier": "out",
+   "why": "Lex-plus-powers, commutative algebra"
+  },
+  {
+   "id": "hexagon:2612.02803",
+   "tier": "adjacent",
+   "why": "Cubic fourfolds; uses GW symmetries"
+  },
+  {
+   "id": "hexagon:2612.02794",
+   "tier": "out",
+   "why": "Rouquier dimension"
+  },
+  {
+   "id": "hexagon:2612.02789",
+   "tier": "out",
+   "why": "Mordell–Lang in positive characteristic"
+  },
+  {
+   "id": "hexagon:2612.02783",
+   "tier": "out",
+   "why": "Vanishing moments of polynomials"
+  },
+  {
+   "id": "hexagon:2612.02779",
+   "tier": "out",
+   "why": "Hessian singularities of surface families"
+  },
+  {
+   "id": "hexagon:2612.02782",
+   "tier": "out",
+   "why": "Kähler groups"
+  },
+  {
+   "id": "hexagon:2612.02778",
+   "tier": "out",
+   "why": "Stringy invariants of hypersurface singularities"
+  },
+  {
+   "id": "hexagon:2612.02777",
+   "tier": "core",
+   "why": "Gamma Conjecture II, quantum cohomology"
+  },
+  {
+   "id": "hexagon:2612.02775",
+   "tier": "adjacent",
+   "why": "Stringy E-functions of bundle moduli"
+  },
+  {
+   "id": "hexagon:2612.02769",
+   "tier": "out",
+   "why": "Division fields of elliptic curves"
+  },
+  {
+   "id": "hexagon:2612.02767",
+   "tier": "out",
+   "why": "Multiplicatively dependent triples"
+  },
+  {
+   "id": "hexagon:2612.02762",
+   "tier": "out",
+   "why": "Diophantine tuples"
+  },
+  {
+   "id": "hexagon:2612.02771",
+   "tier": "adjacent",
+   "why": "Stringy E-functions of sheaf moduli"
+  },
+  {
+   "id": "hexagon:2612.02759",
+   "tier": "out",
+   "why": "Selmer groups and class groups"
+  },
+  {
+   "id": "hexagon:2612.02755",
+   "tier": "out",
+   "why": "Elliptic non-Wieferich primes"
+  },
+  {
+   "id": "hexagon:2612.02751",
+   "tier": "out",
+   "why": "Consequences of Beal's conjecture"
+  },
+  {
+   "id": "hexagon:2612.02748",
+   "tier": "out",
+   "why": "Cyclotomic Diophantine equations"
+  },
+  {
+   "id": "hexagon:2612.02710",
+   "tier": "out",
+   "why": "Generalized Fermat equation"
+  },
+  {
+   "id": "hexagon:2612.02750",
+   "tier": "out",
+   "why": "Hodge conjecture for Fermat fourfolds"
+  },
+  {
+   "id": "hexagon:2612.02741",
+   "tier": "core",
+   "why": "Gamma Conjecture II, quantum cohomology"
+  },
+  {
+   "id": "hexagon:2612.02681",
+   "tier": "adjacent",
+   "why": "Local structure of Hilbert schemes of points"
+  },
+  {
+   "id": "hexagon:2612.02702",
+   "tier": "core",
+   "why": "Gamma Conjecture II, quantum cohomology"
+  },
+  {
+   "id": "hexagon:2612.02699",
+   "tier": "adjacent",
+   "why": "Ceresa cycles, Griffiths groups"
+  },
+  {
+   "id": "hexagon:2612.02679",
+   "tier": "out",
+   "why": "Specialization of covers, arithmetic"
+  },
+  {
+   "id": "hexagon:2612.02658",
+   "tier": "out",
+   "why": "Categorical reconstruction of Calabi–Yau varieties"
+  },
+  {
+   "id": "hexagon:2612.02655",
+   "tier": "out",
+   "why": "Iitaka subadditivity"
+  },
+  {
+   "id": "hexagon:2612.02656",
+   "tier": "out",
+   "why": "Elliptic divisibility sequences"
+  },
+  {
+   "id": "hexagon:2612.02657",
+   "tier": "out",
+   "why": "Hardness of tensor border rank"
+  },
+  {
+   "id": "hexagon:2612.02654",
+   "tier": "out",
+   "why": "Birational section conjecture"
+  },
+  {
+   "id": "hexagon:2612.02647",
+   "tier": "out",
+   "why": "Tate conjecture for powers of K3"
+  },
+  {
+   "id": "hexagon:2612.02639",
+   "tier": "out",
+   "why": "Derived embeddings and canonical rings"
+  },
+  {
+   "id": "hexagon:2612.02636",
+   "tier": "core",
+   "why": "Stable pairs and GV invariants of CY3s"
+  },
+  {
+   "id": "hexagon:2612.02634",
+   "tier": "out",
+   "why": "Arithmetic Kudla–Rapoport intersections"
+  },
+  {
+   "id": "hexagon:2612.02632",
+   "tier": "out",
+   "why": "Hida families, deformation rings"
+  },
+  {
+   "id": "hexagon:2612.02627",
+   "tier": "out",
+   "why": "Categorical resolutions"
+  },
+  {
+   "id": "hexagon:2612.02645",
+   "tier": "out",
+   "why": "Selmer sections, anabelian geometry"
+  },
+  {
+   "id": "hexagon:2612.02638",
+   "tier": "out",
+   "why": "Zagier's polylogarithm conjecture"
+  },
+  {
+   "id": "hexagon:2612.02624",
+   "tier": "out",
+   "why": "p-curvature of connections"
+  },
+  {
+   "id": "hexagon:2612.02604",
+   "tier": "adjacent",
+   "why": "Projectivity of one PT moduli space"
+  },
+  {
+   "id": "hexagon:2612.02610",
+   "tier": "out",
+   "why": "Intersections of polynomial lemniscates"
+  },
+  {
+   "id": "hexagon:2612.02618",
+   "tier": "out",
+   "why": "Tate conjecture for K3 powers"
+  },
+  {
+   "id": "hexagon:2612.02614",
+   "tier": "out",
+   "why": "Tropical Monge–Ampère equations"
+  },
+  {
+   "id": "hexagon:2612.01820",
+   "tier": "out",
+   "why": "Group schemes, Grothendieck manuscripts"
+  },
+  {
+   "id": "hexagon:2612.02601",
+   "tier": "out",
+   "why": "Tropical Monge–Ampère equations"
+  },
+  {
+   "id": "hexagon:2612.02550",
+   "tier": "out",
+   "why": "Profinite fundamental group exercise"
+  },
+  {
+   "id": "zenodo:25295692",
+   "tier": "out",
+   "why": "Software bundle, no research-level enumerative statement"
+  },
+  {
+   "id": "zenodo:25305651",
+   "tier": "core",
+   "why": "Deformed monotone Hurwitz numbers"
+  },
+  {
+   "id": "zenodo:25297543",
+   "tier": "out",
+   "why": "Genomic archives, keyword false positive"
+  },
+  {
+   "id": "zenodo:25297500",
+   "tier": "out",
+   "why": "Genomic annotation, keyword false positive"
+  },
+  {
+   "id": "zenodo:25264546",
+   "tier": "out",
+   "why": "Proof automation, keyword false positive"
+  },
+  {
+   "id": "zenodo:25296247",
+   "tier": "out",
+   "why": "Collatz cycles, keyword false positive"
+  },
+  {
+   "id": "github:schmittj/EnumerativeGeometryHub",
+   "tier": "out",
+   "why": "This project's own repository"
+  },
+  {
+   "id": "web:f3af3ce1590b",
+   "tier": "out",
+   "why": "Same title and result covered 2026-12-16 (hexagon:2612.02543)"
+  }
+ ],
+ "new_stories": {
+  "tautological-relations-completeness": {
+   "title": "Completeness of tautological relations on $\\overline{\\mathcal{M}}_{g,n}$",
+   "summary": "Whether Pixton's 3-spin relations generate all tautological relations on $\\overline{\\mathcal{M}}_{g,n}$ in Chow or cohomology: candidate counterexamples, and completeness checks for Faber–Zagier relations on $\\mathcal{M}_g$."
+  },
+  "inequalities-tautological-integrals": {
+   "title": "Inequalities for tautological intersection numbers",
+   "summary": "Log-concavity, balancing and extremal values of $\\psi$-, $\\kappa$- and $\\lambda$-integrals on $\\overline{\\mathcal{M}}_{g,n}$, proved via nef classes, Khovanskii–Teissier inequalities and Lorentzian polynomials."
+  },
+  "refined-vafa-witten-surfaces": {
+   "title": "Refined Vafa–Witten invariants of surfaces",
+   "summary": "Computing refined Vafa–Witten and higher-rank Donaldson invariants of algebraic surfaces by residue formulas, $U$-plane integrals and wall-crossing, and the (mock) modularity of their generating functions."
+  },
+  "castelnuovo-bounds-gv": {
+   "title": "Castelnuovo bounds and Gopakumar–Vafa vanishing",
+   "summary": "Sharp genus bounds for degree-$d$ curves on Calabi–Yau threefolds, the resulting vanishing of Gopakumar–Vafa invariants, and the values of the invariants near the bound."
+  },
+  "log-gw-mock-modularity": {
+   "title": "Mock modularity of log Gromov–Witten series",
+   "summary": "Mock modular and Jacobi properties, with holomorphic anomaly equations, of log Gromov–Witten generating series of rational elliptic and $q$-Painlevé surfaces, via mirror algebras or Vafa–Witten theory."
+  },
+  "deformed-monotone-hurwitz": {
+   "title": "Zeros of deformed monotone Hurwitz polynomials",
+   "summary": "Real-rootedness and interlacing conjectures of Coulter, Do and Moskovsky for $t$-deformed monotone Hurwitz numbers, genus by genus, and their large-genus root limits."
+  },
+  "decomposition-forgetful-maps": {
+   "title": "Decomposition theorem for forgetful maps",
+   "summary": "Supports, local systems and multiplicities in the decomposition theorem for forgetful morphisms $\\overline{\\mathcal{M}}_{g,m}\\to\\overline{\\mathcal{M}}_{g,n}$ and their Hassett-space variants."
+  },
+  "cusp-motives-m1n": {
+   "title": "Cusp form motives from $\\mathcal{M}_{1,n}$",
+   "summary": "Realizing motives of level-one cusp forms in compactifications of moduli of pointed genus-one curves, including integral models with good reduction everywhere."
+  }
+ },
+ "meta": {
+  "model": "Claude Opus 5.5",
+  "engine": "claude",
+  "seconds": 494,
+  "exit": 0,
+  "warnings": [],
+  "candidates": 145,
+  "collector_errors": [],
+  "job": ".work/jobs/claude-2026-12-17-20261217-084937",
+  "factcheck": {
+   "model": "GPT-6.3 Astra",
+   "seconds": 376,
+   "job": ".work/jobs/check-codex-2026-12-17-20261217-085753",
+   "log": [
+    "group 1.connection: 'The papers present themselves as parallel: residue formulas on toric surfaces, reaching rank three, versus a rank-two $U' -> 'The toric residue computations reach rank three for both Donaldson and refined Vafa–Witten invariants, while the $U$-pla'",
+    "arxiv:2612.26722.takeaway: 'Generating polynomials of mixed $\\psi$-, $\\kappa$-, $\\lambda$-integrals on $\\overline{\\mathcal{M}}_{g,n}$ are Lorentzian' -> 'Exponential generating polynomials of mixed $\\psi$-, $\\kappa$-, $\\lambda$-integrals on $\\overline{\\mathcal{M}}_{g,n}$ ar'",
+    "arxiv:2612.26722.result: 'For $g\\ge2$, a top-degree integral of $\\psi$-powers, $\\kappa_{a_r}$ and $\\lambda_{j_w}$ over $\\mathbb{C}$ is positive if' -> 'For $g\\ge2$, a top-degree integral of $\\psi$-powers, $\\kappa_{a_r}$ and $\\lambda_{j_w}$ over $\\mathbb{C}$ is positive if'",
+    "arxiv:2612.26722.method: 'Each $\\kappa_a$ is a pushforward of a $\\psi$-power, and each $\\lambda_j$ a pushforward of powers of $c_1(\\mathcal{O}(1))' -> 'Each $\\kappa_a$ is a pushforward of a $\\psi$-power, and in positive genus each $\\lambda_j$ a pushforward of powers of $c'",
+    "arxiv:2612.26722: problem: Theorem A uses exponential generating polynomials. Theorem C requires at least one $\\psi$ or $\\kappa$ variable, excluding the zero polynomial.",
+    "arxiv:2612.26722: problem: Theorem E gives a central limit theorem for the index sampled with probabilities proportional to the integrals.",
+    "arxiv:2612.26722: problem: The projective Hodge bundle pushforward requires $g\\ge1$ (proof of Theorem A, §3).",
+    "arxiv:2612.26845.result: 'For $f:X\\to Y$ whose relative diagonal has affine fibres, and any coefficient ring, the four theories agree when $Y$ is ' -> 'For quasi-separated $f:X\\to Y$ between quasi-separated stacks locally of finite type over a field, with affine relative '",
+    "arxiv:2612.26845: problem: Theorem 1.4 uses §1's quasi-separation and local finite type conventions. Proposition 2.12(K3) specifies DM type, relative perfect obstruction theory and quotient stratification for virtual pullbacks.",
+    "arxiv:2612.25340.result: 'At rank two and even $c_1$, the zero-flux residue at the mass-dependent pole removes all $\\Omega$-background dependence ' -> 'At rank two and even $c_1$, adding the zero-flux residue at the mass-dependent pole removes all $\\Omega$-background depe'",
+    "arxiv:2612.25340: problem: The cancellation and agreement concern the rank-two residue sum including the extra pole, checked to finite orders on the listed surfaces (§1, §§3–5).",
+    "arxiv:2612.25290.result: 'A one-point residue gives the generating function for all blowups of $\\mathbb{P}^2$, evaluated explicitly for $\\mathbb{P' -> 'A one-point residue gives the generating function for all blowups of $\\mathbb{P}^2$ at $J=H$, the pullback of the hyperp'",
+    "arxiv:2612.25290.method: 'The Seiberg–Witten geometry comes from the elliptic Ruijsenaars–Schneider system. Couplings to the flavour background ar' -> 'The Seiberg–Witten geometry comes from the elliptic Ruijsenaars–Schneider system. Couplings to the flavour background ar'",
+    "arxiv:2612.25290.context: 'The rational-surface results are compared with the toric residue computations of [Khlaif–Pioline–Tanzini](https://arxiv.' -> 'The rational-surface results are compared with the toric residue computations of [Khlaif–Pioline–Tanzini](https://arxiv.'",
+    "arxiv:2612.25290.conditional_on: [] -> ['Pointwise equality of ultraviolet and infrared blowup factors (118) for the flavour couplings', 'Expected level-by-level sign cancellation in the Kaluza–Klein towers for the canonical twist', 'Relative singularity weights $c_j^{-1}$ in (139), fixed for K3 by imposing S-duality and matching the unrefined limit']",
+    "arxiv:2612.25290: problem: The UV and IR blowup factors are assumed equal pointwise (118). The determinant sign cancellation in the Kaluza–Klein towers is expected (§3).",
+    "arxiv:2612.25290: problem: The singularity weights following (139) are conjectured. The K3 normalization is matched to (203) in §5.",
+    "arxiv:2612.25290: problem: The blowup formula (164) takes $J=H$. The Hirzebruch evaluations use $J\\propto-K$ (§§1, 4).",
+    "arxiv:2612.25290: problem: §2 assumes closed oriented four-manifolds with odd $b_2^+$. The singularity calculation assumes Seiberg–Witten simple type after (138).",
+    "arxiv:2612.25324.takeaway: 'A path-integral derivation of Nekrasov's residue formula for equivariant Donaldson invariants of compact toric surfaces ' -> 'A path-integral derivation of Nekrasov's residue formula for equivariant Donaldson invariants of smooth compact toric su'",
+    "arxiv:2612.25324.context: 'The derivation covers irreducible connections; the extension to strictly semistable sectors is stated as an additional a' -> 'The derivation covers irreducible connections. The extension to strictly semistable sectors is stated as an additional a'",
+    "arxiv:2612.25324.conditional_on: ['Jeffrey–Kirwan boundary prescription for strictly semistable sectors'] -> ['Jeffrey–Kirwan boundary prescription for strictly semistable sectors', 'Sufficiency of the experimentally chosen flux cutoff for the rank-three expansions', 'Analytic reduction of the path integral to bifiltrations and cancellation of unstable flux orbits in the full sum']",
+    "arxiv:2612.25324: problem: The abstract and §1 require smooth compact toric surfaces.",
+    "arxiv:2612.25324: problem: §6.1 tests the rank-three flux cutoff by increasing it. No effective bound certifies completeness.",
+    "arxiv:2612.25324: problem: §7.1 distinguishes the shared origin residues from additional mass-sector contributions in the refined Vafa–Witten calculation.",
+    "arxiv:2612.25324: problem: §3 defers the analytic reduction. §5.4 outlines unstable-orbit cancellation using the expected divisibility (5.29), with selected orbits checked in §6.1.",
+    "hexagon:2612.02636.takeaway: 'For complete intersection CY3s of degree $\\kappa$, GV invariants near the sharp genus bound are computed when $d\\ge22\\ka' -> 'For smooth complete intersection CY3s of degree $\\kappa$, GV invariants near the sharp genus bound are computed when $d\\'",
+    "hexagon:2612.02636.result: 'Let $G(d)$ be Liu's periodically corrected bound. It is the maximal genus of degree-$d$ curves for $d\\ge22\\kappa$, and f' -> 'Let $G(d)$ be Liu's periodically corrected bound. It is the maximal arithmetic genus of degree-$d$ curves for $d\\ge22\\ka'",
+    "hexagon:2612.02636: problem: Theorems 1.1–1.2 assume smooth complete intersections. The bundle is Brauer–Severi, with only étale local triviality asserted.",
+    "hexagon:2612.02636: problem: Theorem 1.3, formula (1.5), combines Behrend-weighted Euler characteristics at defects up to $j$ for each GV invariant.",
+    "arxiv:2612.27129.takeaway: 'Genus-0 log GW series of rational surfaces with nef anticanonical nodal cycle $D$, $D^2=0$, are weak mixed mock Jacobi f' -> 'One-point genus-0 log GW series without insertions for rational surfaces with nef anticanonical nodal cycle $D$, $D^2=0$'",
+    "arxiv:2612.27129.result: 'The series and the theta-basis structure constants converge absolutely for characters $\\chi$ of $\\mathrm{Pic}(Y)$ with $' -> 'The series and the theta-basis structure constants converge absolutely for characters $\\chi$ of $\\mathrm{Pic}(Y)$ with $'",
+    "arxiv:2612.27129: problem: Equation (5.1) counts maps with one marked point and no insertions. Theorem C(3) applies to the normalized vector at each height.",
+    "arxiv:2612.25990.takeaway: 'Symplectic rational connectedness, defined by nonzero genus-0 GW tree invariants with two point insertions, passes to sy' -> 'Symplectic rational connectedness, characterized by nonzero primary genus-0 GW tree invariants with two point insertions'",
+    "arxiv:2612.25990.result: 'For a blowup $Y\\to X$ along a connected symplectic $S$ of complex codimension at least two, GW-stable ideals of $H^*(Y)$' -> 'For a symplectic blowup $Y\\to X$ along $S$ (both $X,S$ closed and connected, $\\mathrm{codim}_{\\mathbb{C}}S\\ge2$), GW-ide'",
+    "arxiv:2612.25990: problem: Theorem 1.1 requires closed connected manifolds and embedding-dependent stability on the centre. The reverse implication in Theorem 1.3 concerns rational connectedness.",
+    "arxiv:2612.25990: problem: Definition 2.16 and §2.2 use the minimal GW-ideal and the equivalent primary tree criterion.",
+    "arxiv:2612.25990: problem: Corollary 4.6 assumes the projective bundle symplectic forms specified before Theorem 4.1.",
+    "hexagon:2612.02901.takeaway: 'First two large-genus corrections to Masur–Veech volumes of $D$-dimensional odd quadratic strata, uniform for $O(\\log{D}' -> 'First two large-genus corrections to normalized Masur–Veech volumes of labelled $D$-dimensional odd quadratic strata, un'",
+    "hexagon:2612.02901.result: 'In the principal stratum with $n$ poles, the ratio of the volume to its conjectured product tends to 1 iff $n=o(g^{2/3})' -> 'In the principal stratum with $n$ poles, the ratio of the volume to its conjectured product tends to 1 iff $n=o(g^{2/3})'",
+    "hexagon:2612.02901.context: '[Möller–Prado](https://arxiv.org/abs/2612.23334) obtain the leading asymptotics for odd orders from KdV $\\tau$-functions' -> '[Möller–Prado](https://arxiv.org/abs/2605.27611) identify the completed volume with an intersection on the double ramifi'",
+    "hexagon:2612.02901: problem: Theorems 1.1 and 1.5 give expansions for the ratio of the labelled volume to the conjectured product.",
+    "hexagon:2612.02901: problem: §1.3 and Theorem 1.3 count maximal horizontal cylinders on square-tiled surfaces in unlabelled components, taking the area limit first.",
+    "hexagon:2612.02901: problem: §1.6.1 cites Möller–Prado [42], arXiv:2605.27611, for the double ramification formula. The linked KdV claim is unsupported.",
+    "zenodo:25305651.result: 'In every genus $g\\ge1$, strict interlacing between genera $g$ and $g-1$ implies strict interlacing in consecutive degree' -> 'In every genus $g\\ge1$, strict interlacing of the nonzero roots for $(g,d)$ and $(g-1,d+1)$ for all $d\\ge2$ implies stri'",
+    "zenodo:25305651.context: 'The conjectures are 3.13–3.15 of [Coulter–Do–Moskovsky](https://arxiv.org/abs/2308.04015). The author cites their own ea' -> 'The manuscript lists the three conjectures as Conjecture 1.1. The author cites their own earlier manuscript for genus 2.'",
+    "zenodo:25305651: problem: Theorem 1.2 requires interlacing across $(g,d)$ and $(g-1,d+1)$ for every degree, after removing the shared zero.",
+    "zenodo:25305651: problem: Conjecture 1.1 and reference [3] credit Carrell–Deveau–Morales, conflicting with the digest's attribution. Removed the disputed credit and link.",
+    "arxiv:2612.26965.method: 'Without self-loops, cut edges and induct down to genus zero. With a self-loop, smoothing that node induces an isomorphis' -> 'Without self-loops, cut edges and induct down to genus zero. With a self-loop, smoothing that node induces an isomorphis'",
+    "arxiv:2612.26965: problem: Cospecialization is an isomorphism in top degree (Lemma 3.3). Excluding $k=e(\\Gamma)+1$ also uses weight parity and relative hard Lefschetz (§1.1, Prop. 5.2).",
+    "hexagon:2612.02777.result: 'At a tame point of the large-radius big quantum germ, with admissible phase, the ordered asymptotic classes are $\\wideha' -> 'At a tame point of the connected large-radius big quantum germ, with lifted divisor logarithms and an admissible phase, '",
+    "hexagon:2612.02777.method: 'Compare asymptotic filtrations for relative Grassmannians, including fibres with repeated Euler eigenvalues. On four max' -> 'Compare asymptotic filtrations for relative Grassmannians, including fibres with repeated Euler eigenvalues. On four int'",
+    "hexagon:2612.02777: problem: Theorem 1 specifies lifted divisor logarithms on the connected large-radius germ.",
+    "hexagon:2612.02777: problem: The abstract and §4 count only nonzero columns on the four intermediate maximal quotients.",
+    "hexagon:2612.02702.result: 'The exceptional collections are mutations of the one given by the projective bundle formula, and also of Samokhin–van de' -> 'The asymptotic classes are realized by mutations and shifts starting from either the projective bundle collection or Sam'",
+    "hexagon:2612.02702: problem: Theorems 1 and 3 compare mutation orbits of classes. Either collection yields realizations via mutations and shifts, without identifying the resulting objects."
+   ]
+  }
+ }
+}
