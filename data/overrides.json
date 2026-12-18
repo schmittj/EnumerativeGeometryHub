@@ -1,1 +1,19 @@
-{}
+{
+ "arxiv:2612.29287": {
+  "fields": {
+   "takeaway": "Claims that for $g\\ge1000$ no positive-dimensional special subvariety of $\\mathcal A_g$ is generically in the smooth Torelli locus, hence finitely many genus-$g$ CM Jacobians, via André–Oort."
+  }
+ },
+ "zenodo:25345200": {
+  "fields": {
+   "takeaway": "Claims that over algebraically closed fields of characteristic zero the Kuznetsov–Polishchuk collection on $\\mathrm{OGr}(n,2n+1)$, $n\\ge2$, is full, via closure under $\\mathcal O(1)$-twists; Dubrovin's conjecture, part (1), follows over $\\mathbb C$."
+  }
+ },
+ "arxiv:2612.28971": {
+  "fields": {
+   "conditional_on": [
+    "Comparison hypotheses stated by the authors for Theorems 1.1, 1.2 and 6.3 (Sections 2-6); analytic monodromy comparison remains Conjecture 1.5"
+   ]
+  }
+ }
+}

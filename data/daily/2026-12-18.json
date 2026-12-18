@@ -1,0 +1,1067 @@
+{
+ "date": "2026-12-18",
+ "lede": "Rational cohomology of $\\mathcal A_4$, $\\mathcal A_5$ computed; Coleman–Oort for $g\\ge1000$ (AI-generated); Teichmüller totally geodesic subvarieties classified; rigid positive-genus curves in projective space.",
+ "groups": [
+  {
+   "title": "Totally geodesic subvarieties",
+   "items": [
+    {
+     "id": "arxiv:2612.29359",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.29359",
+     "title": "Contractive orbit closures and the classification of totally geodesic submanifolds of Teichmuller space",
+     "authors": [
+      "Paul Apisa",
+      "Longsong Jia"
+     ],
+     "date": "2026-12-18",
+     "categories": [
+      "math.GT",
+      "math.AG",
+      "math.CV",
+      "math.DG",
+      "math.DS"
+     ],
+     "comments": "48 pages, comments welcome!",
+     "journal_ref": "",
+     "story": "totally-geodesic-mgn",
+     "takeaway": "Primitive totally geodesic subvarieties of Teichmüller space are Teichmüller disks plus four surfaces, in $\\mathcal T_{1,3},\\mathcal T_{1,4},\\mathcal T_{2,1},\\mathcal T_{3,4}$, via classifying contractive orbit closures.",
+     "result": "Four new primitive arithmetic rank-two orbit closures: rel zero in $\\mathcal Q(1^{12},-1^4)$, codimension one in $\\mathcal Q(2^4)$, $\\mathcal Q(4,2,2)$, $\\mathcal Q(6,2)$. The only nontrivial contractive orbit closures with positive (quadratic) fiber dimension are four Eskin–McMullen–Mukamel–Wright loci and two of the new ones. Corollaries: primitive Weil–Petersson totally geodesic algebraic submanifolds of $\\mathcal M_{g,n}$ are Teichmüller curves and the four surfaces; principal abelian strata contain exactly two nontrivial invariant subvarieties of rank $\\ge2$.",
+     "method": "For contractive loci, Hodge-orthogonal projection onto the tangent space’s $(1,0)$ part in absolute cohomology contracts the flat norm. Wright's cotangent construction and Jia's contractivity result give a contractive rank-$d$ rel-zero orbit closure from a $d$-dimensional totally geodesic subvariety. Apisa's Hurwitz–Hecke construction and boundary degenerations yield new loci. The $\\mathcal Q(1^{12},-1^4)$ locus contains a Teichmüller curve from an unfolded hexagon.",
+     "context": "The authors write that [Lam](https://arxiv.org/abs/2612.23333) independently constructed the $\\mathcal Q(1^{12},-1^4)$ locus via Desboves quartics, and that Liu and Pu independently obtained the same classification. The Weil–Petersson corollary uses [Hu–Li–Zhang–Zuo](https://arxiv.org/abs/2612.24495).",
+     "kind": "theorem",
+     "authorship": "ai-assisted",
+     "evidence": "almost all computations were handled by ChatGPT and then checked by the human authors",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "parallel",
+       "target": "arxiv:2612.23333",
+       "note": "Independent construction of the $\\mathcal Q(1^{12},-1^4)$ locus"
+      },
+      {
+       "type": "uses",
+       "target": "arxiv:2612.24495",
+       "note": "Weil–Petersson finiteness and characterization feed Corollary 1.8"
+      }
+     ],
+     "fact_check": "fixed"
+    }
+   ]
+  },
+  {
+   "title": "Moduli of abelian varieties",
+   "items": [
+    {
+     "id": "arxiv:2612.28902",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.28902",
+     "title": "The rational cohomology of A_4 and A_5",
+     "authors": [
+      "Caleb Ji",
+      "Sam Payne"
+     ],
+     "date": "2026-12-18",
+     "categories": [
+      "math.AG",
+      "math.NT"
+     ],
+     "comments": "16 pages",
+     "journal_ref": "",
+     "story": "cohomology-ag",
+     "takeaway": "Rational cohomology of $\\mathcal A_4$ and $\\mathcal A_5$ with mixed Hodge structures; all classes are Hecke-trivial for $g\\le5$, via Franke, Chenevier–Lannes and Cai–Friedberg–Kaplan transfer.",
+     "result": "$H^{\\mathrm{odd}}(\\mathcal A_4)=0$; $H^*(\\mathcal A_4)$ is tautological except $H^{12}\\cong E_3(-6)$. $P(\\mathcal A_5,t)=1+t^2+t^4+2t^6+2t^8+2t^{10}+2t^{12}+2t^{14}+t^{15}+t^{16}+2t^{18}+3t^{20}$; non-tautological only in degrees 15, 18, 20, with $H^{15}\\cong\\mathbb Q(-15)$ the only odd group, $H^{18}\\cong E_3(-9)$, and $H^{20}\\cong E_{3,5}(-10)$, whose extension classes are nonzero multiples of $\\zeta(3)$ and $\\zeta(5)$.",
+     "method": "Franke's model identifies Hecke-trivial cohomology with $D$-invariants of $H^*(U_g)$, $U_g\\subset\\mathrm{LG}(g,2g)$ an explicit open, computed by a spectral sequence degenerating at $E_2$. Contributing cuspidal data are unramified with motivic weight bounded by $2g$; Chenevier–Lannes and a transfer $\\mathrm{Sp}_{2m}\\to\\mathrm{GL}_{2m+1}$ force trivial support. Extensions come from Satake stable cohomology.",
+     "context": "Proves the predictions of [Pal–Payne](https://arxiv.org/abs/2611.25187) and answers Hulek–Tommasi's question whether the rest of $H^*(\\mathcal A_4)$ is tautological; $g=3$ is Hain's computation. Consistent with Taïbi's Euler characteristics.",
+     "kind": "theorem",
+     "authorship": "ai-assisted",
+     "evidence": "We used the generative AI tool Astra to help fill in the technical details",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "answers",
+       "target": "https://arxiv.org/abs/2611.25187",
+       "note": "Proves Pal–Payne's conjectured description of $H^*(\\mathcal A_5)$"
+      }
+     ],
+     "fact_check": "ok"
+    },
+    {
+     "id": "arxiv:2612.29287",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.29287",
+     "title": "On the Coleman-Oort conjecture",
+     "authors": [
+      "Jiaming Chen"
+     ],
+     "date": "2026-12-18",
+     "categories": [
+      "math.AG"
+     ],
+     "comments": "77 pages. Preliminary version. Most of the manuscript, including much of the proposed proof, was generated by GPT-6.3 Astra. A first draft was obtained by 13 December 2026. The argument awaits independent verification. I apologize for any shortcomings in attribution and acknowledgment. A revised version will follow shortly",
+     "journal_ref": "",
+     "story": "special-loci-ag-mg",
+     "takeaway": "For $g\\ge1000$, no positive-dimensional special subvariety of $\\mathcal A_g$ is generically in the smooth Torelli locus; hence finitely many genus-$g$ CM Jacobians, via André–Oort.",
+     "result": "Over $\\mathbb C$, a Shimura curve generically contained in the smooth Torelli locus forces $g<1000$. If its Torelli lift is unramified in the interior, the moving Hodge rank is at most 4 and $g\\le21$. For every $g\\ge2$, each positive-dimensional special subvariety of $\\mathcal T_g$ meeting $\\mathcal T_g^\\circ$ contains a Shimura curve meeting $\\mathcal T_g^\\circ$. No bound on the number or heights of CM points.",
+     "method": "The Hodge bundle on the Torelli lift splits into a moving part of rank $r$ and a unitary part. Clifford gives $g\\le5r+2$. In the unramified case two classes from the relative Abel map plus Hodge index bound $r\\le4$. The ramified case uses the period map expansion $t\\mapsto t^2P$ and a degree comparison with canonical Koszul cycles.",
+     "context": "A Shimura curve in $\\mathcal A_7$ from $y^9=x(x-1)(x-\\lambda)$ shows a genus threshold is needed. [Moonen](https://arxiv.org/abs/2201.11971) had reduced Coleman–Oort to three key cases.",
+     "kind": "theorem",
+     "authorship": "ai-generated",
+     "evidence": "Most of the manuscript, including much of the proposed proof, was generated by GPT-6.3 Astra.",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "extends",
+       "target": "https://arxiv.org/abs/2201.11971",
+       "note": "Builds on Moonen's reduction of Coleman–Oort"
+      }
+     ],
+     "fact_check": "fixed"
+    }
+   ]
+  },
+  {
+   "title": "Hilbert schemes of curves",
+   "items": [
+    {
+     "id": "hexagon:2612.03283",
+     "source": "Hexagon",
+     "url": "https://hexagonmath.org/abs/2612.03283v1",
+     "title": "Rigid curves in projective space",
+     "authors": [
+      "Dawei Chen"
+     ],
+     "date": "2026-12-17",
+     "categories": [
+      "math.AG"
+     ],
+     "comments": "",
+     "journal_ref": null,
+     "story": "brill-noether-general-curves",
+     "takeaway": "Theta embeddings of $X(29)$, $X(31)$, $X(37)$ in $\\mathbb P^{13},\\mathbb P^{14},\\mathbb P^{17}$ are rigid curves of genus 806, 1001, 1768, via surjectivity of Petri and Gaussian maps.",
+     "result": "Each embedding is by a complete linear series and is deformation-rigid; the Hilbert scheme is smooth of dimension $(r+1)^2-1$ there and the component of $H_{d,g,r}$ is a single $\\mathrm{PGL}_{r+1}$-orbit, answering Harris–Morrison's question on rigid curves of positive genus. The pairs $(C,L)$ are reduced isolated points of universal Brill–Noether loci $\\mathcal W^r_{d,g}$, ruling out Pflueger's conjectured lower bound $c(r)g$ for $r=13,14,17$.",
+     "method": "For $g\\ge2$ and complete $|L|$, deformation-rigidity is equivalent to surjectivity of the Petri and Gaussian maps. Their ranks are computed from theta-series expansions at cusps, recovering $H^0(K_C-L)$ by residues from the restriction $H^0(9L)\\to H^0(9L|_{8D})$, with explicit rank computations for $p=29,31,37$.",
+     "kind": "theorem",
+     "authorship": "ai-assisted",
+     "evidence": "Hexagon: authorship mode “mixed”; tools: OpenAI ChatGPT Sol 6.2, OpenAI Codex Astra 6.3",
+     "human_understanding": "all",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "fact_check": "ok"
+    }
+   ]
+  },
+  {
+   "title": "Quantum cohomology and quantum K-theory",
+   "items": [
+    {
+     "id": "zenodo:25345200",
+     "source": "Zenodo",
+     "url": "https://zenodo.org/records/25345201",
+     "title": "Kuznetsov–Polishchuk Conjecture Solved for Every Spinor Variety",
+     "authors": [
+      "Goel, Dave"
+     ],
+     "date": "2026-12-17",
+     "categories": null,
+     "comments": "Zenodo Preprint; Version v1 preprint (22 pages), clean LaTeX source, and Lean 4 formalization of elementary proof steps (checked with lake comparator using nanoda 0.4.32) at https://github.com/david44hello/paper_full-exceptional-collections-spinor-varieties.",
+     "journal_ref": null,
+     "story": "semisimple-quantum-cohomology",
+     "takeaway": "Over algebraically closed fields of characteristic zero, the Kuznetsov–Polishchuk collection on $\\mathrm{OGr}(n,2n+1)$, $n\\ge2$, is full via closure under $\\mathcal O(1)$-twists. Dubrovin's conjecture, part (1), follows over $\\mathbb C$.",
+     "result": "The $2^n$ equivariant bundles generate $D^b(X_n)$. Combined with Chaput–Manivel–Perrin's generic semisimplicity of quantum cohomology of minuscule spaces, complex spinor varieties satisfy the first part of Dubrovin's conjecture. The author states fullness was previously known only for $n\\le4$.",
+     "method": "On each $\\mathrm{OGr}(w,2n+1)$, $1\\le w<n$, an admissible subcategory joins a sub-block of a twisted Kuznetsov–Polishchuk spinor block with Schur functors of the dual tautological bundle. Transport through $\\mathrm{OFl}(w,n;2n+1)$ gives triangles relating $\\mathcal O(-1)$ and $\\mathcal O(1)$ twists. An induction shows closure under $\\mathcal O(1)$, and Orlov's criterion concludes. Selected steps are checked in Lean.",
+     "context": "For the spinor tenfold, fullness was proved by [Moschetti–Rampazzo](https://arxiv.org/abs/2306.10986).",
+     "kind": "theorem",
+     "authorship": "ai-assisted",
+     "evidence": "This work was done overwhelmingly by AI models",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "extends",
+       "target": "https://arxiv.org/abs/2306.10986",
+       "note": "Spinor tenfold case of fullness"
+      }
+     ],
+     "fact_check": "fixed"
+    },
+    {
+     "id": "arxiv:2612.28971",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.28971",
+     "title": "Wall-crossing for quantum loop groups and quantum difference equations",
+     "authors": [
+      "Tianqing Zhu"
+     ],
+     "date": "2026-12-18",
+     "categories": [
+      "math.RT",
+      "math.AG",
+      "math.QA"
+     ],
+     "comments": "63 pages. Comments are welcome!",
+     "journal_ref": "",
+     "story": "quantum-difference-equations-quiver",
+     "takeaway": "Under stated comparison hypotheses, window equivalences relate Okounkov–Smirnov quantum difference operators of Nakajima varieties across GIT walls, up to dynamical wall operators and scalars.",
+     "result": "Window equivalences identify the localized coefficient algebras of geometric quantum loop groups. Up to degreewise constants, $F^{c(s)}(F^{c(s')})^{-1}$ for adjacent slopes ordered positively for $\\theta'$ is the identity for matching wall orientations and $\\mathbf B_w^{(\\theta')}$ otherwise. A gauge formula relates quantum difference operators and gives the target’s normalized regular part at the source limit from the source capping operator. Line bundles and based adjacent window changes generate the Halpern-Leistner–Sam monodromy image. Analytic monodromy comparison remains Conjecture 1.5.",
+     "method": "Nonabelian stable envelopes from common admissible windows define the derived equivalences $F^{c}_{\\theta,\\theta'}$; these are compared with $K$-theoretic stable envelopes and wall $R$-matrices, combining a graded Hall calculation with dimensional reduction.",
+     "kind": "theorem",
+     "authorship": "ai-edited",
+     "evidence": "the authors used generative AI tools solely to improve readability, language clarity",
+     "conditional_on": [
+      "Common generic slope and admissible auxiliary family, with the dimensional-reduction identity (42) for all Hall columns (Section 3.1.1, Theorem 1.1)",
+      "Common admissible ambient and fixed-locus windows, compatible lifts, block-additive polarizations, localized external product isomorphisms and finite-dimensional localized degree spaces (Sections 2, 3.2 and 5)",
+      "Compatible Hopf realizations, restricted duals and finite contractions wherever used (Sections 3.2 and 4.4)",
+      "For adjacent slopes, split comparisons at both slopes, adjacent-wall identities, spectral-scale independence and either the scalar commutant or vacuum generation test. Opposite orientations require invertibility and the wall coproduct in both orders (Section 6.1)",
+      "For covariance, transcendental $p$, $q$ of infinite order, independent Kähler variables, rational representatives, admissible paths, path independence, translation (119), enumerative comparison (84) at both distinguished slopes, spectral hypotheses and normalized qKZ compatibility (122) on every tes",
+      "Either the scalar commutant criterion or both enlarged-framing vacuum comparisons (123) with projective line-bundle comparison (124) (Theorems 1.2 and 6.3)"
+     ],
+     "source_basis": "fulltext",
+     "fact_check": "fixed"
+    }
+   ]
+  },
+  {
+   "title": "Intersection numbers and open potentials",
+   "items": [
+    {
+     "id": "arxiv:2612.28860",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.28860",
+     "title": "Divergence of the Witten-Kontsevich generating series via the DVV equation",
+     "authors": [
+      "Andrei Dmitrenko"
+     ],
+     "date": "2026-12-18",
+     "categories": [
+      "math-ph"
+     ],
+     "comments": "5 pages",
+     "journal_ref": "",
+     "takeaway": "Restricting the Witten–Kontsevich free energy to finitely many $t_i$ converges near the origin iff only $t_0,t_1$ remain; short proof via DVV lower bounds on $\\langle\\tau_n^b\\rangle_g$.",
+     "method": "Apply DVV to a chosen sequence of correlators, drop nonnegative terms, and iterate the resulting inequality to get rapidly growing lower bounds, so $F(t_n)$ has zero radius of convergence for every $n\\ge2$.",
+     "context": "Also follows from the large-genus asymptotics of [Guo–Yang–Zagier](https://arxiv.org/abs/2603.15233); Domrin–Domrina proved a related divergence for the KdV solution $\\partial_{t_0}^2F$ at fixed nonzero $t_0$.",
+     "kind": "theorem",
+     "authorship": "undisclosed",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "overlaps",
+       "target": "https://arxiv.org/abs/2603.15233",
+       "note": "Divergence also follows from their uniform large-genus asymptotics"
+      }
+     ],
+     "fact_check": "ok"
+    },
+    {
+     "id": "arxiv:2612.28255",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.28255",
+     "title": "Open higher genera of rational Hurwitz-Frobenius manifold I: construction",
+     "authors": [
+      "Alexey Basalaev",
+      "Danila Litvinov"
+     ],
+     "date": "2026-12-18",
+     "categories": [
+      "math.AG",
+      "math-ph"
+     ],
+     "comments": "",
+     "journal_ref": "",
+     "story": "open-hurwitz-frobenius",
+     "takeaway": "All-genus open descendant potentials for rational Hurwitz–Frobenius manifolds via a residue shift and renormalized pole-removal limit on a larger Hurwitz space. Open string and dilaton equations hold.",
+     "result": "For $k_0\\ge2$ and simple zeros of $\\partial_z\\lambda^K$, the limits of differences of Givental–Teleman potentials exist coefficientwise as holomorphic germs where the auxiliary pole avoids poles and critical points of $\\lambda^K$. They are independent of its order $k_{N+1}\\ge2$ and restrict on the small phase space to the primary open potential (higher genera vanish there). Genus 0 and 1 satisfy open topological recursion relations. For $K=\\{2\\}$ the authors state agreement with Pandharipande–Solomon–Tessler's potentials, to be shown in a sequel.",
+     "context": "Extends the genus-zero open WDVV solutions of [arXiv:2609.26948](https://arxiv.org/abs/2609.26948) to descendants in all genera.",
+     "kind": "theorem",
+     "authorship": "undisclosed",
+     "conditional_on": [],
+     "source_basis": "fulltext",
+     "relations": [
+      {
+       "type": "extends",
+       "target": "https://arxiv.org/abs/2609.26948",
+       "note": "Primary open WDVV solutions for rational Hurwitz spaces"
+      }
+     ],
+     "fact_check": "fixed"
+    }
+   ]
+  }
+ ],
+ "adjacent": [
+  {
+   "id": "hexagon:2612.03343",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.03343v1",
+   "title": "Quaternionic generators and mirror symmetry for Grassmannians of two-planes",
+   "authors": [
+    "Christopher D. Long"
+   ],
+   "line": "Closed–open map of $\\mathbb{HP}^{m-1}$ hits the zero summand of $QH(\\mathrm{Gr}(2,2m))$; HMS for all $\\mathrm{Gr}(2,n)$."
+  },
+  {
+   "id": "hexagon:2612.03367",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.03367v1",
+   "title": "Plabic charts and Grassmannian mirrors",
+   "authors": [
+    "Christopher D. Long"
+   ],
+   "line": "Monotone Fukaya category of $\\mathrm{Gr}(3,n)$ matched with its Landau–Ginzburg mirror's singularity categories."
+  },
+  {
+   "id": "hexagon:2612.03420",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.03420v1",
+   "title": "Four-planes and prime powers in Grassmannian mirror symmetry",
+   "authors": [
+    "Christopher D. Long"
+   ],
+   "line": "Critical points of the $\\mathrm{Gr}(4,n)$ mirror, $n$ odd, lie in plabic charts; HMS follows."
+  },
+  {
+   "id": "hexagon:2612.03194",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.03194v1",
+   "title": "Rational curves and Manin components on Fano complete intersections",
+   "authors": [
+    "Ting Gong"
+   ],
+   "line": "Spaces of pointed rational curves; exactly one Manin component in degree $e$ when $Ie\\ge3$."
+  },
+  {
+   "id": "zenodo:24572232",
+   "source": "Zenodo",
+   "url": "https://zenodo.org/records/25337931",
+   "title": "A combinatorial count of the commutators equal to a long cycle (Stanley's Problem 84)",
+   "authors": [
+    "Jandhyala, Vamshi"
+   ],
+   "line": "Character-free proof of Stanley's commutator count $2n\\cdot n!/(n+1)$ via unicellular maps."
+  },
+  {
+   "id": "arxiv:2612.28049",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.28049",
+   "title": "A Direct Construction of Spinor-Valued Measures on Supermoduli with Ramond Punctures",
+   "authors": [
+    "Nadia Ott"
+   ],
+   "line": "Spin(10)-invariant measures on supermoduli with $2r\\ge4$ Ramond punctures; recovers Donagi's measure."
+  },
+  {
+   "id": "hexagon:2612.03006",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.03006v1",
+   "title": "The algebraic geometry of Alexander Grothendieck and its development. Book III, Tome A: The Long March through Galois Theory. Teichmüller groupoids, the Grothendieck-Teichmüller group and the Galois action on the tower",
+   "authors": [
+    "Floris Alderliefste"
+   ],
+   "line": "GPT-6 Astra-written tome: $\\widehat{\\mathrm{GT}}$ acting on fundamental groups of the moduli tower."
+  },
+  {
+   "id": "zenodo:25320581",
+   "source": "Zenodo",
+   "url": "https://zenodo.org/records/25320582",
+   "title": "Grothendieck–Katz Conjecture Proved in Every Rank for Generic Curves of Large Genus",
+   "authors": [
+    "Goel, Dave"
+   ],
+   "line": "Every rank, generic curves of genus $\\ge8r^2$; uses traces on nonseparating simple loops."
+  },
+  {
+   "id": "hexagon:2612.03229",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.03229v1",
+   "title": "Coccia–Litt's (2025) Conjecture Is True for Closed Curves Across All Nine Symmetry Families",
+   "authors": [
+    "Dave Goel"
+   ],
+   "line": "Integral surface-group representations Zariski-dense in character varieties, all reductive types."
+  },
+  {
+   "id": "hexagon:2612.03267",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.03267v1",
+   "title": "The homogeneous SHGH conjecture for n ≥ 36 via clusters of four and monomial valuations",
+   "authors": [
+    "Han Zhou"
+   ],
+   "line": "Homogeneous SHGH for $n\\ge36$ very general points of $\\mathbb P^2$."
+  },
+  {
+   "id": "arxiv:2612.28609",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.28609",
+   "title": "The slope of Kodaira fibrations",
+   "authors": [
+    "Pak Tung Ho",
+    "Sai-Kee Yeung"
+   ],
+   "line": ""
+  },
+  {
+   "id": "arxiv:2612.27448",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.27448",
+   "title": "Generic Torelli for one-nodal hypersurfaces",
+   "authors": [
+    "Hyunsuk Kim",
+    "Anda Tenie"
+   ],
+   "line": "Also compares GIT and Baily–Borel compactifications of hypersurfaces."
+  },
+  {
+   "id": "arxiv:2612.28277",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.28277",
+   "title": "Non-Gorenstein singularities of the smoothable component of the Hilbert scheme",
+   "authors": [
+    "Maciej Gałązka",
+    "Mateusz Michałek"
+   ],
+   "line": ""
+  },
+  {
+   "id": "arxiv:2612.28100",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.28100",
+   "title": "Integral homology and Chow groups for symmetric products of complex projective space",
+   "authors": [
+    "Youming Chen",
+    "Wenchuan Hu",
+    "Yu Xie"
+   ],
+   "line": ""
+  },
+  {
+   "id": "hexagon:2612.03149",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.03149v1",
+   "title": "Undecidable global quotients in smooth families of stable bundles",
+   "authors": [
+    "David Ganz"
+   ],
+   "line": "Relative Quot scheme of stable bundles on a surface encoding an undecidable problem."
+  },
+  {
+   "id": "hexagon:2612.03261",
+   "source": "Hexagon",
+   "url": "https://hexagonmath.org/abs/2612.03261v1",
+   "title": "Stability conditions and deformations of $2$-Calabi-Yau categories",
+   "authors": [
+    "Buer Baji"
+   ],
+   "line": "Hochschild numbers forced to be those of K3 or abelian surfaces."
+  },
+  {
+   "id": "arxiv:2612.28636",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.28636",
+   "title": "Elliptic GKLO homomorphism: unshifted case",
+   "authors": [
+    "Artem Kalmykov"
+   ],
+   "line": "Classical limit relates to Feigin–Odesskii moduli of Borel structures on elliptic curves."
+  }
+ ],
+ "revisions": [],
+ "triage": [
+  {
+   "id": "arxiv:2612.27302",
+   "tier": "out",
+   "why": "Belyi maps, arithmetic of curves"
+  },
+  {
+   "id": "arxiv:2612.27448",
+   "tier": "adjacent",
+   "why": "Torelli, Hodge theory of hypersurface moduli"
+  },
+  {
+   "id": "arxiv:2612.27458",
+   "tier": "out",
+   "why": "Fano boundedness, positive characteristic"
+  },
+  {
+   "id": "arxiv:2612.27515",
+   "tier": "out",
+   "why": "Arithmetic of curves, local fields"
+  },
+  {
+   "id": "arxiv:2612.27565",
+   "tier": "out",
+   "why": "Topos theory"
+  },
+  {
+   "id": "arxiv:2612.27618",
+   "tier": "out",
+   "why": "Differential geometry of connections"
+  },
+  {
+   "id": "arxiv:2612.27652",
+   "tier": "out",
+   "why": "Diophantine approximation"
+  },
+  {
+   "id": "arxiv:2612.27711",
+   "tier": "out",
+   "why": "Point counts over finite fields"
+  },
+  {
+   "id": "arxiv:2612.27716",
+   "tier": "out",
+   "why": "Commutative algebra"
+  },
+  {
+   "id": "arxiv:2612.27782",
+   "tier": "out",
+   "why": "Planar differential systems"
+  },
+  {
+   "id": "arxiv:2612.27890",
+   "tier": "out",
+   "why": "Singularities, finite morphisms"
+  },
+  {
+   "id": "arxiv:2612.27923",
+   "tier": "out",
+   "why": "Nevanlinna theory"
+  },
+  {
+   "id": "arxiv:2612.27977",
+   "tier": "out",
+   "why": "Effective non-vanishing"
+  },
+  {
+   "id": "arxiv:2612.28036",
+   "tier": "out",
+   "why": "Noncommutative geometry, Hochschild"
+  },
+  {
+   "id": "arxiv:2612.28049",
+   "tier": "adjacent",
+   "why": "Supermoduli measures, not intersection-theoretic"
+  },
+  {
+   "id": "arxiv:2612.28100",
+   "tier": "adjacent",
+   "why": "Chow groups of other varieties"
+  },
+  {
+   "id": "arxiv:2612.28255",
+   "tier": "core",
+   "why": "Open descendant potentials, Hurwitz–Frobenius"
+  },
+  {
+   "id": "arxiv:2612.28277",
+   "tier": "adjacent",
+   "why": "Hilbert scheme of points, singularities only"
+  },
+  {
+   "id": "arxiv:2612.28411",
+   "tier": "out",
+   "why": "Kähler geometry"
+  },
+  {
+   "id": "arxiv:2612.28467",
+   "tier": "out",
+   "why": "Groupoid algebras"
+  },
+  {
+   "id": "arxiv:2612.28537",
+   "tier": "out",
+   "why": "Arithmetic dynamics"
+  },
+  {
+   "id": "arxiv:2612.28601",
+   "tier": "out",
+   "why": "Iitaka subadditivity"
+  },
+  {
+   "id": "arxiv:2612.28609",
+   "tier": "adjacent",
+   "why": "Slopes of families of curves"
+  },
+  {
+   "id": "arxiv:2612.28621",
+   "tier": "out",
+   "why": "Line arrangements"
+  },
+  {
+   "id": "arxiv:2612.28636",
+   "tier": "adjacent",
+   "why": "Moduli of bundles on elliptic curves"
+  },
+  {
+   "id": "arxiv:2612.28733",
+   "tier": "out",
+   "why": "Motivic homotopy"
+  },
+  {
+   "id": "arxiv:2612.28740",
+   "tier": "out",
+   "why": "Vanishing theorems"
+  },
+  {
+   "id": "arxiv:2612.28860",
+   "tier": "core",
+   "why": "Witten–Kontsevich intersection numbers"
+  },
+  {
+   "id": "arxiv:2612.28902",
+   "tier": "core",
+   "why": "Cohomology of $\\mathcal A_4$, $\\mathcal A_5$"
+  },
+  {
+   "id": "arxiv:2612.28954",
+   "tier": "out",
+   "why": "Central simple algebras"
+  },
+  {
+   "id": "arxiv:2612.28971",
+   "tier": "core",
+   "why": "Quantum difference equations, quiver varieties"
+  },
+  {
+   "id": "arxiv:2612.29070",
+   "tier": "out",
+   "why": "Difference algebraic groups"
+  },
+  {
+   "id": "arxiv:2612.29089",
+   "tier": "out",
+   "why": "K-stability"
+  },
+  {
+   "id": "arxiv:2612.29105",
+   "tier": "out",
+   "why": "Rigidity of frameworks"
+  },
+  {
+   "id": "arxiv:2612.29144",
+   "tier": "out",
+   "why": "PDE; false keyword match"
+  },
+  {
+   "id": "arxiv:2612.29170",
+   "tier": "out",
+   "why": "MMP termination"
+  },
+  {
+   "id": "arxiv:2612.29240",
+   "tier": "out",
+   "why": "Nevanlinna theory"
+  },
+  {
+   "id": "arxiv:2612.29287",
+   "tier": "core",
+   "why": "Special subvarieties in Torelli locus"
+  },
+  {
+   "id": "arxiv:2612.29295",
+   "tier": "out",
+   "why": "PDE Nullstellensatz"
+  },
+  {
+   "id": "arxiv:2612.29314",
+   "tier": "out",
+   "why": "Poisson geometry"
+  },
+  {
+   "id": "arxiv:2612.29359",
+   "tier": "core",
+   "why": "Totally geodesic subvarieties, invariant subvarieties"
+  },
+  {
+   "id": "arxiv:2612.29423",
+   "tier": "out",
+   "why": "Positroid combinatorics"
+  },
+  {
+   "id": "hexagon:2612.03006",
+   "tier": "adjacent",
+   "why": "GT action on moduli tower"
+  },
+  {
+   "id": "hexagon:2612.02921",
+   "tier": "out",
+   "why": "Crystalline cohomology"
+  },
+  {
+   "id": "hexagon:2612.03030",
+   "tier": "out",
+   "why": "Foundations, EGA"
+  },
+  {
+   "id": "hexagon:2612.02990",
+   "tier": "out",
+   "why": "Derivators"
+  },
+  {
+   "id": "hexagon:2612.03195",
+   "tier": "out",
+   "why": "Tame topology"
+  },
+  {
+   "id": "hexagon:2612.03003",
+   "tier": "out",
+   "why": "Combinatorial geometry"
+  },
+  {
+   "id": "hexagon:2612.02967",
+   "tier": "out",
+   "why": "Anabelian geometry"
+  },
+  {
+   "id": "hexagon:2612.02985",
+   "tier": "out",
+   "why": "Algebraic cycles, motives"
+  },
+  {
+   "id": "hexagon:2612.03454",
+   "tier": "out",
+   "why": "Birational geometry char p"
+  },
+  {
+   "id": "hexagon:2612.02560",
+   "tier": "out",
+   "why": "Historical translation"
+  },
+  {
+   "id": "hexagon:2612.03327",
+   "tier": "out",
+   "why": "Heights, Bogomolov"
+  },
+  {
+   "id": "hexagon:2612.03300",
+   "tier": "out",
+   "why": "p-divisible groups"
+  },
+  {
+   "id": "hexagon:2612.03309",
+   "tier": "out",
+   "why": "Tate conjecture, automorphy"
+  },
+  {
+   "id": "hexagon:2612.03350",
+   "tier": "out",
+   "why": "Section conjecture"
+  },
+  {
+   "id": "hexagon:2612.03335",
+   "tier": "out",
+   "why": "Galois images over function fields"
+  },
+  {
+   "id": "hexagon:2612.03341",
+   "tier": "out",
+   "why": "Arithmetic dynamics"
+  },
+  {
+   "id": "hexagon:2612.03427",
+   "tier": "out",
+   "why": "Arakelov theory"
+  },
+  {
+   "id": "hexagon:2612.03638",
+   "tier": "out",
+   "why": "Lattice algorithms"
+  },
+  {
+   "id": "hexagon:2612.03637",
+   "tier": "out",
+   "why": "Lattice kissing numbers"
+  },
+  {
+   "id": "hexagon:2612.03634",
+   "tier": "out",
+   "why": "Lattice kissing numbers"
+  },
+  {
+   "id": "hexagon:2612.03396",
+   "tier": "out",
+   "why": "Transcendence"
+  },
+  {
+   "id": "hexagon:2612.03395",
+   "tier": "out",
+   "why": "Exponential periods"
+  },
+  {
+   "id": "hexagon:2612.03516",
+   "tier": "out",
+   "why": "Arakelov geometry"
+  },
+  {
+   "id": "hexagon:2612.03441",
+   "tier": "out",
+   "why": "Monodromy conjecture"
+  },
+  {
+   "id": "hexagon:2612.03440",
+   "tier": "out",
+   "why": "Surfaces of general type"
+  },
+  {
+   "id": "hexagon:2612.03420",
+   "tier": "adjacent",
+   "why": "Grassmannian HMS"
+  },
+  {
+   "id": "hexagon:2612.03493",
+   "tier": "out",
+   "why": "Quantum information"
+  },
+  {
+   "id": "hexagon:2612.03551",
+   "tier": "out",
+   "why": "Complexity theory"
+  },
+  {
+   "id": "hexagon:2612.03349",
+   "tier": "out",
+   "why": "Ranks of abelian varieties"
+  },
+  {
+   "id": "hexagon:2612.03623",
+   "tier": "out",
+   "why": "Quantum groups"
+  },
+  {
+   "id": "hexagon:2612.03558",
+   "tier": "out",
+   "why": "Multiple Eisenstein values"
+  },
+  {
+   "id": "hexagon:2612.03344",
+   "tier": "out",
+   "why": "Drinfeld modules"
+  },
+  {
+   "id": "hexagon:2612.03538",
+   "tier": "out",
+   "why": "Witt groups"
+  },
+  {
+   "id": "hexagon:2612.03569",
+   "tier": "out",
+   "why": "K-stability"
+  },
+  {
+   "id": "hexagon:2612.03549",
+   "tier": "out",
+   "why": "Tensor ranks"
+  },
+  {
+   "id": "hexagon:2612.03543",
+   "tier": "out",
+   "why": "Tensor ranks"
+  },
+  {
+   "id": "hexagon:2612.03531",
+   "tier": "out",
+   "why": "Cone conjecture"
+  },
+  {
+   "id": "hexagon:2612.03367",
+   "tier": "adjacent",
+   "why": "Grassmannian HMS"
+  },
+  {
+   "id": "hexagon:2612.03343",
+   "tier": "adjacent",
+   "why": "Grassmannian HMS, quantum cohomology summand"
+  },
+  {
+   "id": "hexagon:2612.02318",
+   "tier": "out",
+   "why": "Stokes data, wild surfaces"
+  },
+  {
+   "id": "hexagon:2612.03317",
+   "tier": "out",
+   "why": "Complex differential geometry"
+  },
+  {
+   "id": "hexagon:2612.03227",
+   "tier": "out",
+   "why": "Permutation patterns"
+  },
+  {
+   "id": "hexagon:2612.03228",
+   "tier": "out",
+   "why": "Random mappings"
+  },
+  {
+   "id": "hexagon:2612.03193",
+   "tier": "out",
+   "why": "Methodology"
+  },
+  {
+   "id": "hexagon:2612.03229",
+   "tier": "adjacent",
+   "why": "Character varieties"
+  },
+  {
+   "id": "hexagon:2612.03283",
+   "tier": "core",
+   "why": "Hilbert schemes of curves, Brill–Noether loci"
+  },
+  {
+   "id": "hexagon:2612.03273",
+   "tier": "out",
+   "why": "Derived categories"
+  },
+  {
+   "id": "hexagon:2612.03289",
+   "tier": "out",
+   "why": "Lifting group actions"
+  },
+  {
+   "id": "hexagon:2612.03261",
+   "tier": "adjacent",
+   "why": "Stability conditions, no counts"
+  },
+  {
+   "id": "hexagon:2612.03274",
+   "tier": "out",
+   "why": "Commutative algebra companion"
+  },
+  {
+   "id": "hexagon:2612.03267",
+   "tier": "adjacent",
+   "why": "Linear systems of fat points"
+  },
+  {
+   "id": "hexagon:2612.03184",
+   "tier": "out",
+   "why": "Jacobian conjecture"
+  },
+  {
+   "id": "hexagon:2612.03118",
+   "tier": "out",
+   "why": "Stable matchings; false keyword"
+  },
+  {
+   "id": "hexagon:2612.03194",
+   "tier": "adjacent",
+   "why": "Spaces of rational curves"
+  },
+  {
+   "id": "hexagon:2612.03187",
+   "tier": "out",
+   "why": "Complexity theory"
+  },
+  {
+   "id": "hexagon:2612.03131",
+   "tier": "out",
+   "why": "Monodromy of local systems"
+  },
+  {
+   "id": "hexagon:2612.03149",
+   "tier": "adjacent",
+   "why": "Quot schemes, undecidability"
+  },
+  {
+   "id": "hexagon:2612.02947",
+   "tier": "out",
+   "why": "Grothendieck–Teichmüller group arithmetic"
+  },
+  {
+   "id": "zenodo:25320581",
+   "tier": "adjacent",
+   "why": "p-curvature on generic curves"
+  },
+  {
+   "id": "zenodo:25319560",
+   "tier": "out",
+   "why": "Coding theory"
+  },
+  {
+   "id": "zenodo:25345200",
+   "tier": "core",
+   "why": "Exceptional collections, Dubrovin conjecture"
+  },
+  {
+   "id": "zenodo:24572232",
+   "tier": "adjacent",
+   "why": "Hurwitz-type permutation count"
+  },
+  {
+   "id": "github:fransys-code/math-computations",
+   "tier": "out",
+   "why": "Discrete geometry computations"
+  },
+  {
+   "id": "arxiv:2609.29053",
+   "tier": "out",
+   "why": "Physics; different Jun Li"
+  }
+ ],
+ "new_stories": {
+  "cohomology-ag": {
+   "title": "Rational cohomology of $\\mathcal A_g$",
+   "summary": "Computing $H^*(\\mathcal A_g;\\mathbb Q)$ with its mixed Hodge structure in low genus: non-tautological classes, Hecke actions and automorphic input, and the stable cohomology of the Satake compactification."
+  },
+  "quantum-difference-equations-quiver": {
+   "title": "Quantum difference equations of quiver varieties",
+   "summary": "Okounkov–Smirnov quantum difference operators and capping operators in quasimap quantum K-theory of Nakajima varieties: their monodromy, wall-crossing in stability and slope, and comparison with derived window equivalences."
+  },
+  "open-hurwitz-frobenius": {
+   "title": "Open potentials of Hurwitz–Frobenius manifolds",
+   "summary": "Open WDVV solutions and all-genus open descendant potentials for Dubrovin's Hurwitz–Frobenius manifolds, built by pole removal from larger Hurwitz spaces, and their comparison with Pandharipande–Solomon–Tessler open intersection numbers."
+  }
+ },
+ "meta": {
+  "model": "Claude Opus 5.5",
+  "engine": "claude",
+  "seconds": 373,
+  "exit": 0,
+  "warnings": [
+   "zenodo:25345200: ai-generated without a quote saying the text was generated by AI: treated as ai-assisted"
+  ],
+  "candidates": 105,
+  "collector_errors": [],
+  "job": ".work/jobs/claude-2026-12-18-20261218-073757",
+  "factcheck": {
+   "model": "GPT-6.3 Astra",
+   "seconds": 241,
+   "job": ".work/jobs/check-codex-2026-12-18-20261218-074412",
+   "log": [
+    "group 0.connection: '' -> ''",
+    "group 1.connection: '' -> ''",
+    "group 2.connection: '' -> ''",
+    "group 3.connection: '' -> ''",
+    "group 4.connection: '' -> ''",
+    "arxiv:2612.29359.method: 'Contractive: Hodge-orthogonal projection onto the orbit closure's $(1,0)$ part contracts the flat norm. Wright's cotange' -> 'For contractive loci, Hodge-orthogonal projection onto the tangent space’s $(1,0)$ part in absolute cohomology contracts'",
+    "arxiv:2612.29359: problem: Remark 1.4 and Theorem 10.1 use Hurwitz–Hecke for $\\mathcal Q(1^{12},-1^4)$. Theorem 9.1 obtains the last two loci as successive boundary loci.",
+    "arxiv:2612.29359: problem: Section 1 defines the projection using the absolute image $p(T\\mathcal M)$ of the relative tangent space.",
+    "arxiv:2612.29287.method: 'The weight-one variation on a Shimura curve splits into a moving part of rank $r$ and a unitary part; Clifford gives $g\\' -> 'The Hodge bundle on the Torelli lift splits into a moving part of rank $r$ and a unitary part. Clifford gives $g\\le5r+2$'",
+    "arxiv:2612.29287.result: 'Over $\\mathbb C$: a Shimura curve generically contained in the smooth Torelli locus forces $g<1000$; if its Torelli lift' -> 'Over $\\mathbb C$, a Shimura curve generically contained in the smooth Torelli locus forces $g<1000$. If its Torelli lift'",
+    "arxiv:2612.29287: problem: Equations (2.1) and (2.3) give moving rank $2r$ in the weight-one variation and $r$ in the Hodge bundle.",
+    "arxiv:2612.29287: problem: Theorem 1.4 guarantees a Shimura curve meeting $\\mathcal T_g^\\circ$. The unramified lift in Theorem 4.1 is an additional hypothesis.",
+    "zenodo:25345200.takeaway: 'The Kuznetsov–Polishchuk exceptional collection on every spinor variety $\\mathrm{OGr}(n,2n+1)$, $n\\ge2$, char 0, is full' -> 'Over algebraically closed fields of characteristic zero, the Kuznetsov–Polishchuk collection on $\\mathrm{OGr}(n,2n+1)$, '",
+    "zenodo:25345200.method: 'On each $\\mathrm{OGr}(w,2n+1)$ an admissible subcategory joins one Kuznetsov–Polishchuk spinor block with Schur functors' -> 'On each $\\mathrm{OGr}(w,2n+1)$, $1\\le w<n$, an admissible subcategory joins a sub-block of a twisted Kuznetsov–Polishchu'",
+    "zenodo:25345200: problem: Section 1 and Theorem 1.1 assume an algebraically closed field of characteristic zero. Corollary 1.2 concerns complex spinor varieties.",
+    "zenodo:25345200: problem: Section 1.2 and Proposition 3.1 use a sub-block of a twisted spinor block for $1\\le w<n$.",
+    "arxiv:2612.28971.result: 'Isomorphisms of geometric quantum loop groups for different generic stability conditions; changes of window equal dynami' -> 'Window equivalences identify the localized coefficient algebras of geometric quantum loop groups. Up to degreewise const'",
+    "arxiv:2612.28971.conditional_on: ['dimensional-reduction hypothesis (Section 3.1.1) and reduction identity for Hall columns', 'common admissible windows, compatible lifts, block polarizations (Section 5)', 'wall-transport, enumerative-comparison and spectral hypotheses (Section 6)'] -> ['Common generic slope and admissible auxiliary family, with the dimensional-reduction identity (42) for all Hall columns (Section 3.1.1, Theorem 1.1)', 'Common admissible ambient and fixed-locus windows, compatible lifts, block-additive polarizations, localized external product isomorphisms and finite-dimensional localized degree spaces (Sections 2, 3.2 and 5)', 'Compatible Hopf realizations, restricted duals and finite contractions wherever used (Sections 3.2 and 4.4)', 'For adjacent slopes, split comparisons at both slopes, adjacent-wall identities, spectral-scale independence and either the scalar commutant or vacuum generation test. Opposite orientations require invertibility and the wall coproduct in both orders (Section 6.1)', 'For covariance, transcendental $p$, $q$ of infinite order, independent Kähler variables, rational representatives, admissible paths, path independence, translation (119), enumerative comparison (84) at both distinguished slopes, spectral hypotheses and normalized qKZ compatibility (122) on every tes', 'Either the scalar commutant criterion or both enlarged-framing vacuum comparisons (123) with projective line-bundle comparison (124) (Theorems 1.2 and 6.3)']",
+    "arxiv:2612.28971: problem: Theorem 1.1 identifies localized coefficient algebras. Section 3.2 separately assumes compatible Hopf realizations when needed.",
+    "arxiv:2612.28971: problem: Theorems 1.3 and 6.1 give the identity up to scalar when orientations agree. Only opposite orientations give the constant wall operator up to scalar.",
+    "arxiv:2612.28971: problem: Theorems 1.4 and 7.2 normalize at the source limit. Comparing capping series at their respective chamber limits requires an analytic connection matrix.",
+    "arxiv:2612.28971: problem: Theorems 1.6 and 8.1 describe generators of the categorical image. They do not identify the entire representation with wall operators.",
+    "arxiv:2612.28971: problem: The original conditions omitted localized external products, wall coproduct and scalarity tests, normalized qKZ compatibility and alternative covariance criteria (Theorems 1.1–1.3).",
+    "arxiv:2612.28971: problem: Theorems 7.2 and 8.1 also impose completion, invertibility, nonresonance and groupoid hypotheses.",
+    "arxiv:2612.28255.takeaway: 'All-genus open descendant potentials for rational Hurwitz–Frobenius manifolds, as pole-removal limits of Givental–Telema' -> 'All-genus open descendant potentials for rational Hurwitz–Frobenius manifolds via a residue shift and renormalized pole-'",
+    "arxiv:2612.28255.result: 'The limits exist coefficientwise, are independent of the auxiliary pole order, and restrict on the small phase space to ' -> 'For $k_0\\ge2$ and simple zeros of $\\partial_z\\lambda^K$, the limits of differences of Givental–Teleman potentials exist '",
+    "arxiv:2612.28255: problem: Equation (1.6) takes the pole-removal limit after differencing under the residue shift $a\\mapsto a+\\epsilon$ and subtracting $\\frac12\\log\\rho$.",
+    "arxiv:2612.28255: problem: Sections 1.1 and 1.4 and Theorem 1.3 restrict the base and pole position. Independence is proved for auxiliary pole orders $k_{N+1}\\ge2$."
+   ]
+  }
+ }
+}

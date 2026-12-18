@@ -218,5 +218,20 @@
   "title": "Cusp form motives from $\\mathcal{M}_{1,n}$",
   "summary": "Realizing motives of level-one cusp forms in compactifications of moduli of pointed genus-one curves, including integral models with good reduction everywhere.",
   "created": "2026-12-17"
+ },
+ "cohomology-ag": {
+  "title": "Rational cohomology of $\\mathcal A_g$",
+  "summary": "Computing $H^*(\\mathcal A_g;\\mathbb Q)$ with its mixed Hodge structure in low genus: non-tautological classes, Hecke actions and automorphic input, and the stable cohomology of the Satake compactification.",
+  "created": "2026-12-18"
+ },
+ "quantum-difference-equations-quiver": {
+  "title": "Quantum difference equations of quiver varieties",
+  "summary": "Okounkov–Smirnov quantum difference operators and capping operators in quasimap quantum K-theory of Nakajima varieties: their monodromy, wall-crossing in stability and slope, and comparison with derived window equivalences.",
+  "created": "2026-12-18"
+ },
+ "open-hurwitz-frobenius": {
+  "title": "Open potentials of Hurwitz–Frobenius manifolds",
+  "summary": "Open WDVV solutions and all-genus open descendant potentials for Dubrovin's Hurwitz–Frobenius manifolds, built by pole removal from larger Hurwitz spaces, and their comparison with Pandharipande–Solomon–Tessler open intersection numbers.",
+  "created": "2026-12-18"
  }
 }
