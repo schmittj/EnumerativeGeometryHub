@@ -1,0 +1,1003 @@
+{
+ "week": "2026-W51",
+ "range": "14–18 December 2026",
+ "published": "2026-12-19",
+ "title": "Chow relations, totally geodesic surfaces, quadratic volumes and Virasoro constraints",
+ "intro": "An explicit class on $\\overline{\\mathcal M}_{4,27}$ shows that Pixton's conjecture on Chow relations and the Bloch–Beilinson conjecture cannot both hold. Three papers on totally geodesic subvarieties of $\\mathcal M_{g,n}$ differ on which surfaces are totally geodesic for the Weil–Petersson metric. Two approaches give large-genus volumes of odd quadratic strata, and two AI-generated manuscripts claim Virasoro constraints in all genera.",
+ "sections": [
+  {
+   "heading": "Pixton's conjecture against Bloch–Beilinson on $\\overline{\\mathcal M}_{4,27}$",
+   "story": "tautological-relations-completeness",
+   "body": "In the strata algebra of $\\overline{\\mathcal M}_{g,n}$ there are inclusions $\\mathsf{3Spin}\\subset\\mathsf{ChowRel}\\subset\\mathsf{CohRel}$ of 3-spin, Chow and cohomological relations. Pixton conjectured that the first is an equality; folklore predicts the same for the second. [Canning, Kong, Pandharipande, Petersen, Pixton and Schmitt](https://arxiv.org/abs/2611.17536) found a codimension-9 class $\\mathsf Q$ for $(g,n)=(2,14)$ that is a cohomological but not a 3-spin relation, so at least one equality fails. A conjecture of Harder implies $\\mathsf Q\\ne0$ in Chow.\n\n[Kong](https://arxiv.org/abs/2612.25496) glues two copies: $\\mathsf{QQ}=\\xi_*(\\mathsf Q\\otimes\\pi^*\\mathsf Q)$, with $\\xi:\\overline{\\mathcal M}_{2,14}\\times\\overline{\\mathcal M}_{2,15}\\to\\overline{\\mathcal M}_{4,27}$ and $\\pi$ forgetting a marking. Unconditionally, $\\mathsf{QQ}$ is a cohomological relation and not a 3-spin relation. Assuming Bloch–Beilinson (injectivity of the rational Abel–Jacobi map on homologically trivial cycles, for smooth projective varieties over $\\overline{\\mathbb Q}$), it vanishes in Chow, contradicting Pixton's conjecture.\n\nThe vanishing holds because an exterior product of two homologically trivial cycles has trivial Abel–Jacobi image. For the other half, self-intersection gives $(\\mathrm{id}\\otimes\\pi_*)\\xi^*\\mathsf{QQ}=-16\\,\\mathsf Q\\otimes\\mathsf Q$, while 3-spin relations are preserved by $\\xi^*$ and $\\pi_*$.\n\nIf Harder's conjecture holds as well, all three ideals differ at $(4,27)$. An unconditional proof that $\\mathsf{QQ}=0$ in Chow would disprove Pixton's conjecture; a proof that $\\mathsf{QQ}\\ne0$ would disprove Bloch–Beilinson.\n\nKong states that GPT-6.3 Astra proposed $\\mathsf{QQ}$ in response to a prompt, and that GPT and Claude assisted the writing."
+  },
+  {
+   "heading": "Totally geodesic subvarieties: four primitive surfaces",
+   "story": "totally-geodesic-mgn",
+   "body": "Which algebraic subvarieties of $\\mathcal M_{g,n}$ are totally geodesic, beyond covering constructions?\n\n[Lam](https://arxiv.org/abs/2612.23333) constructs a Teichmüller totally geodesic surface in $\\mathcal M_{3,4}$. Pulling a line $\\ell$ back under the Desboves map of $\\mathbb P^2$, which is $[-2]$ on the Hesse pencil, gives a plane quartic marked at its four intersections with $\\ell$.\n\n[Apisa and Jia](https://arxiv.org/abs/2612.29359) state that they and Lam found the underlying orbit closure independently. They classify orbit closures of positive fibre dimension whose Hodge projection contracts the flat norm. Consequently, the primitive totally geodesic subvarieties of Teichmüller space are Teichmüller disks and four examples, in $\\mathcal T_{1,3},\\mathcal T_{1,4},\\mathcal T_{2,1},\\mathcal T_{3,4}$. They note that Liu and Pu independently obtained the same classification.\n\n[Hu, Li, Zhang and Zuo](https://arxiv.org/abs/2612.24495) prove that Weil–Petersson totally geodesic algebraic submanifolds are Teichmüller totally geodesic, by splitting the logarithmic cotangent sequence. Outside dimension 2, all come from covering constructions.\n\nOn the Weil–Petersson metric, the papers say different things about the four surfaces:\n\n- Apisa and Jia (Corollary 1.8), citing Hu–Li–Zhang–Zuo, state that the primitive totally geodesic algebraic submanifolds are Teichmüller curves and these four surfaces.\n- Lam conjectures, with numerical evidence, that the surfaces in $\\mathcal M_{1,3}$ and $\\mathcal M_{3,4}$ are totally geodesic. For those in $\\mathcal M_{1,4}$ and $\\mathcal M_{2,1}$, the paper reports that numerical experiments suggest they are not.\n- Hu, Li, Zhang and Zuo expect every such surface to come from a covering construction, but write that their methods do not establish this.\n\nAI use, as stated: Apisa–Jia attribute the core ideas to humans and almost all computations to ChatGPT, checked by the authors; Hu–Li–Zhang–Zuo credit ChatGPT with the contraction strategy and completing the norm-propagation proofs; Lam used language models for numerical tests."
+  },
+  {
+   "heading": "Large-genus volumes of odd quadratic strata, two ways",
+   "story": "masur-veech-volumes",
+   "body": "Aggarwal, Delecroix, Goujard, Zograf and Zorich conjectured a uniform product formula for Masur–Veech volumes of quadratic strata in large genus. Two papers treat strata $\\mu=(m_1,\\dots,m_n)$ with all $m_i\\ge-1$ odd. Put $N=2g-2+n$, let $p$ be the number of simple poles, and normalize volumes by the predicted value.\n\n[Möller and Prado](https://arxiv.org/abs/2612.23334) prove $1+O(N^{-2/3})$ for $p\\le N^{1/3}$. They identify completed volumes with top Chiodo coefficients, whose generating series is the logarithm of the KdV $\\tau$-function with $U(t_0)=t_0^2/2$. Wall-crossing yields a determinant formula; its leading term dominates because the volumes grow rapidly.\n\n[Zhang and Zhao](https://hexagonmath.org/abs/2612.02901v1) allow only $p=O(\\log N)$, but obtain $1-\\frac{\\pi^2}{24N}$ plus an explicit $N^{-2}$ term. They sum over cylinder pairings first, using Schur $Q$-function identities. For principal strata with $p$ poles they show that the normalized volume tends to $1$ exactly when $p=o(g^{2/3})$, with limit $\\exp(-\\pi^2t^3/3456)$ when $p/g^{2/3}\\to t$. This rules out extending the product formula to $p\\le g^\\alpha$ for all $\\alpha<1$.\n\nBoth results concern only strata with all $m_i$ odd.\n\nMöller–Prado report that David Holmes shared an AI proof of their monomiality conjecture, \"essentially correct after filling gaps\", and that most remaining steps profited from ChatGPT and Claude. Zhang–Zhao state that ChatGPT contributed mathematical arguments and drafted portions of proofs."
+  },
+  {
+   "heading": "Two AI-generated manuscripts on all-genus Virasoro constraints",
+   "story": "virasoro-constraints",
+   "body": "The Virasoro conjecture asserts $L_k\\mathcal Z_X=0$ for $k\\ge-1$, where $\\mathcal Z_X$ is the descendant Gromov–Witten partition function. Known cases include [semisimple theories](https://arxiv.org/abs/0712.0160) (Teleman) and [curves](https://arxiv.org/abs/math/0308097) (Okounkov–Pandharipande).\n\nThe manuscript of [Liu and Wang](https://arxiv.org/abs/2612.22837) claims it for every smooth complex projective $X$, in all genera, with odd insertions allowed. That of [Tseng](https://arxiv.org/abs/2612.24910) claims it for smooth proper Deligne–Mumford stacks over $\\mathbb C$ with projective coarse space.\n\nBoth equate an integral over an extra marking $x$, with a product of factors $c_1+(s+\\nu)\\psi_x$ inserted, to changed insertions plus a sum over nodes. Liu–Wang use commutators with $L_{-1}$ to reduce to $L_2$, then compare the universal-curve integral with its nodal part as one trace on the derived stack of stable maps. Tseng treats all $k$ at once by moving $x$ along the source curve. The deformation is trivial precisely on contracted tails and bridges, whose residues give the changed insertions and the node terms.\n\nLiu and Wang declare that ChatGPT \"first generated the entire manuscript, including all mathematical arguments\", and that they \"have not yet independently verified the mathematical arguments\". Tseng states that the text \"is generated by GPT-6.3 Astra\" and was reviewed in rounds by a separate GPT-6.3 Astra conversation; the arXiv comment announces a human-developed version."
+  },
+  {
+   "heading": "Also this week",
+   "story": "",
+   "body": "[Ji and Payne](https://arxiv.org/abs/2612.28902) compute $H^*(\\mathcal A_4;\\mathbb Q)$ and $H^*(\\mathcal A_5;\\mathbb Q)$ with mixed Hodge structures: non-tautological classes occur only in degree $12$, respectively $15,18,20$, as [Pal and Payne](https://arxiv.org/abs/2611.25187) predicted. The key step is that all classes are Hecke-trivial for $g\\le5$.\n\n[Truong](https://arxiv.org/abs/2612.22283) disproves the Prym–Green conjecture in genus 16: for general $C$ and every nontrivial 2-torsion $\\eta$, $K_{5,2}$ and $K_{6,1}$ of $\\omega_C\\otimes\\eta$ are one-dimensional."
+  }
+ ],
+ "index": [
+  {
+   "id": "hexagon:2612.01223",
+   "url": "https://hexagonmath.org/abs/2612.01223v1",
+   "title": "A Complete Classification of Kazhdan's Property (T) and Virtual First Betti Numbers for Mapping Class Groups",
+   "authors": [
+    "Wenchang Yang"
+   ],
+   "authorship": "ai-assisted",
+   "evidence": "Hexagon: authorship mode “mixed”",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": "some",
+   "date": "2026-12-14",
+   "story": "mapping-class-group-rigidity"
+  },
+  {
+   "id": "hexagon:2612.01392",
+   "url": "https://hexagonmath.org/abs/2612.01392v1",
+   "title": "Finiteness and integrality for fixed surface characters and mapping class group representations",
+   "authors": [
+    "Yixuan Fu"
+   ],
+   "authorship": "ai-generated",
+   "evidence": "Hexagon: authorship mode “no-human-author-claimed”",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": "some",
+   "date": "2026-12-14",
+   "story": "mapping-class-group-rigidity"
+  },
+  {
+   "id": "hexagon:2612.01646",
+   "url": "https://hexagonmath.org/abs/2612.01646v1",
+   "title": "The Zilber–Pink conjecture for non-complete curves in $\\mathcal{A}_g$",
+   "authors": [
+    "Manvir Jaswal"
+   ],
+   "authorship": "ai-generated",
+   "evidence": "Hexagon: authorship mode “no-human-author-claimed”; tools: Anthropic Claude Fable 5.2, Anthropic Claude Code, OpenAI GPT-6.3 Astra, OpenAI Codex",
+   "conditional_on": [
+    "Theorem C assumes $H(\\theta)$ for some $\\theta<1$, meaning $L(s,\\chi)\\ne0$ for $\\mathrm{Re}\\,s>\\theta$ for every primitive even Dirichlet character $\\chi$ of exact order two or three. For Theorem A, §9.1 cites a Lean theorem of Alpöge with Claude and an OpenAI preprint for $H(1/2)$."
+   ],
+   "kind": "theorem",
+   "human_understanding": "none",
+   "date": "2026-12-14",
+   "story": "special-loci-ag-mg"
+  },
+  {
+   "id": "github:openai/math/Effective-Zilber-Pink-for-mixed-Shimura-varieties-December-11-2026",
+   "url": "https://github.com/openai/math/tree/main/preprints/Effective-Zilber-Pink-for-mixed-Shimura-varieties-December-11-2026",
+   "title": "Effective Zilber–Pink for mixed Shimura varieties",
+   "authors": [
+    "OpenAI (internal model)"
+   ],
+   "authorship": "ai-generated",
+   "evidence": "Manuscript in the openai/math repository (written by an OpenAI model).",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": null,
+   "date": "2026-12-14",
+   "story": "special-loci-ag-mg"
+  },
+  {
+   "id": "hexagon:2612.01220",
+   "url": "https://hexagonmath.org/abs/2612.01220v1",
+   "title": "Effective Quantitative Oort–Torelli, Hyperelliptic, and Prym Unlikely Intersections",
+   "authors": [
+    "Dave Goel"
+   ],
+   "authorship": "ai-assisted",
+   "evidence": "Hexagon: authorship mode “mixed”",
+   "conditional_on": [
+    "Pure Shimura Zilber–Pink and height theorems (Theorem 2.1) announced by Alpöge and an anonymous collaborator on 7 December 2026; Lean 4 statements public, proofs unreleased"
+   ],
+   "kind": "theorem",
+   "human_understanding": "some",
+   "date": "2026-12-14",
+   "story": "special-loci-ag-mg"
+  },
+  {
+   "id": "arxiv:2612.18104",
+   "url": "https://arxiv.org/abs/2612.18104",
+   "title": "The moduli of curves is stably rational for $g\\leq 10$",
+   "authors": [
+    "Ángel David Ríos Ortiz"
+   ],
+   "authorship": "ai-assisted",
+   "evidence": "ChatGPT (OpenAI) was used for language editing, organization, bibliographic assistance, and mathematical discussion.",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": null,
+   "date": "2026-12-14",
+   "story": "rationality-of-mg"
+  },
+  {
+   "id": "arxiv:2612.18123",
+   "url": "https://arxiv.org/abs/2612.18123",
+   "title": "Strong identities and vector bundles of genus-one coinvariants for admissible affine vertex algebras",
+   "authors": [
+    "Viktor Alekseev",
+    "Jianqi Liu"
+   ],
+   "authorship": "ai-assisted",
+   "evidence": "We used Claude (Anthropic) to search the literature, in particular for the classical results on Harish-Chandra bimodules",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": null,
+   "date": "2026-12-14",
+   "story": "vertex-algebra-coinvariant-bundles"
+  },
+  {
+   "id": "hexagon:2612.01810",
+   "url": "https://hexagonmath.org/abs/2612.01810v1",
+   "title": "The Borot-Eynard Conjecture for Twist and Odd Double Twist Knots",
+   "authors": [
+    "Vincent Bouchard",
+    "Nitin Kumar Chidambaram",
+    "Alexander Hock",
+    "Sergey Shadrin"
+   ],
+   "authorship": "ai-generated",
+   "evidence": "Hexagon: authorship mode “no-human-author-claimed”; tools: Anthropic Claude Opus 5.5, Anthropic Claude Fable 5.2, OpenAI ChatGPT Astra 6.2, OpenAI ChatGPT Astra 6.3",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": "some",
+   "date": "2026-12-14",
+   "story": "borot-eynard-knots-tr"
+  },
+  {
+   "id": "arxiv:2612.22837",
+   "url": "https://arxiv.org/abs/2612.22837",
+   "title": "An AI-generated proof of Virasoro conjecture for Gromov-Witten invariants",
+   "authors": [
+    "Xiaobo Liu",
+    "Chongyu Wang"
+   ],
+   "authorship": "ai-assisted",
+   "evidence": "ChatGPT (OpenAI) first generated the entire manuscript, including all mathematical arguments.",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": null,
+   "date": "2026-12-15",
+   "story": "virasoro-constraints"
+  },
+  {
+   "id": "arxiv:2612.19970",
+   "url": "https://arxiv.org/abs/2612.19970",
+   "title": "Two-Point Gromov--Witten Nonvanishing on Rationally Connected Threefolds",
+   "authors": [
+    "Jingcao Wu",
+    "Chunhuizi Zhou"
+   ],
+   "authorship": "undisclosed",
+   "evidence": null,
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": null,
+   "date": "2026-12-15",
+   "story": null
+  },
+  {
+   "id": "arxiv:2612.20245",
+   "url": "https://arxiv.org/abs/2612.20245",
+   "title": "Quantum Kirwan and Shift Operators",
+   "authors": [
+    "Eduardo González"
+   ],
+   "authorship": "ai-assisted",
+   "evidence": "AI was also used to assist with typo and grammar corrections, mathematical revisions, including the orbifold convention",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": null,
+   "date": "2026-12-15",
+   "story": null
+  },
+  {
+   "id": "hexagon:2612.01836",
+   "url": "https://hexagonmath.org/abs/2612.01836v1",
+   "title": "Stable maps of every degree and entire curves on a smooth hypersurface",
+   "authors": [
+    "David Ganz"
+   ],
+   "authorship": "ai-generated",
+   "evidence": "Hexagon: authorship mode “no-human-author-claimed”; tools: Anthropic Claude Fable, Anthropic Claude Opus, Google Gemini, OpenAI Codex",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": "none",
+   "date": "2026-12-15",
+   "story": null
+  },
+  {
+   "id": "arxiv:2612.19457",
+   "url": "https://arxiv.org/abs/2612.19457",
+   "title": "The complete Gromov-Witten partition function of $S^6$",
+   "authors": [
+    "Jim Bryan",
+    "Felix Thimm"
+   ],
+   "authorship": "ai-assisted",
+   "evidence": "ChatGPT was used as an assistant in the course of the research for this paper",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": null,
+   "date": "2026-12-15",
+   "story": "banana-manifolds"
+  },
+  {
+   "id": "arxiv:2612.21474",
+   "url": "https://arxiv.org/abs/2612.21474",
+   "title": "Gromov-Witten Theory of the Banana Manifold in Base Degree One",
+   "authors": [
+    "Stephen Pietromonaco"
+   ],
+   "authorship": "ai-assisted",
+   "evidence": "AI was helpful in clarifying ingredients in various proofs, in particular, with Proposition 3.13",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": null,
+   "date": "2026-12-15",
+   "story": "banana-manifolds"
+  },
+  {
+   "id": "arxiv:2612.21938",
+   "url": "https://arxiv.org/abs/2612.21938",
+   "title": "The Chow Ring of $\\mathcal R_6$",
+   "authors": [
+    "Bogdan Carasca",
+    "Riccardo Redigolo"
+   ],
+   "authorship": "ai-assisted",
+   "evidence": "Furthermore, AI assisted in finding one of the relations appearing in the proof of Lemma 6.42.",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": null,
+   "date": "2026-12-15",
+   "story": "tautological-chow-rg-ag"
+  },
+  {
+   "id": "arxiv:2612.22283",
+   "url": "https://arxiv.org/abs/2612.22283",
+   "title": "On the Prym-Green conjecture in genus 16",
+   "authors": [
+    "Hoang Le Truong"
+   ],
+   "authorship": "ai-assisted",
+   "evidence": "The author used ChatGPT (OpenAI) to assist with drafting, revision and computational checks.",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": null,
+   "date": "2026-12-15",
+   "story": "brill-noether-general-curves"
+  },
+  {
+   "id": "hexagon:2612.02010",
+   "url": "https://hexagonmath.org/abs/2612.02010v1",
+   "title": "An AI generated erratum to the topological Euler characteristic of a singular symplectic variety with a Prym fibration",
+   "authors": [
+    "Claudio Fontanari"
+   ],
+   "authorship": "ai-generated",
+   "evidence": "Hexagon: authorship mode “no-human-author-claimed”; tools: Anthropic Claude Sonnet 5.5",
+   "conditional_on": [
+    "Matteini's construction and properties (M1)–(M3) in §2.2, including the irreducibility of $P$ taken as implicit in Matteini’s paper",
+    "genericity hypotheses (G0)–(G4) on the cubic surface and quadric, not proved in the note"
+   ],
+   "kind": "computation",
+   "human_understanding": "all",
+   "date": "2026-12-15",
+   "story": null
+  },
+  {
+   "id": "arxiv:2612.22717",
+   "url": "https://arxiv.org/abs/2612.22717",
+   "title": "Tropically counting planar elliptic curves with fixed skeleton",
+   "authors": [
+    "Alessio Cela",
+    "Erin Dawson",
+    "Hannah Markwig"
+   ],
+   "authorship": "ai-assisted",
+   "evidence": "We used Claude (Anthropic, Fable 5) to assist with the computation of examples",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": null,
+   "date": "2026-12-15",
+   "story": "tevelev-degrees"
+  },
+  {
+   "id": "arxiv:2612.20680",
+   "url": "https://arxiv.org/abs/2612.20680",
+   "title": "Quiver representations on K3 surfaces",
+   "authors": [
+    "Junyu Meng"
+   ],
+   "authorship": "ai-assisted",
+   "evidence": "Large language models were used to assist in the proof of the conjecture and in the search for some of the counterparts",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": null,
+   "date": "2026-12-15",
+   "story": null
+  },
+  {
+   "id": "arxiv:2612.20337",
+   "url": "https://arxiv.org/abs/2612.20337",
+   "title": "Explicit virtual fundamental classes on KSBA moduli spaces of stable surfaces",
+   "authors": [
+    "Yunfeng Jiang",
+    "Hsian-Hua Tseng"
+   ],
+   "authorship": "ai-assisted",
+   "evidence": "The development and writing of this paper benefited from GPT-6 Astra.",
+   "conditional_on": [],
+   "kind": "computation",
+   "human_understanding": null,
+   "date": "2026-12-15",
+   "story": null
+  },
+  {
+   "id": "arxiv:2612.23333",
+   "url": "https://arxiv.org/abs/2612.23333",
+   "title": "Invariant subvarieties, reflection groups, and non-abelian Hodge theory",
+   "authors": [
+    "Yeuk Hay Joshua Lam"
+   ],
+   "authorship": "ai-assisted",
+   "evidence": "I have made extensive use of large language models (LLMs) to perform numerical tests for Conjecture 1.10.1 and Conjecture 1.12.1",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": null,
+   "date": "2026-12-16",
+   "story": "totally-geodesic-mgn"
+  },
+  {
+   "id": "arxiv:2612.24495",
+   "url": "https://arxiv.org/abs/2612.24495",
+   "title": "A characterization of Teichmüller totally geodesic subvarieties and finiteness of Weil-Petersson totally geodesic subvarieties in $\\mathcal M_{g,n}$",
+   "authors": [
+    "Tianzhi Hu",
+    "Yi Li",
+    "Runze Zhang",
+    "Kang Zuo"
+   ],
+   "authorship": "ai-assisted",
+   "evidence": "Building on these ideas, ChatGPT proposed the strategy for proving the contractivity of",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": null,
+   "date": "2026-12-16",
+   "story": "totally-geodesic-mgn"
+  },
+  {
+   "id": "hexagon:2612.02543",
+   "url": "https://hexagonmath.org/abs/2612.02543v1",
+   "title": "The primary MNOP correspondence for smooth projective threefolds",
+   "authors": [
+    "Qiyuan (Alex) Gu"
+   ],
+   "authorship": "ai-generated",
+   "evidence": "Hexagon: authorship mode “no-human-author-claimed”; tools: OpenAI ChatGPT GPT-6.3 Astra",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": "none",
+   "date": "2026-12-16",
+   "story": null
+  },
+  {
+   "id": "arxiv:2612.24910",
+   "url": "https://arxiv.org/abs/2612.24910",
+   "title": "Virasoro constraints in orbifold Gromov--Witten theory",
+   "authors": [
+    "Hsian-Hua Tseng"
+   ],
+   "authorship": "ai-generated",
+   "evidence": "This text is generated by GPT-6.3 Astra and went through rounds of reviews by a separate GPT-6.3 Astra conversation.",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": null,
+   "date": "2026-12-16",
+   "story": "virasoro-constraints"
+  },
+  {
+   "id": "hexagon:2612.02205",
+   "url": "https://hexagonmath.org/abs/2612.02205v1",
+   "title": "The Refined Conifold Gap for Local P^2",
+   "authors": [
+    "xin wang"
+   ],
+   "authorship": "ai-generated",
+   "evidence": "Hexagon: authorship mode “no-human-author-claimed”",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": "all",
+   "date": "2026-12-16",
+   "story": "conifold-gap"
+  },
+  {
+   "id": "hexagon:2612.02157",
+   "url": "https://hexagonmath.org/abs/2612.02157v1",
+   "title": "Geometric monodromy of primitive rational curves on K3 surfaces",
+   "authors": [
+    "Aarush Sheth"
+   ],
+   "authorship": "undisclosed",
+   "evidence": null,
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": "all",
+   "date": "2026-12-16",
+   "story": "k3-rational-curve-monodromy"
+  },
+  {
+   "id": "arxiv:2612.24043",
+   "url": "https://arxiv.org/abs/2612.24043",
+   "title": "Kontsevich-type Matrix models for Gromov--Witten invariants of $\\mathbb{P}^1$-orbifolds",
+   "authors": [
+    "Alexander Alexandrov",
+    "Zhengfei Huang",
+    "Di Yang"
+   ],
+   "authorship": "undisclosed",
+   "evidence": null,
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": null,
+   "date": "2026-12-16",
+   "story": null
+  },
+  {
+   "id": "arxiv:2612.24020",
+   "url": "https://arxiv.org/abs/2612.24020",
+   "title": "Analysis of Diagonal Anomaly and Heuristic Construction of Genus $2$ Degree $1$ Virtual Structure Constants of Projective Hypersurfaces",
+   "authors": [
+    "Masao Jinzenji",
+    "Ken Kuwata"
+   ],
+   "authorship": "ai-assisted",
+   "evidence": "We have to note that assistance of the AI Claude was crucial for our purpose of this paper.",
+   "conditional_on": [],
+   "kind": "conjecture",
+   "human_understanding": null,
+   "date": "2026-12-16",
+   "story": null
+  },
+  {
+   "id": "hexagon:2612.02391",
+   "url": "https://hexagonmath.org/abs/2612.02391v1",
+   "title": "Gamma Conjecture II for even-dimensional intersections of two quadrics",
+   "authors": [
+    "Christopher D. Long"
+   ],
+   "authorship": "ai-generated",
+   "evidence": "Hexagon: authorship mode “no-human-author-claimed”",
+   "conditional_on": [
+    "Hu's Conjecture 1.5: special primitive correlator equals $(-1)^n/2$ (for $n\\ge3$)"
+   ],
+   "kind": "theorem",
+   "human_understanding": "none",
+   "date": "2026-12-16",
+   "story": "semisimple-quantum-cohomology"
+  },
+  {
+   "id": "hexagon:2612.02387",
+   "url": "https://hexagonmath.org/abs/2612.02387v1",
+   "title": "Hu's special correlator for even-dimensional intersections of two quadrics",
+   "authors": [
+    "Christopher D. Long"
+   ],
+   "authorship": "ai-generated",
+   "evidence": "Hexagon: authorship mode “no-human-author-claimed”",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": "none",
+   "date": "2026-12-16",
+   "story": "semisimple-quantum-cohomology"
+  },
+  {
+   "id": "hexagon:2612.02441",
+   "url": "https://hexagonmath.org/abs/2612.02441v1",
+   "title": "Spectral Lefschetz Decompositions of Grassmannians",
+   "authors": [
+    "Richard Eager"
+   ],
+   "authorship": "ai-generated",
+   "evidence": "Hexagon: authorship mode “no-human-author-claimed”; tools: SageMath SageMath, Anthropic Claude Fable, OpenAI ChatGPT",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": "some",
+   "date": "2026-12-16",
+   "story": "semisimple-quantum-cohomology"
+  },
+  {
+   "id": "arxiv:2612.24173",
+   "url": "https://arxiv.org/abs/2612.24173",
+   "title": "Equivariant $K$-Theoretic Gromov-Witten Positivity for Complete Flags",
+   "authors": [
+    "Likai Yang"
+   ],
+   "authorship": "ai-assisted",
+   "evidence": "The model proposed the specific geometric construction used in the paper.",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": null,
+   "date": "2026-12-16",
+   "story": null
+  },
+  {
+   "id": "arxiv:2612.23334",
+   "url": "https://arxiv.org/abs/2612.23334",
+   "title": "KdV for completed Masur-Veech volumes and the ADGZZ large genus conjecture for REL Zero",
+   "authors": [
+    "Martin Möller",
+    "Miguel Prado"
+   ],
+   "authorship": "ai-assisted",
+   "evidence": "Most of the remaining steps, generating function rewritings, and in particular estimates for asymptotics, profited from conversations with ChatGPT and Claude.",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": null,
+   "date": "2026-12-16",
+   "story": "masur-veech-volumes"
+  },
+  {
+   "id": "arxiv:2612.23228",
+   "url": "https://arxiv.org/abs/2612.23228",
+   "title": "Tautological ring of the strata of differentials in genus one",
+   "authors": [
+    "Prabhat Devkota"
+   ],
+   "authorship": "ai-assisted",
+   "evidence": "This, and only this subsection involves the ideas that originated from the use of AI",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": null,
+   "date": "2026-12-16",
+   "story": "tautological-rings-strata"
+  },
+  {
+   "id": "arxiv:2612.24293",
+   "url": "https://arxiv.org/abs/2612.24293",
+   "title": "Beyond Oort's conjecture I: Dimension of moduli of abelian varieties with extra automorphisms",
+   "authors": [
+    "Ryosuke Shimada",
+    "Teppei Takamatsu"
+   ],
+   "authorship": "ai-assisted",
+   "evidence": "to explore proof strategies, develop and check mathematical arguments, verify numerical calculations",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": null,
+   "date": "2026-12-16",
+   "story": "supersingular-loci-siegel"
+  },
+  {
+   "id": "arxiv:2612.25496",
+   "url": "https://arxiv.org/abs/2612.25496",
+   "title": "A candidate for a new tautological relation on $\\overline{\\mathcal{M}}_{4,27}$ in Chow",
+   "authors": [
+    "Bochao Kong"
+   ],
+   "authorship": "ai-assisted",
+   "evidence": "The author then simply asked GPT-6.3 Astra whether something which works in Chow",
+   "conditional_on": [
+    "Bloch–Beilinson conjecture (for vanishing in Chow)"
+   ],
+   "kind": "theorem",
+   "human_understanding": null,
+   "date": "2026-12-17",
+   "story": "tautological-relations-completeness"
+  },
+  {
+   "id": "arxiv:2612.26722",
+   "url": "https://arxiv.org/abs/2612.26722",
+   "title": "Lorentzian polynomials from tautological intersections on moduli spaces of curves",
+   "authors": [
+    "Baran Hashemi"
+   ],
+   "authorship": "ai-assisted",
+   "evidence": "Even though I used AI to brainstorm and to work on proofs",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": null,
+   "date": "2026-12-17",
+   "story": "inequalities-tautological-integrals"
+  },
+  {
+   "id": "arxiv:2612.26845",
+   "url": "https://arxiv.org/abs/2612.26845",
+   "title": "Bivariant Chow groups of algebraic stacks",
+   "authors": [
+    "Alessio Cela",
+    "Aitor Iribar López"
+   ],
+   "authorship": "ai-assisted",
+   "evidence": "reported here was constructed by AI. The use of flatifications to prove that the comparison maps are isomorphisms",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": null,
+   "date": "2026-12-17",
+   "story": null
+  },
+  {
+   "id": "arxiv:2612.25340",
+   "url": "https://arxiv.org/abs/2612.25340",
+   "title": "Revisiting supersymmetric localization for refined Vafa--Witten invariants",
+   "authors": [
+    "Osama Khlaif",
+    "Boris Pioline",
+    "Alessandro Tanzini"
+   ],
+   "authorship": "ai-assisted",
+   "evidence": "Claude Code was used as an assistant for coding, computing and preparing a preliminary version of this paper",
+   "conditional_on": [
+    "Jeffrey–Kirwan prescription, with some mass poles excluded by hand"
+   ],
+   "kind": "computation",
+   "human_understanding": null,
+   "date": "2026-12-17",
+   "story": "refined-vafa-witten-surfaces"
+  },
+  {
+   "id": "arxiv:2612.25290",
+   "url": "https://arxiv.org/abs/2612.25290",
+   "title": "Refined Vafa-Witten invariants from the $U$-plane",
+   "authors": [
+    "Elias Furrer",
+    "Osama Khlaif"
+   ],
+   "authorship": "ai-assisted",
+   "evidence": "The authors acknowledge the use of GPT 6 (OpenAI) and Claude Opus 5.5 (Anthropic) to assist with literature review, computations",
+   "conditional_on": [
+    "Pointwise equality of ultraviolet and infrared blowup factors (118) for the flavour couplings",
+    "Expected level-by-level sign cancellation in the Kaluza–Klein towers for the canonical twist",
+    "Relative singularity weights $c_j^{-1}$ in (139), fixed for K3 by imposing S-duality and matching the unrefined limit"
+   ],
+   "kind": "computation",
+   "human_understanding": null,
+   "date": "2026-12-17",
+   "story": "refined-vafa-witten-surfaces"
+  },
+  {
+   "id": "arxiv:2612.25324",
+   "url": "https://arxiv.org/abs/2612.25324",
+   "title": "Gauge theory meets Klyachko's filtrations: higher rank Donaldson invariants as JK-residues",
+   "authors": [
+    "Giulio Bonelli",
+    "Aleksei Bykov",
+    "Ekaterina Sysoeva",
+    "Alessandro Tanzini"
+   ],
+   "authorship": "ai-edited",
+   "evidence": "AI was used for checking the typesetting of the manuscript.",
+   "conditional_on": [
+    "Jeffrey–Kirwan boundary prescription for strictly semistable sectors",
+    "Sufficiency of the experimentally chosen flux cutoff for the rank-three expansions",
+    "Analytic reduction of the path integral to bifiltrations and cancellation of unstable flux orbits in the full sum"
+   ],
+   "kind": "computation",
+   "human_understanding": null,
+   "date": "2026-12-17",
+   "story": "refined-vafa-witten-surfaces"
+  },
+  {
+   "id": "hexagon:2612.02636",
+   "url": "https://hexagonmath.org/abs/2612.02636v1",
+   "title": "Sharp Castelnuovo Bounds and the First Wall for Stable Pairs on Complete Intersection Calabi--Yau Threefolds",
+   "authors": [
+    "Yangcheng Li"
+   ],
+   "authorship": "ai-assisted",
+   "evidence": "Hexagon: authorship mode “mixed”; tools: OpenAI ChatGPT",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": "some",
+   "date": "2026-12-17",
+   "story": "castelnuovo-bounds-gv"
+  },
+  {
+   "id": "arxiv:2612.27129",
+   "url": "https://arxiv.org/abs/2612.27129",
+   "title": "Mirrors of $q$-Painlevé surfaces and mock modularity",
+   "authors": [
+    "Yuma Mizuno"
+   ],
+   "authorship": "ai-assisted",
+   "evidence": "The author used LLMs in the research and in preparing the manuscript.",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": null,
+   "date": "2026-12-17",
+   "story": "log-gw-mock-modularity"
+  },
+  {
+   "id": "arxiv:2612.25990",
+   "url": "https://arxiv.org/abs/2612.25990",
+   "title": "GW-ideals, symplectic blowups and rational connectedness",
+   "authors": [
+    "Bohui Chen",
+    "Cheng-Yong Du",
+    "Fengyu Jiang"
+   ],
+   "authorship": "ai-assisted",
+   "evidence": "was used in drafting and revising the manuscript and in exploring the localization argument",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": null,
+   "date": "2026-12-17",
+   "story": null
+  },
+  {
+   "id": "hexagon:2612.02901",
+   "url": "https://hexagonmath.org/abs/2612.02901v1",
+   "title": "Large-genus asymptotics for odd strata of quadratic differentials",
+   "authors": [
+    "Helen W. J. Zhang",
+    "Chengdong Zhao"
+   ],
+   "authorship": "ai-assisted",
+   "evidence": "Hexagon: authorship mode “mixed”; tools: OpenAI ChatGPT",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": "some",
+   "date": "2026-12-17",
+   "story": "masur-veech-volumes"
+  },
+  {
+   "id": "zenodo:25305651",
+   "url": "https://zenodo.org/records/25305652",
+   "title": "General-Genus Structure and a Root-Bound-Free Genus-3 Proof for One-Point Deformed Monotone Hurwitz Numbers (Lean 4 Formalization and Preprint)",
+   "authors": [
+    "Abdelli, Khaled"
+   ],
+   "authorship": "undisclosed",
+   "evidence": null,
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": null,
+   "date": "2026-12-17",
+   "story": "deformed-monotone-hurwitz"
+  },
+  {
+   "id": "arxiv:2612.26956",
+   "url": "https://arxiv.org/abs/2612.26956",
+   "title": "Hodge Modules, Decomposition Theorem, and Moduli of Curves",
+   "authors": [
+    "Shend Zhjeqi"
+   ],
+   "authorship": "ai-assisted",
+   "evidence": "used ChatGPT to discuss possible approaches to arguments concerning the decomposition theorem, to test formulations, and to improve the exposition",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": null,
+   "date": "2026-12-17",
+   "story": "decomposition-forgetful-maps"
+  },
+  {
+   "id": "arxiv:2612.26965",
+   "url": "https://arxiv.org/abs/2612.26965",
+   "title": "Supports for Moduli Spaces of Curves of Genus 1",
+   "authors": [
+    "Shend Zhjeqi"
+   ],
+   "authorship": "ai-assisted",
+   "evidence": "was suggested by AI, and by further discussions, a correct proof was generated and the author corrected, cleaned, and modified the arguments",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": null,
+   "date": "2026-12-17",
+   "story": "decomposition-forgetful-maps"
+  },
+  {
+   "id": "hexagon:2612.02926",
+   "url": "https://hexagonmath.org/abs/2612.02926v1",
+   "title": "Level-one cusp motives on smooth projective schemes over the integers",
+   "authors": [
+    "Xuyang Peng"
+   ],
+   "authorship": "ai-generated",
+   "evidence": "Hexagon: authorship mode “no-human-author-claimed”; tools: OpenAI ChatGPT GPT-6.3 Astra",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": "none",
+   "date": "2026-12-17",
+   "story": "cusp-motives-m1n"
+  },
+  {
+   "id": "hexagon:2612.02777",
+   "url": "https://hexagonmath.org/abs/2612.02777v1",
+   "title": "Gamma Conjecture II for symplectic flags of rank six",
+   "authors": [
+    "Christopher D. Long"
+   ],
+   "authorship": "ai-generated",
+   "evidence": "Hexagon: authorship mode “no-human-author-claimed”",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": "none",
+   "date": "2026-12-17",
+   "story": "semisimple-quantum-cohomology"
+  },
+  {
+   "id": "hexagon:2612.02741",
+   "url": "https://hexagonmath.org/abs/2612.02741v1",
+   "title": "Gamma Conjecture II for symplectic flags of ranks four and five",
+   "authors": [
+    "Christopher D. Long"
+   ],
+   "authorship": "ai-generated",
+   "evidence": "Hexagon: authorship mode “no-human-author-claimed”",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": "none",
+   "date": "2026-12-17",
+   "story": "semisimple-quantum-cohomology"
+  },
+  {
+   "id": "hexagon:2612.02702",
+   "url": "https://hexagonmath.org/abs/2612.02702v1",
+   "title": "Gamma Conjecture II for complete symplectic flags",
+   "authors": [
+    "Christopher D. Long"
+   ],
+   "authorship": "ai-generated",
+   "evidence": "Hexagon: authorship mode “no-human-author-claimed”",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": "none",
+   "date": "2026-12-17",
+   "story": "semisimple-quantum-cohomology"
+  },
+  {
+   "id": "arxiv:2612.29359",
+   "url": "https://arxiv.org/abs/2612.29359",
+   "title": "Contractive orbit closures and the classification of totally geodesic submanifolds of Teichmuller space",
+   "authors": [
+    "Paul Apisa",
+    "Longsong Jia"
+   ],
+   "authorship": "ai-assisted",
+   "evidence": "almost all computations were handled by ChatGPT and then checked by the human authors",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": null,
+   "date": "2026-12-18",
+   "story": "totally-geodesic-mgn"
+  },
+  {
+   "id": "arxiv:2612.28902",
+   "url": "https://arxiv.org/abs/2612.28902",
+   "title": "The rational cohomology of A_4 and A_5",
+   "authors": [
+    "Caleb Ji",
+    "Sam Payne"
+   ],
+   "authorship": "ai-assisted",
+   "evidence": "We used the generative AI tool Astra to help fill in the technical details",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": null,
+   "date": "2026-12-18",
+   "story": "cohomology-ag"
+  },
+  {
+   "id": "arxiv:2612.29287",
+   "url": "https://arxiv.org/abs/2612.29287",
+   "title": "On the Coleman-Oort conjecture",
+   "authors": [
+    "Jiaming Chen"
+   ],
+   "authorship": "ai-generated",
+   "evidence": "Most of the manuscript, including much of the proposed proof, was generated by GPT-6.3 Astra.",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": null,
+   "date": "2026-12-18",
+   "story": "special-loci-ag-mg"
+  },
+  {
+   "id": "hexagon:2612.03283",
+   "url": "https://hexagonmath.org/abs/2612.03283v1",
+   "title": "Rigid curves in projective space",
+   "authors": [
+    "Dawei Chen"
+   ],
+   "authorship": "ai-assisted",
+   "evidence": "Hexagon: authorship mode “mixed”; tools: OpenAI ChatGPT Sol 6.2, OpenAI Codex Astra 6.3",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": "all",
+   "date": "2026-12-18",
+   "story": "brill-noether-general-curves"
+  },
+  {
+   "id": "zenodo:25345200",
+   "url": "https://zenodo.org/records/25345201",
+   "title": "Kuznetsov–Polishchuk Conjecture Solved for Every Spinor Variety",
+   "authors": [
+    "Goel, Dave"
+   ],
+   "authorship": "ai-assisted",
+   "evidence": "This work was done overwhelmingly by AI models",
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": null,
+   "date": "2026-12-18",
+   "story": "semisimple-quantum-cohomology"
+  },
+  {
+   "id": "arxiv:2612.28971",
+   "url": "https://arxiv.org/abs/2612.28971",
+   "title": "Wall-crossing for quantum loop groups and quantum difference equations",
+   "authors": [
+    "Tianqing Zhu"
+   ],
+   "authorship": "ai-edited",
+   "evidence": "the authors used generative AI tools solely to improve readability, language clarity",
+   "conditional_on": [
+    "Common generic slope and admissible auxiliary family, with the dimensional-reduction identity (42) for all Hall columns (Section 3.1.1, Theorem 1.1)",
+    "Common admissible ambient and fixed-locus windows, compatible lifts, block-additive polarizations, localized external product isomorphisms and finite-dimensional localized degree spaces (Sections 2, 3.2 and 5)",
+    "Compatible Hopf realizations, restricted duals and finite contractions wherever used (Sections 3.2 and 4.4)",
+    "For adjacent slopes, split comparisons at both slopes, adjacent-wall identities, spectral-scale independence and either the scalar commutant or vacuum generation test. Opposite orientations require invertibility and the wall coproduct in both orders (Section 6.1)",
+    "For covariance, transcendental $p$, $q$ of infinite order, independent Kähler variables, rational representatives, admissible paths, path independence, translation (119), enumerative comparison (84) at both distinguished slopes, spectral hypotheses and normalized qKZ compatibility (122) on every tes",
+    "Either the scalar commutant criterion or both enlarged-framing vacuum comparisons (123) with projective line-bundle comparison (124) (Theorems 1.2 and 6.3)"
+   ],
+   "kind": "theorem",
+   "human_understanding": null,
+   "date": "2026-12-18",
+   "story": "quantum-difference-equations-quiver"
+  },
+  {
+   "id": "arxiv:2612.28860",
+   "url": "https://arxiv.org/abs/2612.28860",
+   "title": "Divergence of the Witten-Kontsevich generating series via the DVV equation",
+   "authors": [
+    "Andrei Dmitrenko"
+   ],
+   "authorship": "undisclosed",
+   "evidence": null,
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": null,
+   "date": "2026-12-18",
+   "story": null
+  },
+  {
+   "id": "arxiv:2612.28255",
+   "url": "https://arxiv.org/abs/2612.28255",
+   "title": "Open higher genera of rational Hurwitz-Frobenius manifold I: construction",
+   "authors": [
+    "Alexey Basalaev",
+    "Danila Litvinov"
+   ],
+   "authorship": "undisclosed",
+   "evidence": null,
+   "conditional_on": [],
+   "kind": "theorem",
+   "human_understanding": null,
+   "date": "2026-12-18",
+   "story": "open-hurwitz-frobenius"
+  }
+ ],
+ "meta": {
+  "model": "Claude Opus 5.5",
+  "seconds": 174,
+  "exit": 0,
+  "warnings": [],
+  "job": ".work/jobs/weekly-claude-2026-W51-20261219-090014"
+ }
+}
